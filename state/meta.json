@@ -1,5 +1,5 @@
 {
- "alerts": 181,
+ "alerts": 182,
  "commands_set": true,
  "events": [
   {
@@ -1329,12 +1329,20 @@
    "star": false,
    "title": "1 new text line(s), e.g. es befindet sich ein Roboter im selben Netzwerk (IP 57.154.13.112) wie Sie",
    "url": "https://jobs.bosch.com/en/?country=de&location=Ingolstadt"
+  },
+  {
+   "at": "2026-11-28T21:04:23+00:00",
+   "kind": "text",
+   "site": "Bosch – Ingolstadt",
+   "star": false,
+   "title": "1 new text line(s), e.g. es befindet sich ein Roboter im selben Netzwerk (IP 132.196.7.131) wie Sie",
+   "url": "https://jobs.bosch.com/en/?country=de&location=Ingolstadt"
   }
  ],
  "last_missing_parts": [],
- "last_run": "2026-11-28T20:57:12+00:00",
+ "last_run": "2026-11-28T21:06:47+00:00",
  "last_skipped": 0,
  "last_summary_for": "2026-11-27",
- "runs": 91,
+ "runs": 92,
  "tg_offset": 297408924
 }
