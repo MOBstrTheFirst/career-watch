@@ -1,5 +1,5 @@
 {
- "alerts": 36,
+ "alerts": 39,
  "commands_set": true,
  "events": [
   {
@@ -305,12 +305,52 @@
    "star": false,
    "title": "1 new text line(s), e.g. es befindet sich ein Roboter im selben Netzwerk (IP 13.83.235.153) wie Sie",
    "url": "https://jobs.bosch.com/en/?country=de&location=Murrhardt"
+  },
+  {
+   "at": "2026-11-29T02:54:53+00:00",
+   "kind": "text",
+   "site": "Bosch – Ingolstadt",
+   "star": false,
+   "title": "1 new text line(s), e.g. es befindet sich ein Roboter im selben Netzwerk (IP 20.55.15.230) wie Sie",
+   "url": "https://jobs.bosch.com/en/?country=de&location=Ingolstadt"
+  },
+  {
+   "at": "2026-11-29T02:54:53+00:00",
+   "kind": "new",
+   "site": "Siemens Healthineers – Bavaria",
+   "star": false,
+   "title": "Instandhaltungstechniker (w/m/d)",
+   "url": "https://careers.siemens-healthineers.com/global/en/job/P-101617/Instandhaltungstechniker-w-m-d"
+  },
+  {
+   "at": "2026-11-29T02:54:53+00:00",
+   "kind": "new",
+   "site": "Siemens Healthineers – Bavaria",
+   "star": false,
+   "title": "Instandhaltungstechniker (w/m/d)",
+   "url": "https://careers.siemens-healthineers.com/global/en/job/P-101498/Instandhaltungstechniker-w-m-d"
+  },
+  {
+   "at": "2026-11-29T02:54:53+00:00",
+   "kind": "new",
+   "site": "Siemens Healthineers – Bavaria",
+   "star": false,
+   "title": "Senior Software Developer for AI-Based Medical Image Analysis (f/m/d) – Advanced Therapies",
+   "url": "https://careers.siemens-healthineers.com/global/en/job/P-101626/Senior-Software-Developer-for-AI-Based-Medical-Image-Analysis-f-m-d-Advanced-Therapies"
+  },
+  {
+   "at": "2026-11-29T02:55:04+00:00",
+   "kind": "text",
+   "site": "Bosch – Murrhardt",
+   "star": false,
+   "title": "1 new text line(s), e.g. es befindet sich ein Roboter im selben Netzwerk (IP 172.215.147.164) wie Sie",
+   "url": "https://jobs.bosch.com/en/?country=de&location=Murrhardt"
   }
  ],
  "last_missing_parts": [],
- "last_run": "2026-11-29T02:48:02+00:00",
+ "last_run": "2026-11-29T02:56:50+00:00",
  "last_skipped": 0,
  "last_summary_for": "2026-11-28",
- "runs": 17,
+ "runs": 18,
  "tg_offset": 297408924
 }
