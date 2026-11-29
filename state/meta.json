@@ -1,5 +1,5 @@
 {
- "alerts": 47,
+ "alerts": 49,
  "commands_set": true,
  "events": [
   {
@@ -417,12 +417,28 @@
    "star": false,
    "title": "1 new text line(s), e.g. es befindet sich ein Roboter im selben Netzwerk (IP 52.159.229.164) wie Sie",
    "url": "https://jobs.bosch.com/en/?country=de&location=deutschlandweit"
+  },
+  {
+   "at": "2026-11-29T04:23:58+00:00",
+   "kind": "text",
+   "site": "Bosch – Stuttgart - Ost",
+   "star": false,
+   "title": "1 new text line(s), e.g. es befindet sich ein Roboter im selben Netzwerk (IP 20.168.119.85) wie Sie",
+   "url": "https://jobs.bosch.com/en/?country=de&location=Stuttgart%20-%20Ost"
+  },
+  {
+   "at": "2026-11-29T04:23:58+00:00",
+   "kind": "text",
+   "site": "Bosch – deutschlandweit",
+   "star": false,
+   "title": "1 new text line(s), e.g. es befindet sich ein Roboter im selben Netzwerk (IP 20.168.119.85) wie Sie",
+   "url": "https://jobs.bosch.com/en/?country=de&location=deutschlandweit"
   }
  ],
  "last_missing_parts": [],
- "last_run": "2026-11-29T04:11:08+00:00",
+ "last_run": "2026-11-29T04:26:27+00:00",
  "last_skipped": 0,
  "last_summary_for": "2026-11-28",
- "runs": 23,
+ "runs": 24,
  "tg_offset": 297408924
 }
