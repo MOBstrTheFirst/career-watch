@@ -1,5 +1,5 @@
 {
- "alerts": 276,
+ "alerts": 278,
  "commands_set": true,
  "events": [
   {
@@ -2689,12 +2689,28 @@
    "star": false,
    "title": "1 new text line(s), e.g. es befindet sich ein Roboter im selben Netzwerk (IP 52.151.198.245) wie Sie",
    "url": "https://jobs.bosch.com/en/?country=de&location=Murrhardt"
+  },
+  {
+   "at": "2026-11-30T19:25:22+00:00",
+   "kind": "text",
+   "site": "Bosch – Murrhardt",
+   "star": false,
+   "title": "1 new text line(s), e.g. es befindet sich ein Roboter im selben Netzwerk (IP 20.169.60.85) wie Sie",
+   "url": "https://jobs.bosch.com/en/?country=de&location=Murrhardt"
+  },
+  {
+   "at": "2026-11-30T19:25:22+00:00",
+   "kind": "new",
+   "site": "Ericsson",
+   "star": true,
+   "title": "AI Adoption Developer Internship Madrid,Comunidad de Madrid,Spain Product Development Gepostete vor 5 Tagen",
+   "url": "https://jobs.ericsson.com/careers/job/563121777586863"
   }
  ],
  "last_missing_parts": [],
- "last_run": "2026-11-30T19:12:00+00:00",
+ "last_run": "2026-11-30T19:26:21+00:00",
  "last_skipped": 0,
  "last_summary_for": "2026-11-29",
- "runs": 84,
+ "runs": 85,
  "tg_offset": 297408924
 }
