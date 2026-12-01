@@ -1,5 +1,5 @@
 {
- "alerts": 189,
+ "alerts": 194,
  "commands_set": true,
  "events": [
   {
@@ -3241,15 +3241,52 @@
    "star": true,
    "title": "Werkstudent (w/m/d) AI Lab",
    "url": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/530288"
+  },
+  {
+   "at": "2026-12-01T14:41:18+00:00",
+   "kind": "new",
+   "site": "Bosch – Lohr am Main",
+   "star": false,
+   "title": "Mitarbeiter im Schmelzbetrieb (w/m/div.) - befristet für 12 Monate",
+   "url": "https://jobs.bosch.com/en/job/REF302205W-mitarbeiter-im-schmelzbetrieb-w-m-div-befristet-fuer-12-monate"
+  },
+  {
+   "at": "2026-12-01T14:41:18+00:00",
+   "kind": "new",
+   "site": "Bosch – Stuttgart - Feuerbach",
+   "star": true,
+   "title": "Praktikum Data Analysis & Software-Engineering UX",
+   "url": "https://jobs.bosch.com/en/job/REF302216G-praktikum-data-analysis-software-engineering-ux"
+  },
+  {
+   "at": "2026-12-01T14:39:01+00:00",
+   "kind": "text",
+   "site": "Bosch – Stuttgart - Ost",
+   "star": false,
+   "title": "1 new text line(s), e.g. es befindet sich ein Roboter im selben Netzwerk (IP 172.184.247.86) wie Sie",
+   "url": "https://jobs.bosch.com/en/?country=de&location=Stuttgart%20-%20Ost"
+  },
+  {
+   "at": "2026-12-01T14:39:01+00:00",
+   "kind": "text",
+   "site": "Bosch – deutschlandweit",
+   "star": false,
+   "title": "1 new text line(s), e.g. es befindet sich ein Roboter im selben Netzwerk (IP 172.184.247.86) wie Sie",
+   "url": "https://jobs.bosch.com/en/?country=de&location=deutschlandweit"
+  },
+  {
+   "at": "2026-12-01T14:40:55+00:00",
+   "kind": "new",
+   "site": "Bosch – München – Neuperlach",
+   "star": false,
+   "title": "Controller (w/m/div.) - European Business Units",
+   "url": "https://jobs.bosch.com/en/job/REF302109T-controller-w-m-div-european-business-units"
   }
  ],
- "last_missing_parts": [
-  1,
-  4
- ],
- "last_run": "2026-12-01T14:28:37+00:00",
+ "last_missing_parts": [],
+ "last_run": "2026-12-01T14:41:40+00:00",
  "last_skipped": 0,
  "last_summary_for": "2026-11-30",
- "runs": 65,
+ "runs": 66,
  "tg_offset": 297408924
 }
