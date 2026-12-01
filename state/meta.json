@@ -1,5 +1,5 @@
 {
- "alerts": 226,
+ "alerts": 230,
  "commands_set": true,
  "events": [
   {
@@ -3649,12 +3649,44 @@
    "star": false,
    "title": "1 new text line(s), e.g. es befindet sich ein Roboter im selben Netzwerk (IP 52.247.198.1) wie Sie",
    "url": "https://jobs.bosch.com/en/?country=de&location=Ingolstadt"
+  },
+  {
+   "at": "2026-12-01T17:16:00+00:00",
+   "kind": "new",
+   "site": "Bosch – Stuttgart - Feuerbach",
+   "star": true,
+   "title": "Mandatory Internship in Web App Development for Cloud-Based Manufacturing Tools",
+   "url": "https://jobs.bosch.com/en/job/REF302243C-mandatory-internship-in-web-app-development-for-cloud-based-manufacturing-tools"
+  },
+  {
+   "at": "2026-12-01T17:09:20+00:00",
+   "kind": "text",
+   "site": "Bosch – Stuttgart - Ost",
+   "star": false,
+   "title": "1 new text line(s), e.g. es befindet sich ein Roboter im selben Netzwerk (IP 20.9.175.65) wie Sie",
+   "url": "https://jobs.bosch.com/en/?country=de&location=Stuttgart%20-%20Ost"
+  },
+  {
+   "at": "2026-12-01T17:09:20+00:00",
+   "kind": "text",
+   "site": "Bosch – deutschlandweit",
+   "star": false,
+   "title": "1 new text line(s), e.g. es befindet sich ein Roboter im selben Netzwerk (IP 20.9.175.65) wie Sie",
+   "url": "https://jobs.bosch.com/en/?country=de&location=deutschlandweit"
+  },
+  {
+   "at": "2026-12-01T17:10:24+00:00",
+   "kind": "text",
+   "site": "Bosch – Murrhardt",
+   "star": false,
+   "title": "1 new text line(s), e.g. es befindet sich ein Roboter im selben Netzwerk (IP 172.182.224.174) wie Sie",
+   "url": "https://jobs.bosch.com/en/?country=de&location=Murrhardt"
   }
  ],
  "last_missing_parts": [],
- "last_run": "2026-12-01T17:00:43+00:00",
+ "last_run": "2026-12-01T17:16:32+00:00",
  "last_skipped": 0,
  "last_summary_for": "2026-11-30",
- "runs": 75,
+ "runs": 76,
  "tg_offset": 297408924
 }
