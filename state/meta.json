@@ -1,5 +1,5 @@
 {
- "alerts": 150,
+ "alerts": 158,
  "commands_set": true,
  "events": [
   {
@@ -2905,12 +2905,84 @@
    "star": true,
    "title": "Werkstudent (w/m/d) im Bereich Produktmanagement",
    "url": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/530264"
+  },
+  {
+   "at": "2026-12-01T12:11:10+00:00",
+   "kind": "possible",
+   "site": "Siemens Energy",
+   "star": false,
+   "title": "Als SAP Spezialist (m/w/d) gestalten Sie die Produktionsplanung durch die\\",
+   "url": "https://jobs.siemens-energy.com/en_US/jobs/Jobs/?29454=964485&29454_format=11381&listFilterMode=1&folderRecordsPerPage=20"
+  },
+  {
+   "at": "2026-12-01T12:11:10+00:00",
+   "kind": "possible",
+   "site": "Siemens Energy",
+   "star": false,
+   "title": "drive internal ownership and operational stability across our expanding live\\",
+   "url": "https://jobs.siemens-energy.com/en_US/jobs/Jobs/?29454=964485&29454_format=11381&listFilterMode=1&folderRecordsPerPage=20"
+  },
+  {
+   "at": "2026-12-01T12:08:43+00:00",
+   "kind": "text",
+   "site": "Bosch – Stuttgart - Ost",
+   "star": false,
+   "title": "1 new text line(s), e.g. es befindet sich ein Roboter im selben Netzwerk (IP 172.203.95.22) wie Sie",
+   "url": "https://jobs.bosch.com/en/?country=de&location=Stuttgart%20-%20Ost"
+  },
+  {
+   "at": "2026-12-01T12:08:43+00:00",
+   "kind": "text",
+   "site": "Bosch – deutschlandweit",
+   "star": false,
+   "title": "1 new text line(s), e.g. es befindet sich ein Roboter im selben Netzwerk (IP 172.203.95.22) wie Sie",
+   "url": "https://jobs.bosch.com/en/?country=de&location=deutschlandweit"
+  },
+  {
+   "at": "2026-12-01T12:10:43+00:00",
+   "kind": "text",
+   "site": "Bosch – Ingolstadt",
+   "star": false,
+   "title": "1 new text line(s), e.g. es befindet sich ein Roboter im selben Netzwerk (IP 52.155.60.183) wie Sie",
+   "url": "https://jobs.bosch.com/en/?country=de&location=Ingolstadt"
+  },
+  {
+   "at": "2026-12-01T12:10:43+00:00",
+   "kind": "new",
+   "site": "Siemens AG – Germany",
+   "star": true,
+   "title": "Working Student (f/m/d) - AI Infrastructure Management",
+   "url": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/528599"
+  },
+  {
+   "at": "2026-12-01T12:10:40+00:00",
+   "kind": "text",
+   "site": "Bosch – Murrhardt",
+   "star": false,
+   "title": "1 new text line(s), e.g. es befindet sich ein Roboter im selben Netzwerk (IP 20.169.61.97) wie Sie",
+   "url": "https://jobs.bosch.com/en/?country=de&location=Murrhardt"
+  },
+  {
+   "at": "2026-12-01T12:10:40+00:00",
+   "kind": "new",
+   "site": "Rheinmetall",
+   "star": false,
+   "title": "https://www.rheinmetall.com/de/job/teamleiter_systems_engineering__m_w_d_/1236020",
+   "url": "https://www.rheinmetall.com/de/job/teamleiter_systems_engineering__m_w_d_/1236020"
+  },
+  {
+   "at": "2026-12-01T12:10:40+00:00",
+   "kind": "new",
+   "site": "Continental",
+   "star": false,
+   "title": "(Senior) Technical Solution Engineer - Manufacturing Shopfloor Software (m/f/diverse) - REF99050D Job ID: REF99050D",
+   "url": "https://jobs.continental.com/en/detail-page/job-detail/REF99050D-p-7351624b9330614a64108b7041365494/-senior-technical-solution-engineer-manufacturing-shopfloor-software-m-f-diverse-ref99050d?tx_conjobs_filter%5Bfilter%5D%5Blocation%5D=%7B%22title%22%3A%22Germany%22%2C%22type%22%3A%22country%22%2C%22countryCode%22%3A%22de%22%7D"
   }
  ],
  "last_missing_parts": [],
- "last_run": "2026-12-01T11:56:21+00:00",
+ "last_run": "2026-12-01T12:11:31+00:00",
  "last_skipped": 0,
  "last_summary_for": "2026-11-30",
- "runs": 55,
+ "runs": 56,
  "tg_offset": 297408924
 }
