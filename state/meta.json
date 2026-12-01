@@ -1,5 +1,5 @@
 {
- "alerts": 3,
+ "alerts": 6,
  "commands_set": true,
  "events": [
   {
@@ -25,12 +25,36 @@
    "star": false,
    "title": "1 new text line(s), e.g. es befindet sich ein Roboter im selben Netzwerk (IP 20.64.107.6) wie Sie",
    "url": "https://jobs.bosch.com/en/?country=de&location=Ingolstadt"
+  },
+  {
+   "at": "2026-12-01T23:25:18+00:00",
+   "kind": "text",
+   "site": "Bosch – Ingolstadt",
+   "star": false,
+   "title": "1 new text line(s), e.g. es befindet sich ein Roboter im selben Netzwerk (IP 172.182.243.55) wie Sie",
+   "url": "https://jobs.bosch.com/en/?country=de&location=Ingolstadt"
+  },
+  {
+   "at": "2026-12-01T23:25:18+00:00",
+   "kind": "new",
+   "site": "Schaeffler – Germany (newest first)",
+   "star": false,
+   "title": "Public Affairs Expert (d/m/w)",
+   "url": "https://jobs.schaeffler.com/job/Berlin-Public-Affairs-Expert-%28dmw%29-10553/1458289533"
+  },
+  {
+   "at": "2026-12-01T23:25:25+00:00",
+   "kind": "text",
+   "site": "Bosch – Murrhardt",
+   "star": false,
+   "title": "1 new text line(s), e.g. es befindet sich ein Roboter im selben Netzwerk (IP 48.217.59.200) wie Sie",
+   "url": "https://jobs.bosch.com/en/?country=de&location=Murrhardt"
   }
  ],
  "last_missing_parts": [],
- "last_run": "2026-12-01T23:16:08+00:00",
+ "last_run": "2026-12-01T23:26:50+00:00",
  "last_skipped": 0,
  "last_summary_for": "2026-12-01",
- "runs": 1,
+ "runs": 2,
  "tg_offset": 297408924
 }
