@@ -1,5 +1,5 @@
 {
- "alerts": 247,
+ "alerts": 251,
  "commands_set": true,
  "events": [
   {
@@ -3825,12 +3825,116 @@
    "star": false,
    "title": "1 new text line(s), e.g. es befindet sich ein Roboter im selben Netzwerk (IP 130.131.237.135) wie Sie",
    "url": "https://jobs.bosch.com/en/?country=de&location=Murrhardt"
+  },
+  {
+   "at": "2026-12-01T19:23:53+00:00",
+   "kind": "text",
+   "site": "Bosch – Stuttgart - Ost",
+   "star": false,
+   "title": "1 new text line(s), e.g. es befindet sich ein Roboter im selben Netzwerk (IP 4.154.135.187) wie Sie",
+   "url": "https://jobs.bosch.com/en/?country=de&location=Stuttgart%20-%20Ost"
+  },
+  {
+   "at": "2026-12-01T19:23:53+00:00",
+   "kind": "text",
+   "site": "Bosch – deutschlandweit",
+   "star": false,
+   "title": "1 new text line(s), e.g. es befindet sich ein Roboter im selben Netzwerk (IP 4.154.135.187) wie Sie",
+   "url": "https://jobs.bosch.com/en/?country=de&location=deutschlandweit"
+  },
+  {
+   "at": "2026-12-01T19:30:24+00:00",
+   "kind": "possible",
+   "site": "Qualcomm",
+   "star": false,
+   "title": "Engineering Group, Engineering Group > Video Standards Engineering",
+   "url": "https://careers.qualcomm.com/careers?location=Munich%2C%20Germany&sort_by=timestamp&filter_distance=80&filter_include_remote=0&filter_include_relocation=0"
+  },
+  {
+   "at": "2026-12-01T19:30:24+00:00",
+   "kind": "possible",
+   "site": "Qualcomm",
+   "star": false,
+   "title": "PhD or Masters degree in Electrical Engineering, Computer Science, Physics, Mathematics, or similar fields.",
+   "url": "https://careers.qualcomm.com/careers?location=Munich%2C%20Germany&sort_by=timestamp&filter_distance=80&filter_include_remote=0&filter_include_relocation=0"
+  },
+  {
+   "at": "2026-12-01T19:30:24+00:00",
+   "kind": "possible",
+   "site": "Qualcomm",
+   "star": false,
+   "title": "2. Software Engineer",
+   "url": "https://careers.qualcomm.com/careers?location=Munich%2C%20Germany&sort_by=timestamp&filter_distance=80&filter_include_remote=0&filter_include_relocation=0"
+  },
+  {
+   "at": "2026-12-01T19:30:24+00:00",
+   "kind": "possible",
+   "site": "Qualcomm",
+   "star": false,
+   "title": "3. Lead Software Engineer",
+   "url": "https://careers.qualcomm.com/careers?location=Munich%2C%20Germany&sort_by=timestamp&filter_distance=80&filter_include_remote=0&filter_include_relocation=0"
+  },
+  {
+   "at": "2026-12-01T19:30:24+00:00",
+   "kind": "possible",
+   "site": "Qualcomm",
+   "star": false,
+   "title": "5. Software Development Engineer",
+   "url": "https://careers.qualcomm.com/careers?location=Munich%2C%20Germany&sort_by=timestamp&filter_distance=80&filter_include_remote=0&filter_include_relocation=0"
+  },
+  {
+   "at": "2026-12-01T19:30:24+00:00",
+   "kind": "possible",
+   "site": "Qualcomm",
+   "star": false,
+   "title": "XR Software Engineer (All Levels - Multiple Positions)",
+   "url": "https://careers.qualcomm.com/careers?location=Munich%2C%20Germany&sort_by=timestamp&filter_distance=80&filter_include_remote=0&filter_include_relocation=0"
+  },
+  {
+   "at": "2026-12-01T19:30:24+00:00",
+   "kind": "possible",
+   "site": "Qualcomm",
+   "star": false,
+   "title": "AI Performance Engineer, Cloud AI (Multiple Levels: Entry-Level to Senior Staff) (Hsinchu/Taipei)",
+   "url": "https://careers.qualcomm.com/careers?location=Munich%2C%20Germany&sort_by=timestamp&filter_distance=80&filter_include_remote=0&filter_include_relocation=0"
+  },
+  {
+   "at": "2026-12-01T19:30:24+00:00",
+   "kind": "possible",
+   "site": "Qualcomm",
+   "star": false,
+   "title": "Staff Software Engineer, AI Software Core",
+   "url": "https://careers.qualcomm.com/careers?location=Munich%2C%20Germany&sort_by=timestamp&filter_distance=80&filter_include_remote=0&filter_include_relocation=0"
+  },
+  {
+   "at": "2026-12-01T19:30:24+00:00",
+   "kind": "possible",
+   "site": "Qualcomm",
+   "star": false,
+   "title": "Entry Level & Senior Software Engineer, AI Software Platform (Onsite)",
+   "url": "https://careers.qualcomm.com/careers?location=Munich%2C%20Germany&sort_by=timestamp&filter_distance=80&filter_include_remote=0&filter_include_relocation=0"
+  },
+  {
+   "at": "2026-12-01T19:30:24+00:00",
+   "kind": "possible",
+   "site": "Qualcomm",
+   "star": false,
+   "title": "Speech & Audio Research Engineer",
+   "url": "https://careers.qualcomm.com/careers?location=Munich%2C%20Germany&sort_by=timestamp&filter_distance=80&filter_include_remote=0&filter_include_relocation=0"
+  },
+  {
+   "at": "2026-12-01T19:27:38+00:00",
+   "kind": "text",
+   "site": "Bosch – Murrhardt",
+   "star": false,
+   "title": "1 new text line(s), e.g. es befindet sich ein Roboter im selben Netzwerk (IP 172.212.156.129) wie Sie",
+   "url": "https://jobs.bosch.com/en/?country=de&location=Murrhardt"
   }
  ],
  "last_missing_parts": [],
- "last_run": "2026-12-01T19:16:24+00:00",
+ "last_run": "2026-12-01T19:30:45+00:00",
  "last_skipped": 0,
  "last_summary_for": "2026-11-30",
- "runs": 84,
+ "runs": 85,
  "tg_offset": 297408924
 }
