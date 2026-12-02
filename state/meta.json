@@ -1,5 +1,5 @@
 {
- "alerts": 338,
+ "alerts": 342,
  "commands_set": true,
  "events": [
   {
@@ -3745,12 +3745,52 @@
    "star": true,
    "title": "Internship - AI-driven Solution for Product Engineering Work Packages Singapur HRC1706243 Hybrid",
    "url": "https://jobs.infineon.com/careers/job/563808971532614?domain=infineon.com"
+  },
+  {
+   "at": "2026-12-02T16:41:12+00:00",
+   "kind": "new",
+   "site": "Siemens Healthineers – 'Bayern' label",
+   "star": false,
+   "title": "Global Deliver Process & Digitalization Support",
+   "url": "https://careers.siemens-healthineers.com/global/en/job/P-101466/Global-Deliver-Process-Digitalization-Support"
+  },
+  {
+   "at": "2026-12-02T16:40:40+00:00",
+   "kind": "new",
+   "site": "Siemens Healthineers – Bavaria",
+   "star": true,
+   "title": "Werkstudent*in (w/m/d) UX Research & Usability",
+   "url": "https://careers.siemens-healthineers.com/global/en/job/P-101280/Werkstudent-in-w-m-d-UX-Research-Usability"
+  },
+  {
+   "at": "2026-12-02T16:40:40+00:00",
+   "kind": "text",
+   "site": "Volkswagen Group – Audi",
+   "star": true,
+   "title": "2 new text line(s), e.g. Praktikum - Machine Learning für humanoide Roboter (w/m/d)",
+   "url": "https://careers.audi.com/desktop.html#/SEARCH/SIMPLE/"
+  },
+  {
+   "at": "2026-12-02T16:40:40+00:00",
+   "kind": "possible",
+   "site": "Synopsys – Bavaria",
+   "star": false,
+   "title": "Applications Engineering, Principal Engineer (Design Compiler)",
+   "url": "https://careers.synopsys.com/location/bavaria-jobs/44408/2921044-2951839/3"
+  },
+  {
+   "at": "2026-12-02T16:40:40+00:00",
+   "kind": "possible",
+   "site": "Synopsys – Bavaria",
+   "star": false,
+   "title": "Validation/Verification Eng, Sr Engineer",
+   "url": "https://careers.synopsys.com/location/bavaria-jobs/44408/2921044-2951839/3"
   }
  ],
  "last_missing_parts": [],
- "last_run": "2026-12-02T16:30:09+00:00",
+ "last_run": "2026-12-02T16:45:03+00:00",
  "last_skipped": 0,
  "last_summary_for": "2026-12-01",
- "runs": 71,
+ "runs": 72,
  "tg_offset": 297408924
 }
