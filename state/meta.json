@@ -1,5 +1,5 @@
 {
- "alerts": 144,
+ "alerts": 149,
  "commands_set": true,
  "events": [
   {
@@ -993,12 +993,60 @@
    "star": false,
    "title": "Erősáramú villamosmérnök",
    "url": "https://jobs.smartrecruiters.com/DENSOINTERNATIONALEUROPE/744000101831345-erosaramu-villamosmernok"
+  },
+  {
+   "at": "2026-12-02T09:12:33+00:00",
+   "kind": "possible",
+   "site": "MTU Aero Engines",
+   "star": false,
+   "title": "Senior Manager Global Business Services Transition (all genders)",
+   "url": "https://www.mtu.de/careers/online-job-market/s/all/all/all/all/"
+  },
+  {
+   "at": "2026-12-02T09:12:33+00:00",
+   "kind": "possible",
+   "site": "MTU Aero Engines",
+   "star": false,
+   "title": "Senior Manager Global Business Services Implementation (all genders)",
+   "url": "https://www.mtu.de/careers/online-job-market/s/all/all/all/all/"
+  },
+  {
+   "at": "2026-12-02T09:10:33+00:00",
+   "kind": "new",
+   "site": "Mercedes-Benz – Stuttgart area",
+   "star": false,
+   "title": "Volljurist*in Arbeitsrecht Labor Relations & Future of Work Mercedes-Benz Group AG Headquarters, Stuttgart Start from: 01.01.2027",
+   "url": "https://jobs.mercedes-benz.com/enUS/volljuristin-arbeitsrecht-labor-relations-and-future-of-work-249555-mer0004a2s"
+  },
+  {
+   "at": "2026-12-02T09:09:59+00:00",
+   "kind": "text",
+   "site": "Bosch – Ingolstadt",
+   "star": false,
+   "title": "1 new text line(s), e.g. es befindet sich ein Roboter im selben Netzwerk (IP 20.59.221.153) wie Sie",
+   "url": "https://jobs.bosch.com/en/?country=de&location=Ingolstadt"
+  },
+  {
+   "at": "2026-12-02T09:09:59+00:00",
+   "kind": "new",
+   "site": "Siemens AG – Germany",
+   "star": true,
+   "title": "Aufbereitet: Working Student (f/m/d) / Intern: Siemens AI Lab – Tech Ecosystem Management",
+   "url": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/530726"
+  },
+  {
+   "at": "2026-12-02T09:11:05+00:00",
+   "kind": "text",
+   "site": "Bosch – Murrhardt",
+   "star": false,
+   "title": "1 new text line(s), e.g. es befindet sich ein Roboter im selben Netzwerk (IP 130.131.237.132) wie Sie",
+   "url": "https://jobs.bosch.com/en/?country=de&location=Murrhardt"
   }
  ],
  "last_missing_parts": [],
- "last_run": "2026-12-02T08:58:15+00:00",
+ "last_run": "2026-12-02T09:12:49+00:00",
  "last_skipped": 0,
  "last_summary_for": "2026-12-01",
- "runs": 40,
+ "runs": 41,
  "tg_offset": 297408924
 }
