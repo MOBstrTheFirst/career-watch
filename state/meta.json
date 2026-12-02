@@ -1,5 +1,5 @@
 {
- "alerts": 205,
+ "alerts": 209,
  "commands_set": true,
  "events": [
   {
@@ -2753,12 +2753,20 @@
    "star": true,
    "title": "Working Student (m/w/d) im Bereich Contract Services",
    "url": "https://new.diehl.com/career/de/jobs-bewerbung/stellenboerse?q=&d=&co%5B%5D=DE%3A%3AAnsbach&co%5B%5D=DE%3A%3ADeutschlandweit&co%5B%5D=DE%3A%3ADonauw%C3%B6rth&co%5B%5D=DE%3A%3ADunningen&co%5B%5D=DE%3A%3ADunningen-Seedorf&co%5B%5D=DE%3A%3AGermany&co%5B%5D=DE%3A%3AGilching&co%5B%5D=DE%3A%3AHeilbronn&co%5B%5D=DE%3A%3ALaupheim&co%5B%5D=DE%3A%3AMetropolregion+N%C3%BCrnberg&co%5B%5D=DE%3A%3ANuremberg&co%5B%5D=DE%3A%3AN%C3%BCrnberg&co%5B%5D=DE%3A%3AOttobrunn&co%5B%5D=DE%3A%3AR%C3%B6thenbach+a.d.+Pegnitz&co%5B%5D=DE%3A%3ASchrobenhausen&area=&r=75&o=date_desc"
+  },
+  {
+   "at": "2026-12-02T11:58:14+00:00",
+   "kind": "new",
+   "site": "Siemens AG – Germany",
+   "star": true,
+   "title": "Werkstudent (w/m/d) Kommunikation für Foundational Technologies",
+   "url": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/530942"
   }
  ],
  "last_missing_parts": [],
- "last_run": "2026-12-02T11:44:35+00:00",
+ "last_run": "2026-12-02T12:00:01+00:00",
  "last_skipped": 0,
  "last_summary_for": "2026-12-01",
- "runs": 52,
+ "runs": 53,
  "tg_offset": 297408924
 }
