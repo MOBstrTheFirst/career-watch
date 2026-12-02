@@ -1,5 +1,5 @@
 {
- "alerts": 280,
+ "alerts": 287,
  "commands_set": true,
  "events": [
   {
@@ -3345,12 +3345,36 @@
    "star": false,
    "title": "View Job",
    "url": "https://www.hitachirail.com/careers/vacancies/job-details?jobId=R1012904_Stuttgart%2C+Baden-W%C3%BCrttemberg%2C+Germany"
+  },
+  {
+   "at": "2026-12-02T14:41:58+00:00",
+   "kind": "text",
+   "site": "Bosch – Stuttgart - Ost",
+   "star": false,
+   "title": "1 new text line(s), e.g. es befindet sich ein Roboter im selben Netzwerk (IP 135.119.111.66) wie Sie",
+   "url": "https://jobs.bosch.com/en/?country=de&location=Stuttgart%20-%20Ost"
+  },
+  {
+   "at": "2026-12-02T14:41:58+00:00",
+   "kind": "text",
+   "site": "Bosch – deutschlandweit",
+   "star": false,
+   "title": "1 new text line(s), e.g. es befindet sich ein Roboter im selben Netzwerk (IP 135.119.111.66) wie Sie",
+   "url": "https://jobs.bosch.com/en/?country=de&location=deutschlandweit"
+  },
+  {
+   "at": "2026-12-02T14:40:37+00:00",
+   "kind": "text",
+   "site": "Bosch – Murrhardt",
+   "star": false,
+   "title": "1 new text line(s), e.g. es befindet sich ein Roboter im selben Netzwerk (IP 20.169.94.165) wie Sie",
+   "url": "https://jobs.bosch.com/en/?country=de&location=Murrhardt"
   }
  ],
  "last_missing_parts": [],
- "last_run": "2026-12-02T14:30:17+00:00",
+ "last_run": "2026-12-02T14:42:25+00:00",
  "last_skipped": 0,
  "last_summary_for": "2026-12-01",
- "runs": 63,
+ "runs": 64,
  "tg_offset": 297408924
 }
