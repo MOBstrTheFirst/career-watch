@@ -1,5 +1,5 @@
 {
- "alerts": 335,
+ "alerts": 338,
  "commands_set": true,
  "events": [
   {
@@ -3721,12 +3721,36 @@
    "star": false,
    "title": "https://www.rheinmetall.com/de/job/stellvertretender_betriebsmeister_produktion_antriebssysteme__m_w_d_/1239059",
    "url": "https://www.rheinmetall.com/de/job/stellvertretender_betriebsmeister_produktion_antriebssysteme__m_w_d_/1239059"
+  },
+  {
+   "at": "2026-12-02T16:26:48+00:00",
+   "kind": "new",
+   "site": "Siemens Healthineers – 'Bayern' label",
+   "star": false,
+   "title": "Mechanical Engineer",
+   "url": "https://careers.siemens-healthineers.com/global/en/job/P-101157/Mechanical-Engineer"
+  },
+  {
+   "at": "2026-12-02T16:25:45+00:00",
+   "kind": "new",
+   "site": "Infineon Technologies – Munich/Neubiberg (+Augsburg, 80 km radius)",
+   "star": true,
+   "title": "Working Student - Automation and AI Engineering for Support Workflows (f/m/div) München HRC1908617",
+   "url": "https://jobs.infineon.com/careers/job/563808972434636?domain=infineon.com"
+  },
+  {
+   "at": "2026-12-02T16:25:45+00:00",
+   "kind": "new",
+   "site": "Infineon Technologies – Munich/Neubiberg (+Augsburg, 80 km radius)",
+   "star": true,
+   "title": "Internship - AI-driven Solution for Product Engineering Work Packages Singapur HRC1706243 Hybrid",
+   "url": "https://jobs.infineon.com/careers/job/563808971532614?domain=infineon.com"
   }
  ],
  "last_missing_parts": [],
- "last_run": "2026-12-02T16:12:26+00:00",
+ "last_run": "2026-12-02T16:30:09+00:00",
  "last_skipped": 0,
  "last_summary_for": "2026-12-01",
- "runs": 70,
+ "runs": 71,
  "tg_offset": 297408924
 }
