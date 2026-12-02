@@ -1,5 +1,5 @@
 {
- "alerts": 240,
+ "alerts": 246,
  "commands_set": true,
  "events": [
   {
@@ -3025,12 +3025,68 @@
    "star": false,
    "title": "Senior Area Sales Professional (f/m/d)",
    "url": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/528834"
+  },
+  {
+   "at": "2026-12-02T13:10:54+00:00",
+   "kind": "new",
+   "site": "Siemens Energy",
+   "star": false,
+   "title": "SAP Software License Manager (f/m/d)",
+   "url": "https://jobs.omterra.com/en_US/jobs/FolderDetail/SAP-Software-License-Manager-f-m-d/298969"
+  },
+  {
+   "at": "2026-12-02T13:08:57+00:00",
+   "kind": "new",
+   "site": "Fraunhofer (central portal) – München",
+   "star": false,
+   "title": "Research Scientist / PostDoc (all genders) - Biochemie bakterieller Oberflächenstrukturen",
+   "url": "https://jobs.fraunhofer.de/job/M%C3%BCnchen-Research-Scientist-PostDoc-%28all-genders%29-Biochemie-bakterieller-Oberfl%C3%A4chenstrukturen-80799/1462583733"
+  },
+  {
+   "at": "2026-12-02T13:14:50+00:00",
+   "kind": "new",
+   "site": "Infineon Technologies – Munich/Neubiberg (+Augsburg, 80 km radius)",
+   "star": true,
+   "title": "Doctoral Thesis - Superconducting Qubits (f/m/div) München, Deutschland HRC1912025 Hybrid",
+   "url": "https://jobs.infineon.com/careers/job/563808972452967?domain=infineon.com"
+  },
+  {
+   "at": "2026-12-02T13:14:50+00:00",
+   "kind": "new",
+   "site": "Infineon Technologies – Munich/Neubiberg (+Augsburg, 80 km radius)",
+   "star": true,
+   "title": "Master’s Working Student in Analog Mixed Signal (f/m/div) Bukarest HRC1889292 Hybrid",
+   "url": "https://jobs.infineon.com/careers/job/563808972375881?domain=infineon.com"
+  },
+  {
+   "at": "2026-12-02T13:14:50+00:00",
+   "kind": "new",
+   "site": "Infineon Technologies – Munich/Neubiberg (+Augsburg, 80 km radius)",
+   "star": true,
+   "title": "Praktika, Werkstudententätigkeiten und Abschlussarbeiten am Standort Warstein Warstein, Deutschland 563808972253188 Hybrid",
+   "url": "https://jobs.infineon.com/careers/job/563808972253188?domain=infineon.com"
+  },
+  {
+   "at": "2026-12-02T13:14:50+00:00",
+   "kind": "new",
+   "site": "Microchip Technology",
+   "star": false,
+   "title": "Principal Engineer - Design",
+   "url": "https://wd5.myworkdaysite.com/de-DE/recruiting/microchiphr/External/job/Germany---Neu-Ulm/Principal-Engineer---Design_R5113-26?locations=df8f2155125a013c9ccd35851001a729&locations=cbdaac00f38f01cf6bcc01b18535ba37&locations=cbdaac00f38f0153faa86cb185350a38&locations=cbdaac00f38f0179aafd07b18535bf37&locations=cbdaac00f38f0150518656b18535fb37&locations=be502edcef7701b90abc7ead966ecf1d"
+  },
+  {
+   "at": "2026-12-02T13:10:25+00:00",
+   "kind": "text",
+   "site": "Bosch – Murrhardt",
+   "star": false,
+   "title": "1 new text line(s), e.g. es befindet sich ein Roboter im selben Netzwerk (IP 20.49.15.123) wie Sie",
+   "url": "https://jobs.bosch.com/en/?country=de&location=Murrhardt"
   }
  ],
  "last_missing_parts": [],
- "last_run": "2026-12-02T13:01:07+00:00",
+ "last_run": "2026-12-02T13:15:16+00:00",
  "last_skipped": 0,
  "last_summary_for": "2026-12-01",
- "runs": 57,
+ "runs": 58,
  "tg_offset": 297408924
 }
