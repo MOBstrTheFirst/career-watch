@@ -1,5 +1,5 @@
 {
- "alerts": 165,
+ "alerts": 170,
  "commands_set": true,
  "events": [
   {
@@ -1145,12 +1145,44 @@
    "star": true,
    "title": "Working Student – Program Management Automative Microcontrollers (f/m/div) München HRC1900081",
    "url": "https://jobs.infineon.com/careers/job/563808972414574?domain=infineon.com"
+  },
+  {
+   "at": "2026-12-02T10:11:29+00:00",
+   "kind": "possible",
+   "site": "MTU Aero Engines",
+   "star": false,
+   "title": "Senior Manager Global Business Services Implementation Lead (all genders)",
+   "url": "https://www.mtu.de/careers/online-job-market/s/all/all/all/all/"
+  },
+  {
+   "at": "2026-12-02T10:14:34+00:00",
+   "kind": "new",
+   "site": "Fraunhofer (central portal) – München",
+   "star": false,
+   "title": "Technische Laborassistenz (CTA/BTA/MTLA) (all genders)",
+   "url": "https://jobs.fraunhofer.de/job/M%C3%BCnchen-Technische-Laborassistenz-%28CTABTAMTLA%29-%28all-genders%29-80799/1462503933"
+  },
+  {
+   "at": "2026-12-02T10:10:27+00:00",
+   "kind": "text",
+   "site": "Bosch – Ingolstadt",
+   "star": false,
+   "title": "1 new text line(s), e.g. es befindet sich ein Roboter im selben Netzwerk (IP 104.209.7.211) wie Sie",
+   "url": "https://jobs.bosch.com/en/?country=de&location=Ingolstadt"
+  },
+  {
+   "at": "2026-12-02T10:10:07+00:00",
+   "kind": "text",
+   "site": "Bosch – Murrhardt",
+   "star": false,
+   "title": "1 new text line(s), e.g. es befindet sich ein Roboter im selben Netzwerk (IP 135.232.118.61) wie Sie",
+   "url": "https://jobs.bosch.com/en/?country=de&location=Murrhardt"
   }
  ],
  "last_missing_parts": [],
- "last_run": "2026-12-02T09:55:59+00:00",
+ "last_run": "2026-12-02T10:15:02+00:00",
  "last_skipped": 0,
  "last_summary_for": "2026-12-01",
- "runs": 45,
+ "runs": 46,
  "tg_offset": 297408924
 }
