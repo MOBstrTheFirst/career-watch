@@ -128,6 +128,62 @@ filter:
     - Gehaltsabrechnung
     - Compensation & Benefits
     - Learning & Development
+    # office jobs (added 2026-12-02)
+    - Einkauf
+    - Procurement
+    - Purchas               # Purchasing, Purchaser
+    - Beschaffung
+    - Sourcing
+    - Lieferantenmanagement
+    - Sales                 # also After Sales, Sales Support
+    - Vertrieb
+    - Key Account
+    - Account Manag
+    - Controlling
+    - '\bController\b'      # finance controller - not "Mikrocontroller"
+    - Finance
+    - Finanz
+    - Accounting
+    - Buchhaltung
+    - Rechnungswesen
+    - Supply Chain
+    - '\bLogistik'         # not "Laborlogistik"
+    - '\bLogistics'
+    - Business Development
+    - Change Management
+    - Corporate Strategy
+    - Unternehmensstrategie
+    - M&A
+    - Consulting
+    - Unternehmensberatung
+    - Facility Manag
+    - Gebäudemanagement
+    - Real Estate
+    - Immobilien
+    - Contract Manag
+    - Vertragsmanagement
+    - Customer Service
+    - Kundenservice
+    - '\bAssistenz'         # not "Fahrerassistenz"
+    - Sekretariat
+    - Office Manag
+    - Veranstaltung
+    - Nachhaltigkeit
+    - Sustainability
+    - Arbeitssicherheit
+    - '\bUX\b'
+    - UI Design
+    - 'UI/UX'
+    - Rechtsreferendar
+    - Jurist
+    - '\bElektroniker'      # trade job - not "Elektronikentwickler"
+    - meister               # Meister, Industriemeister
+    - Facharbeiter
+    - Bauleit               # Bauleiter, Bauleitung
+    # product management (added 2026-12-02)
+    - Produktmanagement
+    - Produktmanager
+    - Product Manag
   show:
     # student jobs
     - Werkstudent           # Werkstudent, Werkstudentin, Werkstudent*in
@@ -145,6 +201,11 @@ filter:
     - "master.{0,3}thesis"  # Master thesis, Master's thesis
     - Abschlussarbeit
     - Thesis
+    - Studienarbeit
+    - Projektarbeit
+    - Forschungsarbeit
+    - Semesterarbeit
+    - Diplomarbeit
     # internship (Schülerpraktikum is removed above)
     - Praktikum             # also Pflichtpraktikum
     - Praktikant
@@ -163,8 +224,7 @@ filter:
     - mmWave
     - Millimeterwelle
     - 'millimet(er|re)[ -]?wave'
-    - Antenne
-    - Antenna
+    - '(?<!liefer)antenn'   # Antenne, Antenna - not "Lieferantennetzwerk"
     - Radar
     - EMV
     - EMC
@@ -188,6 +248,40 @@ filter:
     - CST
     - Netzwerkanalysator
     - Network Analyzer
+    # technical fields close to RF (added 2026-12-02)
+    - Hardware              # Hardware, Hardwareentwicklung
+    - '\bAnalog'
+    - 'mixed[ -]?signal'
+    - '\bIC[ -]?Design'
+    - 'chip[ -]?design'
+    - Signalverarbeitung
+    - Signal Processing
+    - DSP
+    - Nachrichtentechnik
+    - Kommunikationstechnik
+    - Communication System
+    - '\bFunk(?!tion)'      # Funkgerät, Funkortung - not "Funktion"
+    - '\bRadio\b'           # not "Radiology"
+    - GNSS
+    - Navigation
+    - Avionik
+    - Avionic
+    - Messtechnik
+    - Measurement
+    - Elektrotechnik
+    - Electrical Engineer
+    - PCB
+    - Leiterplatte
+    - Elektronikentwickl   # Elektronikentwicklung, Elektronikentwickler
+    - Electronics Engineer
+    # entry-level jobs (added 2026-12-02)
+    - Absolvent
+    - Berufseinst
+    - Graduate
+    - 'entry[ -]level'
+    - Early Career
+    - Junior
+    - Trainee
 
 sites:
 
@@ -352,6 +446,7 @@ sites:
   - name: "Bosch – Abstatt bei Stuttgart"
     url: "https://jobs.bosch.com/en/?country=de&location=Abstatt%20bei%20Stuttgart"
     js: auto
+    mode: links
     link_pattern: "/en/job/REF"
     group: "Priority 1"
 
@@ -360,6 +455,7 @@ sites:
   - name: "Bosch – Ansbach"
     url: "https://jobs.bosch.com/en/?country=de&location=Ansbach"
     js: auto
+    mode: links
     link_pattern: "/en/job/REF"
     group: "Priority 1"
 
@@ -368,6 +464,7 @@ sites:
   - name: "Bosch – Augsburg"
     url: "https://jobs.bosch.com/en/?country=de&location=Augsburg"
     js: auto
+    mode: links
     link_pattern: "/en/job/REF"
     group: "Priority 1"
 
@@ -376,6 +473,7 @@ sites:
   - name: "Bosch – Augsfeld"
     url: "https://jobs.bosch.com/en/?country=de&location=Augsfeld"
     js: auto
+    mode: links
     link_pattern: "/en/job/REF"
     group: "Priority 1"
 
@@ -384,6 +482,7 @@ sites:
   - name: "Bosch – Bamberg"
     url: "https://jobs.bosch.com/en/?country=de&location=Bamberg"
     js: auto
+    mode: links
     link_pattern: "/en/job/REF"
     group: "Priority 1"
 
@@ -392,6 +491,7 @@ sites:
   - name: "Bosch – Bietigheim - Bissingen"
     url: "https://jobs.bosch.com/en/?country=de&location=Bietigheim%20-%20Bissingen"
     js: auto
+    mode: links
     link_pattern: "/en/job/REF"
     group: "Priority 1"
 
@@ -400,6 +500,7 @@ sites:
   - name: "Bosch – Blaichach"
     url: "https://jobs.bosch.com/en/?country=de&location=Blaichach"
     js: auto
+    mode: links
     link_pattern: "/en/job/REF"
     group: "Priority 1"
 
@@ -408,6 +509,7 @@ sites:
   - name: "Bosch – Bühl/Bühlertal"
     url: "https://jobs.bosch.com/en/?country=de&location=B%C3%BChl/B%C3%BChlertal"
     js: auto
+    mode: links
     link_pattern: "/en/job/REF"
     group: "Priority 1"
 
@@ -416,6 +518,7 @@ sites:
   - name: "Bosch – Elchingen bei Ulm"
     url: "https://jobs.bosch.com/en/?country=de&location=Elchingen%20bei%20Ulm"
     js: auto
+    mode: links
     link_pattern: "/en/job/REF"
     group: "Priority 1"
 
@@ -424,6 +527,7 @@ sites:
   - name: "Bosch – Erbach"
     url: "https://jobs.bosch.com/en/?country=de&location=Erbach"
     js: auto
+    mode: links
     link_pattern: "/en/job/REF"
     group: "Priority 1"
 
@@ -432,6 +536,7 @@ sites:
   - name: "Bosch – Esslingen"
     url: "https://jobs.bosch.com/en/?country=de&location=Esslingen"
     js: auto
+    mode: links
     link_pattern: "/en/job/REF"
     group: "Priority 1"
 
@@ -440,6 +545,7 @@ sites:
   - name: "Bosch – Gerlingen"
     url: "https://jobs.bosch.com/en/?country=de&location=Gerlingen"
     js: auto
+    mode: links
     link_pattern: "/en/job/REF"
     group: "Priority 1"
 
@@ -448,6 +554,7 @@ sites:
   - name: "Bosch – Gerlingen - Schillerhöhe"
     url: "https://jobs.bosch.com/en/?country=de&location=Gerlingen%20-%20Schillerh%C3%B6he"
     js: auto
+    mode: links
     link_pattern: "/en/job/REF"
     group: "Priority 1"
 
@@ -456,6 +563,7 @@ sites:
   - name: "Bosch – Gunzenhausen"
     url: "https://jobs.bosch.com/en/?country=de&location=Gunzenhausen"
     js: auto
+    mode: links
     link_pattern: "/en/job/REF"
     group: "Priority 1"
 
@@ -464,6 +572,7 @@ sites:
   - name: "Bosch – Horb am Neckar"
     url: "https://jobs.bosch.com/en/?country=de&location=Horb%20am%20Neckar"
     js: auto
+    mode: links
     link_pattern: "/en/job/REF"
     group: "Priority 1"
 
@@ -472,6 +581,7 @@ sites:
   - name: "Bosch – Ingolstadt"
     url: "https://jobs.bosch.com/en/?country=de&location=Ingolstadt"
     js: auto
+    mode: links
     link_pattern: "/en/job/REF"
     group: "Priority 1"
 
@@ -480,6 +590,7 @@ sites:
   - name: "Bosch – Karlsruhe"
     url: "https://jobs.bosch.com/en/?country=de&location=Karlsruhe"
     js: auto
+    mode: links
     link_pattern: "/en/job/REF"
     group: "Priority 1"
 
@@ -488,6 +599,7 @@ sites:
   - name: "Bosch – Kempten - St.Mang"
     url: "https://jobs.bosch.com/en/?country=de&location=Kempten%20-%20St.Mang"
     js: auto
+    mode: links
     link_pattern: "/en/job/REF"
     group: "Priority 1"
 
@@ -496,6 +608,7 @@ sites:
   - name: "Bosch – Landshut"
     url: "https://jobs.bosch.com/en/?country=de&location=Landshut"
     js: auto
+    mode: links
     link_pattern: "/en/job/REF"
     group: "Priority 1"
 
@@ -504,6 +617,7 @@ sites:
   - name: "Bosch – Leinfelden - Echterdingen"
     url: "https://jobs.bosch.com/en/?country=de&location=Leinfelden%20-%20Echterdingen"
     js: auto
+    mode: links
     link_pattern: "/en/job/REF"
     group: "Priority 1"
 
@@ -512,6 +626,7 @@ sites:
   - name: "Bosch – Leonberg"
     url: "https://jobs.bosch.com/en/?country=de&location=Leonberg"
     js: auto
+    mode: links
     link_pattern: "/en/job/REF"
     group: "Priority 1"
 
@@ -520,6 +635,7 @@ sites:
   - name: "Bosch – Lohr am Main"
     url: "https://jobs.bosch.com/en/?country=de&location=Lohr%20am%20Main"
     js: auto
+    mode: links
     link_pattern: "/en/job/REF"
     group: "Priority 1"
 
@@ -528,6 +644,7 @@ sites:
   - name: "Bosch – Ludwigsburg"
     url: "https://jobs.bosch.com/en/?country=de&location=Ludwigsburg"
     js: auto
+    mode: links
     link_pattern: "/en/job/REF"
     group: "Priority 1"
 
@@ -536,6 +653,7 @@ sites:
   - name: "Bosch – München - Mitte"
     url: "https://jobs.bosch.com/en/?country=de&location=M%C3%BCnchen%20-%20Mitte"
     js: auto
+    mode: links
     link_pattern: "/en/job/REF"
     group: "Priority 1"
 
@@ -544,6 +662,7 @@ sites:
   - name: "Bosch – München – Neuperlach"
     url: "https://jobs.bosch.com/en/?country=de&location=M%C3%BCnchen%20%E2%80%93%20Neuperlach"
     js: auto
+    mode: links
     link_pattern: "/en/job/REF"
     group: "Priority 1"
 
@@ -552,6 +671,7 @@ sites:
   - name: "Bosch – Murrhardt"
     url: "https://jobs.bosch.com/en/?country=de&location=Murrhardt"
     js: auto
+    mode: links
     link_pattern: "/en/job/REF"
     group: "Priority 1"
 
@@ -560,6 +680,7 @@ sites:
   - name: "Bosch – Nürnberg"
     url: "https://jobs.bosch.com/en/?country=de&location=N%C3%BCrnberg"
     js: auto
+    mode: links
     link_pattern: "/en/job/REF"
     group: "Priority 1"
 
@@ -568,6 +689,7 @@ sites:
   - name: "Bosch – Nürnberg - Nord"
     url: "https://jobs.bosch.com/en/?country=de&location=N%C3%BCrnberg%20-%20Nord"
     js: auto
+    mode: links
     link_pattern: "/en/job/REF"
     group: "Priority 1"
 
@@ -576,6 +698,7 @@ sites:
   - name: "Bosch – Nürnberg – Nordring"
     url: "https://jobs.bosch.com/en/?country=de&location=N%C3%BCrnberg%20%E2%80%93%20Nordring"
     js: auto
+    mode: links
     link_pattern: "/en/job/REF"
     group: "Priority 1"
 
@@ -584,6 +707,7 @@ sites:
   - name: "Bosch – Plochingen bei Stuttgart"
     url: "https://jobs.bosch.com/en/?country=de&location=Plochingen%20bei%20Stuttgart"
     js: auto
+    mode: links
     link_pattern: "/en/job/REF"
     group: "Priority 1"
 
@@ -592,6 +716,7 @@ sites:
   - name: "Bosch – Regensburg"
     url: "https://jobs.bosch.com/en/?country=de&location=Regensburg"
     js: auto
+    mode: links
     link_pattern: "/en/job/REF"
     group: "Priority 1"
 
@@ -600,6 +725,7 @@ sites:
   - name: "Bosch – Renningen"
     url: "https://jobs.bosch.com/en/?country=de&location=Renningen"
     js: auto
+    mode: links
     link_pattern: "/en/job/REF"
     group: "Priority 1"
 
@@ -608,6 +734,7 @@ sites:
   - name: "Bosch – Reutlingen - Kusterdingen"
     url: "https://jobs.bosch.com/en/?country=de&location=Reutlingen%20-%20Kusterdingen"
     js: auto
+    mode: links
     link_pattern: "/en/job/REF"
     group: "Priority 1"
 
@@ -616,6 +743,7 @@ sites:
   - name: "Bosch – Schwäbisch Gmünd"
     url: "https://jobs.bosch.com/en/?country=de&location=Schw%C3%A4bisch%20Gm%C3%BCnd"
     js: auto
+    mode: links
     link_pattern: "/en/job/REF"
     group: "Priority 1"
 
@@ -624,6 +752,7 @@ sites:
   - name: "Bosch – Schweinfurt"
     url: "https://jobs.bosch.com/en/?country=de&location=Schweinfurt"
     js: auto
+    mode: links
     link_pattern: "/en/job/REF"
     group: "Priority 1"
 
@@ -632,6 +761,7 @@ sites:
   - name: "Bosch – Schwieberdingen"
     url: "https://jobs.bosch.com/en/?country=de&location=Schwieberdingen"
     js: auto
+    mode: links
     link_pattern: "/en/job/REF"
     group: "Priority 1"
 
@@ -640,6 +770,7 @@ sites:
   - name: "Bosch – Stuttgart - Feuerbach"
     url: "https://jobs.bosch.com/en/?country=de&location=Stuttgart%20-%20Feuerbach"
     js: auto
+    mode: links
     link_pattern: "/en/job/REF"
     group: "Priority 1"
 
@@ -648,6 +779,7 @@ sites:
   - name: "Bosch – Stuttgart - Mitte"
     url: "https://jobs.bosch.com/en/?country=de&location=Stuttgart%20-%20Mitte"
     js: auto
+    mode: links
     link_pattern: "/en/job/REF"
     group: "Priority 1"
 
@@ -656,6 +788,7 @@ sites:
   - name: "Bosch – Stuttgart - Ost"
     url: "https://jobs.bosch.com/en/?country=de&location=Stuttgart%20-%20Ost"
     js: auto
+    mode: links
     link_pattern: "/en/job/REF"
     group: "Priority 1"
 
@@ -664,6 +797,7 @@ sites:
   - name: "Bosch – Stuttgart - Weilimdorf"
     url: "https://jobs.bosch.com/en/?country=de&location=Stuttgart%20-%20Weilimdorf"
     js: auto
+    mode: links
     link_pattern: "/en/job/REF"
     group: "Priority 1"
 
@@ -672,6 +806,7 @@ sites:
   - name: "Bosch – Traunstein"
     url: "https://jobs.bosch.com/en/?country=de&location=Traunstein"
     js: auto
+    mode: links
     link_pattern: "/en/job/REF"
     group: "Priority 1"
 
@@ -680,6 +815,7 @@ sites:
   - name: "Bosch – Ulm"
     url: "https://jobs.bosch.com/en/?country=de&location=Ulm"
     js: auto
+    mode: links
     link_pattern: "/en/job/REF"
     group: "Priority 1"
 
@@ -688,6 +824,7 @@ sites:
   - name: "Bosch – Waiblingen - Alte Bundesstraße"
     url: "https://jobs.bosch.com/en/?country=de&location=Waiblingen%20-%20Alte%20Bundesstra%C3%9Fe"
     js: auto
+    mode: links
     link_pattern: "/en/job/REF"
     group: "Priority 1"
 
@@ -696,6 +833,7 @@ sites:
   - name: "Bosch – Waltenhofen"
     url: "https://jobs.bosch.com/en/?country=de&location=Waltenhofen"
     js: auto
+    mode: links
     link_pattern: "/en/job/REF"
     group: "Priority 1"
 
@@ -704,6 +842,7 @@ sites:
   - name: "Bosch – Walldorf"
     url: "https://jobs.bosch.com/en/?country=de&location=Walldorf"
     js: auto
+    mode: links
     link_pattern: "/en/job/REF"
     group: "Priority 1"
 
@@ -712,6 +851,7 @@ sites:
   - name: "Bosch – Wernau"
     url: "https://jobs.bosch.com/en/?country=de&location=Wernau"
     js: auto
+    mode: links
     link_pattern: "/en/job/REF"
     group: "Priority 1"
 
@@ -720,6 +860,7 @@ sites:
   - name: "Bosch – Würzburg"
     url: "https://jobs.bosch.com/en/?country=de&location=W%C3%BCrzburg"
     js: auto
+    mode: links
     link_pattern: "/en/job/REF"
     group: "Priority 1"
 
@@ -728,6 +869,7 @@ sites:
   - name: "Bosch – deutschlandweit"
     url: "https://jobs.bosch.com/en/?country=de&location=deutschlandweit"
     js: auto
+    mode: links
     link_pattern: "/en/job/REF"
     group: "Priority 1"
 
@@ -887,7 +1029,14 @@ sites:
   - name: "Volkswagen Group – Audi"
     url: "https://careers.audi.com/desktop.html#/SEARCH/SIMPLE/"
     js: true
-    mode: text
+    mode: links
+    items:
+      selector: "li.jobListItem"
+      title: ".title"
+      id_attr: "data-id"
+      url: "https://careers.audi.com/index.html?jobId={id}"
+    click_text: "Show me the next 20 jobs"
+    clicks: 2
     group: "Priority 1"
 
   # tested: 2026-11-05: Standort list read; facetFilters filter7 with 42 sites → 248 jobs (731 total). sortBy=date (Neueste). 10 per page.
@@ -953,6 +1102,7 @@ sites:
   - name: "Sony Group"
     url: "https://sonyglobal.wd1.myworkdayjobs.com/SonyGlobalCareers?locations=57cdddb793e410013a1821be79a20000&locations=6581fffc6d8610013a2fa2b844820000"
     js: true
+    mode: links
     link_pattern: "/SonyGlobalCareers/job/"
     group: "Priority 2"
 
@@ -1106,7 +1256,9 @@ sites:
   - name: "Taiwan Semiconductor (TSMC)"
     url: "https://careers.tsmc.com/en_US/careers/SearchJobs/?1277=%5B4762540%5D&1277_format=812&listFilterMode=1"
     js: true
+    mode: links
     link_pattern: "/careers/JobDetail/"
+    pages: ["&jobRecordsPerPage=10&jobOffset=0", "&jobRecordsPerPage=10&jobOffset=10", "&jobRecordsPerPage=10&jobOffset=20"]
     group: "Priority 3"
 
   # tested: 2026-11-04: ~18 jobs Europe-wide, all on one page | 2026-11-05 review: SmartRecruiters page lists ~18 Europe jobs; only German site = Eching

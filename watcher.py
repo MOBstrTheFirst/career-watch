@@ -24,6 +24,12 @@ Optional keys per site in sites.yaml:
   scrolls: 15               # how often the browser scrolls down (default 4) - for lists that load on scroll
   click_text: "Load More"   # browser clicks this button again and again (up to `clicks` times, default 10)
   title_must_contain: "Germany"  # only count job links whose text contains this (pattern, case ignored)
+  items:                    # for sites whose jobs are NOT <a href> links (e.g. Audi): build the link yourself
+    selector: "li.jobListItem"     # CSS selector of one job in the list
+    title: ".title"                # CSS selector of the title inside it (optional: whole item text)
+    id_attr: "data-id"             # attribute with the job's id
+    url: "https://example.com/job?id={id}"   # link template, {id} is replaced
+  mode: links               # only ever report new job links, never page-text changes (recommended)
   link_pattern / js / mode / wait_for as before. Other keys (group, flag, ...) are ignored.
 """
 import argparse
@@ -120,6 +126,11 @@ TG_API = os.getenv("TELEGRAM_API_BASE", "https://api.telegram.org")
 FAIL_ALERT_AFTER = 3        # consecutive failed runs before you get warned
 FORGET_LINK_AFTER_DAYS = 60  # links unseen this long are forgotten
 MIN_TEXT_CHARS = 300        # less visible text than this = page probably not loaded
+# Text that shows a job list is really empty right now (so 0 links is NOT a loading problem)
+EMPTY_RE = re.compile(
+    r"\b0 (result|results|jobs?|treffer|ergebnisse?|stellen|positions?|job offers?)\b|"
+    r"no results|keine (treffer|ergebnisse|stellen|jobs|offenen stellen)|no (open )?(job|jobs|positions|vacancies) "
+    r"(found|available|match)|there are no open job|no matching jobs|0 jobs found|0 job opportunities", re.I)
 # "Access denied" pages of bot-protection services (Akamai, Cloudflare, ...): never watch their text
 BLOCK_RE = re.compile(
     r"errors\.edgesuite\.net|Reference #\d+\.[0-9a-f]+\.\d+|<title>\s*Access Denied|"
@@ -258,12 +269,23 @@ def page_urls(site):
 
 
 # ----------------------------------------------------------------------------- parsing
-def parse_pages(pages, page_url, link_re):
-    """pages = list of (html, base_url). Returns (links, cleaned text lines, text char count, cleaned->raw line)."""
+def parse_pages(pages, page_url, link_re, items=None):
+    """pages = list of (html, base_url). Returns (links, cleaned text lines, text char count, cleaned->raw line).
+    items = optional dict (see `items:` in the header) for job lists without real links."""
     links, lines = {}, []
     own = normalize_url(page_url)
     for raw_html, base in pages:
         soup = BeautifulSoup(raw_html, "lxml")
+        if items:
+            for el in soup.select(items["selector"]):
+                jid = el.get(items.get("id_attr", "data-id"))
+                if not jid:
+                    continue
+                t_el = el.select_one(items["title"]) if items.get("title") else el
+                title = " ".join((t_el or el).get_text(" ", strip=True).split())[:150]
+                u = str(items["url"]).replace("{id}", str(jid))
+                if title and len(title) > len(links.get(u, "")):
+                    links[u] = title
         for a in soup.find_all("a", href=True):
             href = a["href"].strip()
             if not href or SKIP_URL_RE.search(href):
@@ -373,7 +395,10 @@ async def fetch_browser(browser, urls, wait_for=None, scrolls=4, click_text=None
                         btn = page.get_by_text(click_text, exact=False).first
                         if not await btn.is_visible(timeout=2000):
                             break
-                        await btn.click(timeout=5000)
+                        try:
+                            await btn.click(timeout=5000)
+                        except Exception:          # e.g. a cookie banner lies on top of the button
+                            await btn.dispatch_event("click")
                         await page.wait_for_timeout(1500)
                     except Exception:
                         break
@@ -436,7 +461,7 @@ async def _scan_site(site, defaults, client, pool, prev):
     must = re.compile(site["title_must_contain"], re.I) if site.get("title_must_contain") else None
 
     def parse(got):
-        res = parse_pages(got, url, link_re)
+        res = parse_pages(got, url, link_re, site.get("items"))
         if must:                       # e.g. drop jobs from other countries the site shows by mistake
             res = ({u: tt for u, tt in res[0].items() if must.search(tt)},) + tuple(res[1:])
         return res
@@ -612,6 +637,11 @@ def compare(site, prev, cur, mode):
                      last_seen=max(v["last_seen"], old_links[nu]["last_seen"]))
         old_links[nu] = v
     first_run = "line_hashes" not in prev and "line_seen" not in prev
+    # a page watched by text so far that now gets job links for the first time (e.g. after `mode: links`
+    # or `items:` was added): save its current jobs quietly instead of sending them all as "new"
+    if not first_run and prev.get("mode") == "text" and not old_links and cur["links"] \
+            and (mode == "links" or site.get("items")):
+        first_run = True
     today = (datetime.now(timezone.utc).date() - datetime(1970, 1, 1).date()).days
     # text-line memory: hash -> day last seen (old state only had the last run's hashes)
     line_seen = dict(prev.get("line_seen", {}))
@@ -907,7 +937,9 @@ async def scan_part(args, cfg, client, k, n):
         # A page that used to have job links but now has none is suspicious (broken load) -> count as fail.
         real_prev = [u for u, v in prev.get("links", {}).items() if not is_nav_link(u, v.get("title", ""))
                      and not is_action_link(v.get("title", ""))]
-        if prev.get("mode") == "links" and mode == "auto" and not cur["links"] and len(real_prev) >= 3:
+        says_empty = any(EMPTY_RE.search(l) for l in cur.get("lines", []))
+        if prev.get("mode") == "links" and mode in ("auto", "links") and not cur["links"] \
+                and len(real_prev) >= 3 and not says_empty:
             st = state[url]
             st["fails"] = st.get("fails", 0) + 1
             st["last_error"] = "no job links found this time (page may not have loaded)"
