@@ -1,5 +1,5 @@
 {
- "alerts": 318,
+ "alerts": 324,
  "commands_set": true,
  "events": [
   {
@@ -3625,12 +3625,44 @@
    "star": false,
    "title": "1 new text line(s), e.g. es befindet sich ein Roboter im selben Netzwerk (IP 135.119.110.76) wie Sie",
    "url": "https://jobs.bosch.com/en/?country=de&location=Murrhardt"
+  },
+  {
+   "at": "2026-12-02T15:56:28+00:00",
+   "kind": "new",
+   "site": "Volkswagen Group – MAN Truck & Bus",
+   "star": false,
+   "title": "https://jobs.man.eu/job/Data-Scientist-%28wmd%29/7043-de_DE",
+   "url": "https://jobs.man.eu/job/Data-Scientist-%28wmd%29/7043-de_DE"
+  },
+  {
+   "at": "2026-12-02T15:55:10+00:00",
+   "kind": "text",
+   "site": "Bosch – Ingolstadt",
+   "star": false,
+   "title": "1 new text line(s), e.g. es befindet sich ein Roboter im selben Netzwerk (IP 20.109.79.148) wie Sie",
+   "url": "https://jobs.bosch.com/en/?country=de&location=Ingolstadt"
+  },
+  {
+   "at": "2026-12-02T15:55:10+00:00",
+   "kind": "new",
+   "site": "Denso",
+   "star": false,
+   "title": "Material Engineer (m/f/d) – Aluminum",
+   "url": "https://jobs.smartrecruiters.com/DENSOINTERNATIONALEUROPE/744000164825619-material-engineer-m-f-d-aluminum"
+  },
+  {
+   "at": "2026-12-02T15:55:49+00:00",
+   "kind": "text",
+   "site": "Bosch – Murrhardt",
+   "star": false,
+   "title": "1 new text line(s), e.g. es befindet sich ein Roboter im selben Netzwerk (IP 20.169.77.235) wie Sie",
+   "url": "https://jobs.bosch.com/en/?country=de&location=Murrhardt"
   }
  ],
  "last_missing_parts": [],
- "last_run": "2026-12-02T15:41:56+00:00",
+ "last_run": "2026-12-02T15:56:49+00:00",
  "last_skipped": 0,
  "last_summary_for": "2026-12-01",
- "runs": 68,
+ "runs": 69,
  "tg_offset": 297408924
 }
