@@ -1,431 +1,7 @@
 {
- "alerts": 366,
+ "alerts": 370,
  "commands_set": true,
  "events": [
-  {
-   "at": "2026-12-01T23:08:50+00:00",
-   "kind": "text",
-   "site": "Bosch – Stuttgart - Ost",
-   "star": false,
-   "title": "1 new text line(s), e.g. es befindet sich ein Roboter im selben Netzwerk (IP 135.119.237.67) wie Sie",
-   "url": "https://jobs.bosch.com/en/?country=de&location=Stuttgart%20-%20Ost"
-  },
-  {
-   "at": "2026-12-01T23:08:50+00:00",
-   "kind": "text",
-   "site": "Bosch – deutschlandweit",
-   "star": false,
-   "title": "1 new text line(s), e.g. es befindet sich ein Roboter im selben Netzwerk (IP 135.119.237.67) wie Sie",
-   "url": "https://jobs.bosch.com/en/?country=de&location=deutschlandweit"
-  },
-  {
-   "at": "2026-12-01T23:09:49+00:00",
-   "kind": "text",
-   "site": "Bosch – Ingolstadt",
-   "star": false,
-   "title": "1 new text line(s), e.g. es befindet sich ein Roboter im selben Netzwerk (IP 20.64.107.6) wie Sie",
-   "url": "https://jobs.bosch.com/en/?country=de&location=Ingolstadt"
-  },
-  {
-   "at": "2026-12-01T23:25:18+00:00",
-   "kind": "text",
-   "site": "Bosch – Ingolstadt",
-   "star": false,
-   "title": "1 new text line(s), e.g. es befindet sich ein Roboter im selben Netzwerk (IP 172.182.243.55) wie Sie",
-   "url": "https://jobs.bosch.com/en/?country=de&location=Ingolstadt"
-  },
-  {
-   "at": "2026-12-01T23:25:18+00:00",
-   "kind": "new",
-   "site": "Schaeffler – Germany (newest first)",
-   "star": false,
-   "title": "Public Affairs Expert (d/m/w)",
-   "url": "https://jobs.schaeffler.com/job/Berlin-Public-Affairs-Expert-%28dmw%29-10553/1458289533"
-  },
-  {
-   "at": "2026-12-01T23:25:25+00:00",
-   "kind": "text",
-   "site": "Bosch – Murrhardt",
-   "star": false,
-   "title": "1 new text line(s), e.g. es befindet sich ein Roboter im selben Netzwerk (IP 48.217.59.200) wie Sie",
-   "url": "https://jobs.bosch.com/en/?country=de&location=Murrhardt"
-  },
-  {
-   "at": "2026-12-01T23:38:40+00:00",
-   "kind": "text",
-   "site": "Bosch – Stuttgart - Ost",
-   "star": false,
-   "title": "1 new text line(s), e.g. es befindet sich ein Roboter im selben Netzwerk (IP 40.124.233.32) wie Sie",
-   "url": "https://jobs.bosch.com/en/?country=de&location=Stuttgart%20-%20Ost"
-  },
-  {
-   "at": "2026-12-01T23:38:40+00:00",
-   "kind": "text",
-   "site": "Bosch – deutschlandweit",
-   "star": false,
-   "title": "1 new text line(s), e.g. es befindet sich ein Roboter im selben Netzwerk (IP 40.124.233.32) wie Sie",
-   "url": "https://jobs.bosch.com/en/?country=de&location=deutschlandweit"
-  },
-  {
-   "at": "2026-12-01T23:39:59+00:00",
-   "kind": "text",
-   "site": "Bosch – Ingolstadt",
-   "star": false,
-   "title": "1 new text line(s), e.g. es befindet sich ein Roboter im selben Netzwerk (IP 20.169.66.213) wie Sie",
-   "url": "https://jobs.bosch.com/en/?country=de&location=Ingolstadt"
-  },
-  {
-   "at": "2026-12-01T23:54:52+00:00",
-   "kind": "text",
-   "site": "Bosch – Ingolstadt",
-   "star": false,
-   "title": "1 new text line(s), e.g. es befindet sich ein Roboter im selben Netzwerk (IP 20.15.206.225) wie Sie",
-   "url": "https://jobs.bosch.com/en/?country=de&location=Ingolstadt"
-  },
-  {
-   "at": "2026-12-01T23:55:13+00:00",
-   "kind": "text",
-   "site": "Bosch – Murrhardt",
-   "star": false,
-   "title": "1 new text line(s), e.g. es befindet sich ein Roboter im selben Netzwerk (IP 20.119.102.87) wie Sie",
-   "url": "https://jobs.bosch.com/en/?country=de&location=Murrhardt"
-  },
-  {
-   "at": "2026-12-02T00:08:54+00:00",
-   "kind": "text",
-   "site": "Bosch – Stuttgart - Ost",
-   "star": false,
-   "title": "1 new text line(s), e.g. es befindet sich ein Roboter im selben Netzwerk (IP 52.173.13.224) wie Sie",
-   "url": "https://jobs.bosch.com/en/?country=de&location=Stuttgart%20-%20Ost"
-  },
-  {
-   "at": "2026-12-02T00:08:54+00:00",
-   "kind": "text",
-   "site": "Bosch – deutschlandweit",
-   "star": false,
-   "title": "1 new text line(s), e.g. es befindet sich ein Roboter im selben Netzwerk (IP 52.173.13.224) wie Sie",
-   "url": "https://jobs.bosch.com/en/?country=de&location=deutschlandweit"
-  },
-  {
-   "at": "2026-12-02T00:10:17+00:00",
-   "kind": "text",
-   "site": "Bosch – Ingolstadt",
-   "star": false,
-   "title": "1 new text line(s), e.g. es befindet sich ein Roboter im selben Netzwerk (IP 4.249.22.0) wie Sie",
-   "url": "https://jobs.bosch.com/en/?country=de&location=Ingolstadt"
-  },
-  {
-   "at": "2026-12-02T00:25:24+00:00",
-   "kind": "text",
-   "site": "Bosch – Murrhardt",
-   "star": false,
-   "title": "1 new text line(s), e.g. es befindet sich ein Roboter im selben Netzwerk (IP 128.85.45.67) wie Sie",
-   "url": "https://jobs.bosch.com/en/?country=de&location=Murrhardt"
-  },
-  {
-   "at": "2026-12-02T00:38:52+00:00",
-   "kind": "text",
-   "site": "Bosch – Stuttgart - Ost",
-   "star": false,
-   "title": "1 new text line(s), e.g. es befindet sich ein Roboter im selben Netzwerk (IP 172.182.195.148) wie Sie",
-   "url": "https://jobs.bosch.com/en/?country=de&location=Stuttgart%20-%20Ost"
-  },
-  {
-   "at": "2026-12-02T00:38:52+00:00",
-   "kind": "text",
-   "site": "Bosch – deutschlandweit",
-   "star": false,
-   "title": "1 new text line(s), e.g. es befindet sich ein Roboter im selben Netzwerk (IP 172.182.195.148) wie Sie",
-   "url": "https://jobs.bosch.com/en/?country=de&location=deutschlandweit"
-  },
-  {
-   "at": "2026-12-02T00:40:09+00:00",
-   "kind": "text",
-   "site": "Bosch – Ingolstadt",
-   "star": false,
-   "title": "1 new text line(s), e.g. es befindet sich ein Roboter im selben Netzwerk (IP 128.85.46.50) wie Sie",
-   "url": "https://jobs.bosch.com/en/?country=de&location=Ingolstadt"
-  },
-  {
-   "at": "2026-12-02T00:40:31+00:00",
-   "kind": "text",
-   "site": "Bosch – Murrhardt",
-   "star": false,
-   "title": "1 new text line(s), e.g. es befindet sich ein Roboter im selben Netzwerk (IP 20.104.156.186) wie Sie",
-   "url": "https://jobs.bosch.com/en/?country=de&location=Murrhardt"
-  },
-  {
-   "at": "2026-12-02T00:54:25+00:00",
-   "kind": "text",
-   "site": "Bosch – Stuttgart - Ost",
-   "star": false,
-   "title": "1 new text line(s), e.g. es befindet sich ein Roboter im selben Netzwerk (IP 20.168.103.50) wie Sie",
-   "url": "https://jobs.bosch.com/en/?country=de&location=Stuttgart%20-%20Ost"
-  },
-  {
-   "at": "2026-12-02T00:54:25+00:00",
-   "kind": "text",
-   "site": "Bosch – deutschlandweit",
-   "star": false,
-   "title": "1 new text line(s), e.g. es befindet sich ein Roboter im selben Netzwerk (IP 20.168.103.50) wie Sie",
-   "url": "https://jobs.bosch.com/en/?country=de&location=deutschlandweit"
-  },
-  {
-   "at": "2026-12-02T00:55:03+00:00",
-   "kind": "text",
-   "site": "Bosch – Ingolstadt",
-   "star": false,
-   "title": "1 new text line(s), e.g. es befindet sich ein Roboter im selben Netzwerk (IP 51.57.152.254) wie Sie",
-   "url": "https://jobs.bosch.com/en/?country=de&location=Ingolstadt"
-  },
-  {
-   "at": "2026-12-02T01:09:50+00:00",
-   "kind": "text",
-   "site": "Bosch – Ingolstadt",
-   "star": false,
-   "title": "1 new text line(s), e.g. es befindet sich ein Roboter im selben Netzwerk (IP 172.214.97.228) wie Sie",
-   "url": "https://jobs.bosch.com/en/?country=de&location=Ingolstadt"
-  },
-  {
-   "at": "2026-12-02T01:10:34+00:00",
-   "kind": "text",
-   "site": "Bosch – Murrhardt",
-   "star": false,
-   "title": "1 new text line(s), e.g. es befindet sich ein Roboter im selben Netzwerk (IP 51.57.152.254) wie Sie",
-   "url": "https://jobs.bosch.com/en/?country=de&location=Murrhardt"
-  },
-  {
-   "at": "2026-12-02T01:23:51+00:00",
-   "kind": "text",
-   "site": "Bosch – Stuttgart - Ost",
-   "star": false,
-   "title": "1 new text line(s), e.g. es befindet sich ein Roboter im selben Netzwerk (IP 172.212.157.200) wie Sie",
-   "url": "https://jobs.bosch.com/en/?country=de&location=Stuttgart%20-%20Ost"
-  },
-  {
-   "at": "2026-12-02T01:23:51+00:00",
-   "kind": "text",
-   "site": "Bosch – deutschlandweit",
-   "star": false,
-   "title": "1 new text line(s), e.g. es befindet sich ein Roboter im selben Netzwerk (IP 172.212.157.200) wie Sie",
-   "url": "https://jobs.bosch.com/en/?country=de&location=deutschlandweit"
-  },
-  {
-   "at": "2026-12-02T01:25:15+00:00",
-   "kind": "text",
-   "site": "Bosch – Ingolstadt",
-   "star": false,
-   "title": "1 new text line(s), e.g. es befindet sich ein Roboter im selben Netzwerk (IP 20.169.70.0) wie Sie",
-   "url": "https://jobs.bosch.com/en/?country=de&location=Ingolstadt"
-  },
-  {
-   "at": "2026-12-02T01:25:19+00:00",
-   "kind": "text",
-   "site": "Bosch – Murrhardt",
-   "star": false,
-   "title": "1 new text line(s), e.g. es befindet sich ein Roboter im selben Netzwerk (IP 134.138.61.160) wie Sie",
-   "url": "https://jobs.bosch.com/en/?country=de&location=Murrhardt"
-  },
-  {
-   "at": "2026-12-02T01:38:49+00:00",
-   "kind": "text",
-   "site": "Bosch – Stuttgart - Ost",
-   "star": false,
-   "title": "1 new text line(s), e.g. es befindet sich ein Roboter im selben Netzwerk (IP 20.169.114.26) wie Sie",
-   "url": "https://jobs.bosch.com/en/?country=de&location=Stuttgart%20-%20Ost"
-  },
-  {
-   "at": "2026-12-02T01:38:49+00:00",
-   "kind": "text",
-   "site": "Bosch – deutschlandweit",
-   "star": false,
-   "title": "1 new text line(s), e.g. es befindet sich ein Roboter im selben Netzwerk (IP 20.169.114.26) wie Sie",
-   "url": "https://jobs.bosch.com/en/?country=de&location=deutschlandweit"
-  },
-  {
-   "at": "2026-12-02T01:40:08+00:00",
-   "kind": "text",
-   "site": "Bosch – Ingolstadt",
-   "star": false,
-   "title": "1 new text line(s), e.g. es befindet sich ein Roboter im selben Netzwerk (IP 172.149.40.101) wie Sie",
-   "url": "https://jobs.bosch.com/en/?country=de&location=Ingolstadt"
-  },
-  {
-   "at": "2026-12-02T01:40:08+00:00",
-   "kind": "text",
-   "site": "Bosch – Murrhardt",
-   "star": false,
-   "title": "1 new text line(s), e.g. es befindet sich ein Roboter im selben Netzwerk (IP 9.234.15.13) wie Sie",
-   "url": "https://jobs.bosch.com/en/?country=de&location=Murrhardt"
-  },
-  {
-   "at": "2026-12-02T01:53:50+00:00",
-   "kind": "text",
-   "site": "Bosch – Stuttgart - Ost",
-   "star": false,
-   "title": "1 new text line(s), e.g. es befindet sich ein Roboter im selben Netzwerk (IP 13.71.238.195) wie Sie",
-   "url": "https://jobs.bosch.com/en/?country=de&location=Stuttgart%20-%20Ost"
-  },
-  {
-   "at": "2026-12-02T01:53:50+00:00",
-   "kind": "text",
-   "site": "Bosch – deutschlandweit",
-   "star": false,
-   "title": "1 new text line(s), e.g. es befindet sich ein Roboter im selben Netzwerk (IP 13.71.238.195) wie Sie",
-   "url": "https://jobs.bosch.com/en/?country=de&location=deutschlandweit"
-  },
-  {
-   "at": "2026-12-02T02:08:47+00:00",
-   "kind": "text",
-   "site": "Bosch – Stuttgart - Ost",
-   "star": false,
-   "title": "1 new text line(s), e.g. es befindet sich ein Roboter im selben Netzwerk (IP 135.232.216.75) wie Sie",
-   "url": "https://jobs.bosch.com/en/?country=de&location=Stuttgart%20-%20Ost"
-  },
-  {
-   "at": "2026-12-02T02:08:47+00:00",
-   "kind": "text",
-   "site": "Bosch – deutschlandweit",
-   "star": false,
-   "title": "1 new text line(s), e.g. es befindet sich ein Roboter im selben Netzwerk (IP 135.232.216.75) wie Sie",
-   "url": "https://jobs.bosch.com/en/?country=de&location=deutschlandweit"
-  },
-  {
-   "at": "2026-12-02T02:23:54+00:00",
-   "kind": "text",
-   "site": "Bosch – Stuttgart - Ost",
-   "star": false,
-   "title": "1 new text line(s), e.g. es befindet sich ein Roboter im selben Netzwerk (IP 4.154.167.164) wie Sie",
-   "url": "https://jobs.bosch.com/en/?country=de&location=Stuttgart%20-%20Ost"
-  },
-  {
-   "at": "2026-12-02T02:23:54+00:00",
-   "kind": "text",
-   "site": "Bosch – deutschlandweit",
-   "star": false,
-   "title": "1 new text line(s), e.g. es befindet sich ein Roboter im selben Netzwerk (IP 4.154.167.164) wie Sie",
-   "url": "https://jobs.bosch.com/en/?country=de&location=deutschlandweit"
-  },
-  {
-   "at": "2026-12-02T02:25:20+00:00",
-   "kind": "text",
-   "site": "Bosch – Ingolstadt",
-   "star": false,
-   "title": "1 new text line(s), e.g. es befindet sich ein Roboter im selben Netzwerk (IP 128.24.161.84) wie Sie",
-   "url": "https://jobs.bosch.com/en/?country=de&location=Ingolstadt"
-  },
-  {
-   "at": "2026-12-02T02:25:25+00:00",
-   "kind": "text",
-   "site": "Bosch – Murrhardt",
-   "star": false,
-   "title": "1 new text line(s), e.g. es befindet sich ein Roboter im selben Netzwerk (IP 172.215.231.147) wie Sie",
-   "url": "https://jobs.bosch.com/en/?country=de&location=Murrhardt"
-  },
-  {
-   "at": "2026-12-02T02:39:52+00:00",
-   "kind": "text",
-   "site": "Bosch – Ingolstadt",
-   "star": false,
-   "title": "1 new text line(s), e.g. es befindet sich ein Roboter im selben Netzwerk (IP 52.183.222.66) wie Sie",
-   "url": "https://jobs.bosch.com/en/?country=de&location=Ingolstadt"
-  },
-  {
-   "at": "2026-12-02T02:40:30+00:00",
-   "kind": "text",
-   "site": "Bosch – Murrhardt",
-   "star": false,
-   "title": "1 new text line(s), e.g. es befindet sich ein Roboter im selben Netzwerk (IP 20.120.183.182) wie Sie",
-   "url": "https://jobs.bosch.com/en/?country=de&location=Murrhardt"
-  },
-  {
-   "at": "2026-12-02T02:55:08+00:00",
-   "kind": "text",
-   "site": "Bosch – Ingolstadt",
-   "star": false,
-   "title": "1 new text line(s), e.g. es befindet sich ein Roboter im selben Netzwerk (IP 20.9.168.168) wie Sie",
-   "url": "https://jobs.bosch.com/en/?country=de&location=Ingolstadt"
-  },
-  {
-   "at": "2026-12-02T03:11:08+00:00",
-   "kind": "new",
-   "site": "Siemens Energy",
-   "star": false,
-   "title": "Teamassistenz (w/m/d) Component Business",
-   "url": "https://jobs.omterra.com/en_US/jobs/FolderDetail/Teamassistenz-w-m-d-Component-Business/308044"
-  },
-  {
-   "at": "2026-12-02T03:10:53+00:00",
-   "kind": "text",
-   "site": "Bosch – Ingolstadt",
-   "star": false,
-   "title": "1 new text line(s), e.g. es befindet sich ein Roboter im selben Netzwerk (IP 57.156.70.50) wie Sie",
-   "url": "https://jobs.bosch.com/en/?country=de&location=Ingolstadt"
-  },
-  {
-   "at": "2026-12-02T03:23:45+00:00",
-   "kind": "text",
-   "site": "Bosch – Stuttgart - Ost",
-   "star": false,
-   "title": "1 new text line(s), e.g. es befindet sich ein Roboter im selben Netzwerk (IP 64.236.134.168) wie Sie",
-   "url": "https://jobs.bosch.com/en/?country=de&location=Stuttgart%20-%20Ost"
-  },
-  {
-   "at": "2026-12-02T03:23:45+00:00",
-   "kind": "text",
-   "site": "Bosch – deutschlandweit",
-   "star": false,
-   "title": "1 new text line(s), e.g. es befindet sich ein Roboter im selben Netzwerk (IP 64.236.134.168) wie Sie",
-   "url": "https://jobs.bosch.com/en/?country=de&location=deutschlandweit"
-  },
-  {
-   "at": "2026-12-02T03:24:59+00:00",
-   "kind": "text",
-   "site": "Bosch – Ingolstadt",
-   "star": false,
-   "title": "1 new text line(s), e.g. es befindet sich ein Roboter im selben Netzwerk (IP 20.57.77.198) wie Sie",
-   "url": "https://jobs.bosch.com/en/?country=de&location=Ingolstadt"
-  },
-  {
-   "at": "2026-12-02T03:38:39+00:00",
-   "kind": "text",
-   "site": "Bosch – Stuttgart - Ost",
-   "star": false,
-   "title": "1 new text line(s), e.g. es befindet sich ein Roboter im selben Netzwerk (IP 52.165.62.82) wie Sie",
-   "url": "https://jobs.bosch.com/en/?country=de&location=Stuttgart%20-%20Ost"
-  },
-  {
-   "at": "2026-12-02T03:38:39+00:00",
-   "kind": "text",
-   "site": "Bosch – deutschlandweit",
-   "star": false,
-   "title": "1 new text line(s), e.g. es befindet sich ein Roboter im selben Netzwerk (IP 52.165.62.82) wie Sie",
-   "url": "https://jobs.bosch.com/en/?country=de&location=deutschlandweit"
-  },
-  {
-   "at": "2026-12-02T03:40:29+00:00",
-   "kind": "text",
-   "site": "Bosch – Murrhardt",
-   "star": false,
-   "title": "1 new text line(s), e.g. es befindet sich ein Roboter im selben Netzwerk (IP 52.165.59.23) wie Sie",
-   "url": "https://jobs.bosch.com/en/?country=de&location=Murrhardt"
-  },
-  {
-   "at": "2026-12-02T03:53:45+00:00",
-   "kind": "text",
-   "site": "Bosch – Stuttgart - Ost",
-   "star": false,
-   "title": "1 new text line(s), e.g. es befindet sich ein Roboter im selben Netzwerk (IP 135.119.239.131) wie Sie",
-   "url": "https://jobs.bosch.com/en/?country=de&location=Stuttgart%20-%20Ost"
-  },
-  {
-   "at": "2026-12-02T03:53:45+00:00",
-   "kind": "text",
-   "site": "Bosch – deutschlandweit",
-   "star": false,
-   "title": "1 new text line(s), e.g. es befindet sich ein Roboter im selben Netzwerk (IP 135.119.239.131) wie Sie",
-   "url": "https://jobs.bosch.com/en/?country=de&location=deutschlandweit"
-  },
   {
    "at": "2026-12-02T03:55:18+00:00",
    "kind": "text",
@@ -3913,12 +3489,524 @@
    "star": false,
    "title": "1 new text line(s), e.g. es befindet sich ein Roboter im selben Netzwerk (IP 172.174.199.242) wie Sie",
    "url": "https://jobs.bosch.com/en/?country=de&location=Murrhardt"
+  },
+  {
+   "at": "2026-12-02T18:25:37+00:00",
+   "kind": "text",
+   "site": "Infineon Technologies – Erlangen",
+   "star": false,
+   "title": "7 new text line(s), e.g. 0 Stellen",
+   "url": "https://jobs.infineon.com/careers?domain=infineon.com&location=Erlangen%2C%20Germany&sort_by=timestamp"
+  },
+  {
+   "at": "2026-12-02T18:25:37+00:00",
+   "kind": "new",
+   "site": "Volkswagen Group – Audi",
+   "star": true,
+   "title": "Praktikum - Software-Testing und datengetriebene Prozessoptimierung (m/w/d)",
+   "url": "https://careers.audi.com/index.html?jobId=CE6634AF2C021FE1B9FCE8220DC8D21C"
+  },
+  {
+   "at": "2026-12-02T18:25:37+00:00",
+   "kind": "new",
+   "site": "Volkswagen Group – Audi",
+   "star": true,
+   "title": "Praktikum – E/E-Entwicklung und Softwareintegration in Testfahrzeugen (w/m/d)",
+   "url": "https://careers.audi.com/index.html?jobId=CE6634AF2C021FE1BBB2F0B179AB148A"
+  },
+  {
+   "at": "2026-12-02T18:25:37+00:00",
+   "kind": "new",
+   "site": "Volkswagen Group – Audi",
+   "star": true,
+   "title": "Praktikum - Digitalisierung Presswerk Ingolstadt (w/m/d)",
+   "url": "https://careers.audi.com/index.html?jobId=CE6634AF2C021FE1BBC86248BFE9948E"
+  },
+  {
+   "at": "2026-12-02T18:25:37+00:00",
+   "kind": "new",
+   "site": "Volkswagen Group – Audi",
+   "star": true,
+   "title": "Praktikum - Data Analytics, Insights und strategische Kommunikationsplanung (w/m/d)",
+   "url": "https://careers.audi.com/index.html?jobId=CE6634AF2C021FE1BBCCF7839AC914DA"
+  },
+  {
+   "at": "2026-12-02T18:25:37+00:00",
+   "kind": "new",
+   "site": "Volkswagen Group – Audi",
+   "star": true,
+   "title": "Praktikum - Qualifizierung, Wissensmanagement und Kultur (w/m/d)",
+   "url": "https://careers.audi.com/index.html?jobId=CE6634AF2C021FE1BBCD0A2E04E594DD"
+  },
+  {
+   "at": "2026-12-02T18:25:37+00:00",
+   "kind": "new",
+   "site": "Volkswagen Group – Audi",
+   "star": true,
+   "title": "Praktikum - Machine Learning für humanoide Roboter (w/m/d)",
+   "url": "https://careers.audi.com/index.html?jobId=CE6634AF2C021FE1BBCD3520547B14E3"
+  },
+  {
+   "at": "2026-12-02T18:25:37+00:00",
+   "kind": "new",
+   "site": "Volkswagen Group – Audi",
+   "star": true,
+   "title": "Praktikum – Generative KI & Digitalisierung in der Technischen Entwicklung (w/m/d)",
+   "url": "https://careers.audi.com/index.html?jobId=8EE9983996021FE1BBAD69F2306E512D"
+  },
+  {
+   "at": "2026-12-02T18:25:37+00:00",
+   "kind": "new",
+   "site": "Volkswagen Group – Audi",
+   "star": true,
+   "title": "Praktikum – Geometriedatenmanagement in der Virtuellen Fahrzeugentwicklung (w/m/d)",
+   "url": "https://careers.audi.com/index.html?jobId=8EE99640D9021FE1BB9226BBD3D99174"
+  },
+  {
+   "at": "2026-12-02T18:25:37+00:00",
+   "kind": "new",
+   "site": "Volkswagen Group – Audi",
+   "star": true,
+   "title": "Praktikum - Prozessplanung Inbound (w/m/d)",
+   "url": "https://careers.audi.com/index.html?jobId=CE6634AF2C021FE1B58AF071D9278A9D"
+  },
+  {
+   "at": "2026-12-02T18:25:37+00:00",
+   "kind": "new",
+   "site": "Volkswagen Group – Audi",
+   "star": true,
+   "title": "Praktikum - Pricing und Programmmanagement Audi Original Teile / Original Zubehör (w/m/d)",
+   "url": "https://careers.audi.com/index.html?jobId=CE6634AF2C021FE1B7EA8CE9B8A58EA1"
+  },
+  {
+   "at": "2026-12-02T18:25:37+00:00",
+   "kind": "new",
+   "site": "Volkswagen Group – Audi",
+   "star": true,
+   "title": "Praktikum - Projektmanagement im Customer Care (w/m/d)",
+   "url": "https://careers.audi.com/index.html?jobId=CE6634AF2C021FE1B8BF60118ACE8FEA"
+  },
+  {
+   "at": "2026-12-02T18:25:37+00:00",
+   "kind": "new",
+   "site": "Volkswagen Group – Audi",
+   "star": true,
+   "title": "Praktikum - Standortsteuerung Münchsmünster: Werk-Strategie & Unternehmenssteuerung (w/m/d)",
+   "url": "https://careers.audi.com/index.html?jobId=CE6634AF2C021FE1BAB486D204B11332"
+  },
+  {
+   "at": "2026-12-02T18:25:37+00:00",
+   "kind": "new",
+   "site": "Volkswagen Group – Audi",
+   "star": true,
+   "title": "Praktikum - Fertigungstechnik im Bereich Druckguss (w/m/d)",
+   "url": "https://careers.audi.com/index.html?jobId=CE6634AF2C021FE1BB93C05AA37953EA"
+  },
+  {
+   "at": "2026-12-02T18:25:37+00:00",
+   "kind": "new",
+   "site": "Volkswagen Group – Audi",
+   "star": true,
+   "title": "Praktikum – Werksteuerung Data Analytics und Entscheidungsunterstützung (w/m/d)",
+   "url": "https://careers.audi.com/index.html?jobId=8EE99640D9021FE1B997350D8B674F9D"
+  },
+  {
+   "at": "2026-12-02T18:25:37+00:00",
+   "kind": "new",
+   "site": "Volkswagen Group – Audi",
+   "star": true,
+   "title": "Praktikum - Industrial Engineering (w/m/d)",
+   "url": "https://careers.audi.com/index.html?jobId=CE6634AF2C021FE1BAC8698607C99329"
+  },
+  {
+   "at": "2026-12-02T18:25:32+00:00",
+   "kind": "new",
+   "site": "Hitachi (Hitachi Rail)",
+   "star": false,
+   "title": "View Job",
+   "url": "https://www.hitachirail.com/careers/vacancies/job-details?jobId=R1012680_Berlin%2C+Germany"
+  },
+  {
+   "at": "2026-12-02T18:25:32+00:00",
+   "kind": "new",
+   "site": "Hitachi (Hitachi Rail)",
+   "star": false,
+   "title": "View Job",
+   "url": "https://www.hitachirail.com/careers/vacancies/job-details?jobId=R0143338_Arnstadt%2C+Th%C3%BCringen%2C+Germany"
+  },
+  {
+   "at": "2026-12-02T18:25:32+00:00",
+   "kind": "new",
+   "site": "Hitachi (Hitachi Rail)",
+   "star": false,
+   "title": "View Job",
+   "url": "https://www.hitachirail.com/careers/vacancies/job-details?jobId=R1010636_Arnstadt%2C+Th%C3%BCringen%2C+Germany"
+  },
+  {
+   "at": "2026-12-02T18:25:32+00:00",
+   "kind": "new",
+   "site": "Hitachi (Hitachi Rail)",
+   "star": false,
+   "title": "View Job",
+   "url": "https://www.hitachirail.com/careers/vacancies/job-details?jobId=R1008057_Arnstadt%2C+Th%C3%BCringen%2C+Germany"
+  },
+  {
+   "at": "2026-12-02T18:25:32+00:00",
+   "kind": "new",
+   "site": "Hitachi (Hitachi Rail)",
+   "star": false,
+   "title": "View Job",
+   "url": "https://www.hitachirail.com/careers/vacancies/job-details?jobId=R1008036_Arnstadt%2C+Th%C3%BCringen%2C+Germany"
+  },
+  {
+   "at": "2026-12-02T18:25:32+00:00",
+   "kind": "new",
+   "site": "Hitachi (Hitachi Rail)",
+   "star": false,
+   "title": "View Job",
+   "url": "https://www.hitachirail.com/careers/vacancies/job-details?jobId=R1002604_Arnstadt%2C+Th%C3%BCringen%2C+Germany"
+  },
+  {
+   "at": "2026-12-02T18:25:32+00:00",
+   "kind": "new",
+   "site": "Hitachi (Hitachi Rail)",
+   "star": false,
+   "title": "View Job",
+   "url": "https://www.hitachirail.com/careers/vacancies/job-details?jobId=R1007763_Arnstadt%2C+Th%C3%BCringen%2C+Germany"
+  },
+  {
+   "at": "2026-12-02T18:25:32+00:00",
+   "kind": "new",
+   "site": "Hitachi (Hitachi Rail)",
+   "star": false,
+   "title": "View Job",
+   "url": "https://www.hitachirail.com/careers/vacancies/job-details?jobId=R1008056_Arnstadt%2C+Th%C3%BCringen%2C+Germany"
+  },
+  {
+   "at": "2026-12-02T18:25:32+00:00",
+   "kind": "new",
+   "site": "Hitachi (Hitachi Rail)",
+   "star": false,
+   "title": "View Job",
+   "url": "https://www.hitachirail.com/careers/vacancies/job-details?jobId=R1007749_Arnstadt%2C+Th%C3%BCringen%2C+Germany"
+  },
+  {
+   "at": "2026-12-02T18:25:32+00:00",
+   "kind": "new",
+   "site": "Hitachi (Hitachi Rail)",
+   "star": false,
+   "title": "View Job",
+   "url": "https://www.hitachirail.com/careers/vacancies/job-details?jobId=R1007762_Arnstadt%2C+Th%C3%BCringen%2C+Germany"
+  },
+  {
+   "at": "2026-12-02T18:25:32+00:00",
+   "kind": "new",
+   "site": "Hitachi (Hitachi Rail)",
+   "star": false,
+   "title": "View Job",
+   "url": "https://www.hitachirail.com/careers/vacancies/job-details?jobId=R1012260_Arnstadt%2C+Th%C3%BCringen%2C+Germany"
+  },
+  {
+   "at": "2026-12-02T18:25:32+00:00",
+   "kind": "new",
+   "site": "Hitachi (Hitachi Rail)",
+   "star": false,
+   "title": "View Job",
+   "url": "https://www.hitachirail.com/careers/vacancies/job-details?jobId=R0139488_Berlin%2C+Germany"
+  },
+  {
+   "at": "2026-12-02T18:25:32+00:00",
+   "kind": "new",
+   "site": "Hitachi (Hitachi Rail)",
+   "star": false,
+   "title": "View Job",
+   "url": "https://www.hitachirail.com/careers/vacancies/job-details?jobId=R0141649_Stuttgart%2C+Baden-W%C3%BCrttemberg%2C+Germany"
+  },
+  {
+   "at": "2026-12-02T18:25:32+00:00",
+   "kind": "new",
+   "site": "Hitachi (Hitachi Rail)",
+   "star": false,
+   "title": "View Job",
+   "url": "https://www.hitachirail.com/careers/vacancies/job-details?jobId=R0139278_Arnstadt%2C+Th%C3%BCringen%2C+Germany"
+  },
+  {
+   "at": "2026-12-02T18:25:32+00:00",
+   "kind": "new",
+   "site": "Hitachi (Hitachi Rail)",
+   "star": false,
+   "title": "View Job",
+   "url": "https://www.hitachirail.com/careers/vacancies/job-details?jobId=R0142768_Arnstadt%2C+Th%C3%BCringen%2C+Germany"
+  },
+  {
+   "at": "2026-12-02T18:25:32+00:00",
+   "kind": "new",
+   "site": "Hitachi (Hitachi Rail)",
+   "star": false,
+   "title": "View Job",
+   "url": "https://www.hitachirail.com/careers/vacancies/job-details?jobId=R0144446_Arnstadt%2C+Th%C3%BCringen%2C+Germany"
+  },
+  {
+   "at": "2026-12-02T18:25:32+00:00",
+   "kind": "new",
+   "site": "Hitachi (Hitachi Rail)",
+   "star": false,
+   "title": "View Job",
+   "url": "https://www.hitachirail.com/careers/vacancies/job-details?jobId=R0144040_Arnstadt%2C+Th%C3%BCringen%2C+Germany"
+  },
+  {
+   "at": "2026-12-02T18:25:32+00:00",
+   "kind": "new",
+   "site": "Hitachi (Hitachi Rail)",
+   "star": false,
+   "title": "View Job",
+   "url": "https://www.hitachirail.com/careers/vacancies/job-details?jobId=R1009911_Stuttgart%2C+Baden-W%C3%BCrttemberg%2C+Germany"
+  },
+  {
+   "at": "2026-12-02T18:25:32+00:00",
+   "kind": "new",
+   "site": "Hitachi (Hitachi Rail)",
+   "star": false,
+   "title": "View Job",
+   "url": "https://www.hitachirail.com/careers/vacancies/job-details?jobId=R1009943_Berlin%2C+Germany"
+  },
+  {
+   "at": "2026-12-02T18:25:32+00:00",
+   "kind": "new",
+   "site": "Hitachi (Hitachi Rail)",
+   "star": false,
+   "title": "View Job",
+   "url": "https://www.hitachirail.com/careers/vacancies/job-details?jobId=R1009937_Stuttgart%2C+Baden-W%C3%BCrttemberg%2C+Germany"
+  },
+  {
+   "at": "2026-12-02T18:25:32+00:00",
+   "kind": "new",
+   "site": "Hitachi (Hitachi Rail)",
+   "star": false,
+   "title": "View Job",
+   "url": "https://www.hitachirail.com/careers/vacancies/job-details?jobId=R1009938_Stuttgart%2C+Baden-W%C3%BCrttemberg%2C+Germany"
+  },
+  {
+   "at": "2026-12-02T18:25:32+00:00",
+   "kind": "new",
+   "site": "Hitachi (Hitachi Rail)",
+   "star": false,
+   "title": "View Job",
+   "url": "https://www.hitachirail.com/careers/vacancies/job-details?jobId=R1009939_Stuttgart%2C+Baden-W%C3%BCrttemberg%2C+Germany"
+  },
+  {
+   "at": "2026-12-02T18:25:32+00:00",
+   "kind": "new",
+   "site": "Hitachi (Hitachi Rail)",
+   "star": false,
+   "title": "View Job",
+   "url": "https://www.hitachirail.com/careers/vacancies/job-details?jobId=R1009940_Stuttgart%2C+Baden-W%C3%BCrttemberg%2C+Germany"
+  },
+  {
+   "at": "2026-12-02T18:25:32+00:00",
+   "kind": "new",
+   "site": "Hitachi (Hitachi Rail)",
+   "star": false,
+   "title": "View Job",
+   "url": "https://www.hitachirail.com/careers/vacancies/job-details?jobId=R1009941_Stuttgart%2C+Baden-W%C3%BCrttemberg%2C+Germany"
+  },
+  {
+   "at": "2026-12-02T18:25:32+00:00",
+   "kind": "new",
+   "site": "Hitachi (Hitachi Rail)",
+   "star": false,
+   "title": "View Job",
+   "url": "https://www.hitachirail.com/careers/vacancies/job-details?jobId=R1009942_Stuttgart%2C+Baden-W%C3%BCrttemberg%2C+Germany"
+  },
+  {
+   "at": "2026-12-02T18:25:32+00:00",
+   "kind": "new",
+   "site": "Hitachi (Hitachi Rail)",
+   "star": false,
+   "title": "View Job",
+   "url": "https://www.hitachirail.com/careers/vacancies/job-details?jobId=R1009935_Stuttgart%2C+Baden-W%C3%BCrttemberg%2C+Germany"
+  },
+  {
+   "at": "2026-12-02T18:25:32+00:00",
+   "kind": "new",
+   "site": "Hitachi (Hitachi Rail)",
+   "star": false,
+   "title": "View Job",
+   "url": "https://www.hitachirail.com/careers/vacancies/job-details?jobId=R1012759_Stuttgart%2C+Baden-W%C3%BCrttemberg%2C+Germany"
+  },
+  {
+   "at": "2026-12-02T18:25:32+00:00",
+   "kind": "new",
+   "site": "Hitachi (Hitachi Rail)",
+   "star": false,
+   "title": "View Job",
+   "url": "https://www.hitachirail.com/careers/vacancies/job-details?jobId=R0137885_Stuttgart%2C+Baden-W%C3%BCrttemberg%2C+Germany"
+  },
+  {
+   "at": "2026-12-02T18:25:32+00:00",
+   "kind": "new",
+   "site": "Hitachi (Hitachi Rail)",
+   "star": false,
+   "title": "View Job",
+   "url": "https://www.hitachirail.com/careers/vacancies/job-details?jobId=R0144388_Stuttgart%2C+Baden-W%C3%BCrttemberg%2C+Germany"
+  },
+  {
+   "at": "2026-12-02T18:25:32+00:00",
+   "kind": "new",
+   "site": "Hitachi (Hitachi Rail)",
+   "star": false,
+   "title": "View Job",
+   "url": "https://www.hitachirail.com/careers/vacancies/job-details?jobId=R0140382_Stuttgart%2C+Baden-W%C3%BCrttemberg%2C+Germany"
+  },
+  {
+   "at": "2026-12-02T18:25:32+00:00",
+   "kind": "new",
+   "site": "Hitachi (Hitachi Rail)",
+   "star": false,
+   "title": "View Job",
+   "url": "https://www.hitachirail.com/careers/vacancies/job-details?jobId=R1008806_Stuttgart%2C+Baden-W%C3%BCrttemberg%2C+Germany"
+  },
+  {
+   "at": "2026-12-02T18:25:32+00:00",
+   "kind": "new",
+   "site": "Hitachi (Hitachi Rail)",
+   "star": false,
+   "title": "View Job",
+   "url": "https://www.hitachirail.com/careers/vacancies/job-details?jobId=R1010192_Stuttgart%2C+Baden-W%C3%BCrttemberg%2C+Germany"
+  },
+  {
+   "at": "2026-12-02T18:25:32+00:00",
+   "kind": "new",
+   "site": "Hitachi (Hitachi Rail)",
+   "star": false,
+   "title": "View Job",
+   "url": "https://www.hitachirail.com/careers/vacancies/job-details?jobId=R1013118_Stuttgart%2C+Baden-W%C3%BCrttemberg%2C+Germany"
+  },
+  {
+   "at": "2026-12-02T18:25:32+00:00",
+   "kind": "new",
+   "site": "Hitachi (Hitachi Rail)",
+   "star": false,
+   "title": "View Job",
+   "url": "https://www.hitachirail.com/careers/vacancies/job-details?jobId=R1010086_Arnstadt%2C+Th%C3%BCringen%2C+Germany"
+  },
+  {
+   "at": "2026-12-02T18:25:32+00:00",
+   "kind": "new",
+   "site": "Hitachi (Hitachi Rail)",
+   "star": false,
+   "title": "View Job",
+   "url": "https://www.hitachirail.com/careers/vacancies/job-details?jobId=R1010082_Arnstadt%2C+Th%C3%BCringen%2C+Germany"
+  },
+  {
+   "at": "2026-12-02T18:25:32+00:00",
+   "kind": "new",
+   "site": "Hitachi (Hitachi Rail)",
+   "star": false,
+   "title": "View Job",
+   "url": "https://www.hitachirail.com/careers/vacancies/job-details?jobId=R1010083_Arnstadt%2C+Th%C3%BCringen%2C+Germany"
+  },
+  {
+   "at": "2026-12-02T18:25:32+00:00",
+   "kind": "new",
+   "site": "Hitachi (Hitachi Rail)",
+   "star": false,
+   "title": "View Job",
+   "url": "https://www.hitachirail.com/careers/vacancies/job-details?jobId=R1010084_Arnstadt%2C+Th%C3%BCringen%2C+Germany"
+  },
+  {
+   "at": "2026-12-02T18:25:32+00:00",
+   "kind": "new",
+   "site": "Hitachi (Hitachi Rail)",
+   "star": false,
+   "title": "View Job",
+   "url": "https://www.hitachirail.com/careers/vacancies/job-details?jobId=R1012425_Berlin%2C+Germany"
+  },
+  {
+   "at": "2026-12-02T18:25:32+00:00",
+   "kind": "new",
+   "site": "Hitachi (Hitachi Rail)",
+   "star": false,
+   "title": "View Job",
+   "url": "https://www.hitachirail.com/careers/vacancies/job-details?jobId=R1012496_Berlin%2C+Germany"
+  },
+  {
+   "at": "2026-12-02T18:25:32+00:00",
+   "kind": "new",
+   "site": "Hitachi (Hitachi Rail)",
+   "star": false,
+   "title": "View Job",
+   "url": "https://www.hitachirail.com/careers/vacancies/job-details?jobId=R1010036_Stuttgart%2C+Baden-W%C3%BCrttemberg%2C+Germany"
+  },
+  {
+   "at": "2026-12-02T18:25:32+00:00",
+   "kind": "new",
+   "site": "Hitachi (Hitachi Rail)",
+   "star": false,
+   "title": "View Job",
+   "url": "https://www.hitachirail.com/careers/vacancies/job-details?jobId=R1011385_Stuttgart%2C+Baden-W%C3%BCrttemberg%2C+Germany"
+  },
+  {
+   "at": "2026-12-02T18:25:32+00:00",
+   "kind": "new",
+   "site": "Hitachi (Hitachi Rail)",
+   "star": false,
+   "title": "View Job",
+   "url": "https://www.hitachirail.com/careers/vacancies/job-details?jobId=R1012405_Arnstadt%2C+Th%C3%BCringen%2C+Germany"
+  },
+  {
+   "at": "2026-12-02T18:25:32+00:00",
+   "kind": "new",
+   "site": "Hitachi (Hitachi Rail)",
+   "star": false,
+   "title": "View Job",
+   "url": "https://www.hitachirail.com/careers/vacancies/job-details?jobId=R1012284_Stuttgart%2C+Baden-W%C3%BCrttemberg%2C+Germany"
+  },
+  {
+   "at": "2026-12-02T18:25:32+00:00",
+   "kind": "new",
+   "site": "Hitachi (Hitachi Rail)",
+   "star": false,
+   "title": "View Job",
+   "url": "https://www.hitachirail.com/careers/vacancies/job-details?jobId=R1010220_Stuttgart%2C+Baden-W%C3%BCrttemberg%2C+Germany"
+  },
+  {
+   "at": "2026-12-02T18:25:32+00:00",
+   "kind": "new",
+   "site": "Hitachi (Hitachi Rail)",
+   "star": false,
+   "title": "View Job",
+   "url": "https://www.hitachirail.com/careers/vacancies/job-details?jobId=R1010826_Stuttgart%2C+Baden-W%C3%BCrttemberg%2C+Germany"
+  },
+  {
+   "at": "2026-12-02T18:25:32+00:00",
+   "kind": "new",
+   "site": "Hitachi (Hitachi Rail)",
+   "star": false,
+   "title": "View Job",
+   "url": "https://www.hitachirail.com/careers/vacancies/job-details?jobId=R1007530_Stuttgart%2C+Baden-W%C3%BCrttemberg%2C+Germany"
+  },
+  {
+   "at": "2026-12-02T18:25:32+00:00",
+   "kind": "new",
+   "site": "Hitachi (Hitachi Rail)",
+   "star": false,
+   "title": "View Job",
+   "url": "https://www.hitachirail.com/careers/vacancies/job-details?jobId=R1008408_Arnstadt%2C+Th%C3%BCringen%2C+Germany"
+  },
+  {
+   "at": "2026-12-02T18:25:32+00:00",
+   "kind": "new",
+   "site": "Hitachi (Hitachi Rail)",
+   "star": false,
+   "title": "View Job",
+   "url": "https://www.hitachirail.com/careers/vacancies/job-details?jobId=R1011734_Stuttgart%2C+Baden-W%C3%BCrttemberg%2C+Germany"
   }
  ],
  "last_missing_parts": [],
- "last_run": "2026-12-02T18:11:35+00:00",
+ "last_run": "2026-12-02T18:27:54+00:00",
  "last_skipped": 0,
  "last_summary_for": "2026-12-01",
- "runs": 79,
+ "runs": 80,
  "tg_offset": 297408924
 }
