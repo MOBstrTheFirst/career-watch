@@ -1,5 +1,5 @@
 {
- "alerts": 125,
+ "alerts": 137,
  "commands_set": true,
  "events": [
   {
@@ -873,12 +873,92 @@
    "star": false,
    "title": "1 new text line(s), e.g. es befindet sich ein Roboter im selben Netzwerk (IP 20.220.102.204) wie Sie",
    "url": "https://jobs.bosch.com/en/?country=de&location=Murrhardt"
+  },
+  {
+   "at": "2026-12-02T08:40:40+00:00",
+   "kind": "new",
+   "site": "Fraunhofer IIS",
+   "star": true,
+   "title": "Working Student – AI-Based Communication Systems (all genders)",
+   "url": "https://iisfraunhofer.softgarden.io/job/69124287/Working-Student-%E2%80%93-AI-Based-Communication-Systems-all-genders-?jobDbPVId=292314707&l=de"
+  },
+  {
+   "at": "2026-12-02T08:40:40+00:00",
+   "kind": "new",
+   "site": "Siemens Energy",
+   "star": false,
+   "title": "Senior Engineer für Leitsystemautomation im Schiffbau (w/m/d) - PCS 7",
+   "url": "https://jobs.omterra.com/en_US/jobs/FolderDetail/Senior-Engineer-f-r-Leitsystemautomation-im-Schiffbau-w-m-d-PCS-7/308584"
+  },
+  {
+   "at": "2026-12-02T08:38:42+00:00",
+   "kind": "text",
+   "site": "Bosch – Stuttgart - Ost",
+   "star": false,
+   "title": "1 new text line(s), e.g. es befindet sich ein Roboter im selben Netzwerk (IP 172.190.110.168) wie Sie",
+   "url": "https://jobs.bosch.com/en/?country=de&location=Stuttgart%20-%20Ost"
+  },
+  {
+   "at": "2026-12-02T08:38:42+00:00",
+   "kind": "text",
+   "site": "Bosch – deutschlandweit",
+   "star": false,
+   "title": "1 new text line(s), e.g. es befindet sich ein Roboter im selben Netzwerk (IP 172.190.110.168) wie Sie",
+   "url": "https://jobs.bosch.com/en/?country=de&location=deutschlandweit"
+  },
+  {
+   "at": "2026-12-02T08:38:42+00:00",
+   "kind": "new",
+   "site": "BMW Group",
+   "star": true,
+   "title": "202247 Praktikum im Bereich Projekt Next Generation Leasing and Loan (NGL&L) Veröffentlicht: 02.12.2026 Banking München Neu Banking München München",
+   "url": "https://www.bmwgroup.jobs/de/de/jobfinder/job-description.202247.html"
+  },
+  {
+   "at": "2026-12-02T08:41:00+00:00",
+   "kind": "text",
+   "site": "Bosch – Ingolstadt",
+   "star": false,
+   "title": "1 new text line(s), e.g. es befindet sich ein Roboter im selben Netzwerk (IP 3.42.157.110) wie Sie",
+   "url": "https://jobs.bosch.com/en/?country=de&location=Ingolstadt"
+  },
+  {
+   "at": "2026-12-02T08:41:00+00:00",
+   "kind": "possible",
+   "site": "Infineon Technologies – Munich/Neubiberg (+Augsburg, 80 km radius)",
+   "star": false,
+   "title": "Senior Specialist Allocation Management (f/m/div)",
+   "url": "https://jobs.infineon.com/careers?domain=infineon.com&location=Neubiberg%2C%20Germany&sort_by=timestamp"
+  },
+  {
+   "at": "2026-12-02T08:41:00+00:00",
+   "kind": "possible",
+   "site": "Infineon Technologies – Munich/Neubiberg (+Augsburg, 80 km radius)",
+   "star": false,
+   "title": "Senior Premium Supply Chain Services (f/m/div)",
+   "url": "https://jobs.infineon.com/careers?domain=infineon.com&location=Neubiberg%2C%20Germany&sort_by=timestamp"
+  },
+  {
+   "at": "2026-12-02T08:41:00+00:00",
+   "kind": "possible",
+   "site": "Siemens AG – Germany",
+   "star": true,
+   "title": "Werkstudent (w/m/d) Market & Strategic Intelligence",
+   "url": "https://jobs.siemens.com/en_US/externaljobs/SearchJobs/?42386=%5B812132%5D&42386_format=17546&42387=%5B814103%2C813141%5D&42387_format=17547&listFilterMode=1&folderRecordsPerPage=6&folderOffset=0"
+  },
+  {
+   "at": "2026-12-02T08:40:26+00:00",
+   "kind": "text",
+   "site": "Bosch – Murrhardt",
+   "star": false,
+   "title": "1 new text line(s), e.g. es befindet sich ein Roboter im selben Netzwerk (IP 4.246.71.167) wie Sie",
+   "url": "https://jobs.bosch.com/en/?country=de&location=Murrhardt"
   }
  ],
  "last_missing_parts": [],
- "last_run": "2026-12-02T08:27:33+00:00",
+ "last_run": "2026-12-02T08:41:18+00:00",
  "last_skipped": 0,
  "last_summary_for": "2026-12-01",
- "runs": 38,
+ "runs": 39,
  "tg_offset": 297408924
 }
