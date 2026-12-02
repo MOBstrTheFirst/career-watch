@@ -1,5 +1,5 @@
 {
- "alerts": 174,
+ "alerts": 180,
  "commands_set": true,
  "events": [
   {
@@ -1201,12 +1201,68 @@
    "star": false,
    "title": "Technical Program Manager (w/m/d)",
    "url": "https://jobs.omterra.com/en_US/jobs/FolderDetail/Technical-Program-Manager-w-m-d/306601"
+  },
+  {
+   "at": "2026-12-02T10:41:12+00:00",
+   "kind": "new",
+   "site": "Siemens Energy",
+   "star": false,
+   "title": "Senior SAP Project System (PS) & Transformation Expert (f/m/d)",
+   "url": "https://jobs.omterra.com/en_US/jobs/FolderDetail/Senior-SAP-Project-System-PS-Transformation-Expert-f-m-d/308278"
+  },
+  {
+   "at": "2026-12-02T10:41:12+00:00",
+   "kind": "new",
+   "site": "Siemens Energy",
+   "star": false,
+   "title": "Senior Commodity Manager (f/m/d)",
+   "url": "https://jobs.omterra.com/en_US/jobs/FolderDetail/Senior-Commodity-Manager-f-m-d/306156"
+  },
+  {
+   "at": "2026-12-02T10:38:43+00:00",
+   "kind": "text",
+   "site": "Bosch – Stuttgart - Ost",
+   "star": false,
+   "title": "1 new text line(s), e.g. es befindet sich ein Roboter im selben Netzwerk (IP 48.217.36.53) wie Sie",
+   "url": "https://jobs.bosch.com/en/?country=de&location=Stuttgart%20-%20Ost"
+  },
+  {
+   "at": "2026-12-02T10:38:43+00:00",
+   "kind": "text",
+   "site": "Bosch – deutschlandweit",
+   "star": false,
+   "title": "1 new text line(s), e.g. es befindet sich ein Roboter im selben Netzwerk (IP 48.217.36.53) wie Sie",
+   "url": "https://jobs.bosch.com/en/?country=de&location=deutschlandweit"
+  },
+  {
+   "at": "2026-12-02T10:38:43+00:00",
+   "kind": "new",
+   "site": "BMW Group",
+   "star": true,
+   "title": "202289 Praktikant MINI Produktmanagement Editionen und Produktimpulse (w/m/x) Veröffentlicht: 02.12.2026 Produktmanagement München Neu Produktmanageme",
+   "url": "https://www.bmwgroup.jobs/de/de/jobfinder/job-description.202289.html"
+  },
+  {
+   "at": "2026-12-02T10:38:43+00:00",
+   "kind": "new",
+   "site": "BMW Group",
+   "star": true,
+   "title": "201952 Praktikant Verpackungsentwicklung und Digitalisierung im Customer Support (w/m/x) Veröffentlicht: 02.12.2026 Vertriebslogistik Dingolfing Neu V",
+   "url": "https://www.bmwgroup.jobs/de/de/jobfinder/job-description.201952.html"
+  },
+  {
+   "at": "2026-12-02T10:40:46+00:00",
+   "kind": "text",
+   "site": "Bosch – Murrhardt",
+   "star": false,
+   "title": "1 new text line(s), e.g. es befindet sich ein Roboter im selben Netzwerk (IP 172.172.203.41) wie Sie",
+   "url": "https://jobs.bosch.com/en/?country=de&location=Murrhardt"
   }
  ],
  "last_missing_parts": [],
- "last_run": "2026-12-02T10:28:41+00:00",
+ "last_run": "2026-12-02T10:41:37+00:00",
  "last_skipped": 0,
  "last_summary_for": "2026-12-01",
- "runs": 47,
+ "runs": 48,
  "tg_offset": 297408924
 }
