@@ -1,5 +1,5 @@
 {
- "alerts": 262,
+ "alerts": 271,
  "commands_set": true,
  "events": [
   {
@@ -3169,12 +3169,92 @@
    "star": false,
    "title": "1 new text line(s), e.g. es befindet sich ein Roboter im selben Netzwerk (IP 52.242.221.255) wie Sie",
    "url": "https://jobs.bosch.com/en/?country=de&location=Ingolstadt"
+  },
+  {
+   "at": "2026-12-02T14:12:25+00:00",
+   "kind": "new",
+   "site": "Siemens Energy",
+   "star": false,
+   "title": "Erfahrener Bauleiter (w/m/d) Fokus Neubau",
+   "url": "https://jobs.omterra.com/en_US/jobs/FolderDetail/Erfahrener-Bauleiter-w-m-d-Fokus-Neubau/308323"
+  },
+  {
+   "at": "2026-12-02T14:12:25+00:00",
+   "kind": "new",
+   "site": "Siemens Energy",
+   "star": false,
+   "title": "Quality Manager im Projekt (w/m/d) Turn-Key Projekte",
+   "url": "https://jobs.omterra.com/en_US/jobs/FolderDetail/Quality-Manager-im-Projekt-w-m-d-Turn-Key-Projekte/306954"
+  },
+  {
+   "at": "2026-12-02T14:09:08+00:00",
+   "kind": "text",
+   "site": "Bosch – Stuttgart - Ost",
+   "star": false,
+   "title": "1 new text line(s), e.g. es befindet sich ein Roboter im selben Netzwerk (IP 132.196.38.130) wie Sie",
+   "url": "https://jobs.bosch.com/en/?country=de&location=Stuttgart%20-%20Ost"
+  },
+  {
+   "at": "2026-12-02T14:09:08+00:00",
+   "kind": "text",
+   "site": "Bosch – deutschlandweit",
+   "star": false,
+   "title": "1 new text line(s), e.g. es befindet sich ein Roboter im selben Netzwerk (IP 132.196.38.130) wie Sie",
+   "url": "https://jobs.bosch.com/en/?country=de&location=deutschlandweit"
+  },
+  {
+   "at": "2026-12-02T14:09:08+00:00",
+   "kind": "possible",
+   "site": "Apple – Munich",
+   "star": false,
+   "title": "Design Verification Engineer for Cellular Baseband (m/f/d)",
+   "url": "https://jobs.apple.com/en-us/search?sort=newest&location=munich-MUN+germany-DEU"
+  },
+  {
+   "at": "2026-12-02T14:09:08+00:00",
+   "kind": "possible",
+   "site": "Apple – Munich",
+   "star": false,
+   "title": "Design Verification Engineer for Cellular Baseband (m/f/d) 200690368-1731",
+   "url": "https://jobs.apple.com/en-us/search?sort=newest&location=munich-MUN+germany-DEU"
+  },
+  {
+   "at": "2026-12-02T14:09:08+00:00",
+   "kind": "possible",
+   "site": "Mercedes-Benz – Stuttgart area",
+   "star": true,
+   "title": "Internship (218)",
+   "url": "https://jobs.mercedes-benz.com/enUS?enUS=&PositionLocation.Distance=%2250%22&PositionLocation=%221107850%22"
+  },
+  {
+   "at": "2026-12-02T14:12:11+00:00",
+   "kind": "text",
+   "site": "Bosch – Ingolstadt",
+   "star": false,
+   "title": "1 new text line(s), e.g. es befindet sich ein Roboter im selben Netzwerk (IP 20.46.239.179) wie Sie",
+   "url": "https://jobs.bosch.com/en/?country=de&location=Ingolstadt"
+  },
+  {
+   "at": "2026-12-02T14:12:11+00:00",
+   "kind": "new",
+   "site": "Siemens AG – Germany",
+   "star": true,
+   "title": "Werkstudent (w/m/d) Contract-Management",
+   "url": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/531349"
+  },
+  {
+   "at": "2026-12-02T14:10:45+00:00",
+   "kind": "new",
+   "site": "Hitachi (Hitachi Rail)",
+   "star": false,
+   "title": "View Job",
+   "url": "https://www.hitachirail.com/careers/vacancies/job-details?jobId=R0142690_Arnstadt%2C+Th%C3%BCringen%2C+Germany"
   }
  ],
  "last_missing_parts": [],
- "last_run": "2026-12-02T13:56:52+00:00",
+ "last_run": "2026-12-02T14:12:40+00:00",
  "last_skipped": 0,
  "last_summary_for": "2026-12-01",
- "runs": 61,
+ "runs": 62,
  "tg_offset": 297408924
 }
