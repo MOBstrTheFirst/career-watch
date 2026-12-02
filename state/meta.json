@@ -1,5 +1,5 @@
 {
- "alerts": 346,
+ "alerts": 348,
  "commands_set": true,
  "events": [
   {
@@ -3817,12 +3817,28 @@
    "star": true,
    "title": "Werkstudent im Betrieblichen Mobilitätsmanagement (w/m/div.)",
    "url": "https://jobs.bosch.com/en/job/REF302368O-werkstudent-im-betrieblichen-mobilitaetsmanagement-w-m-div"
+  },
+  {
+   "at": "2026-12-02T17:16:15+00:00",
+   "kind": "text",
+   "site": "Bosch – Ingolstadt",
+   "star": false,
+   "title": "1 new text line(s), e.g. es befindet sich ein Roboter im selben Netzwerk (IP 20.163.60.216) wie Sie",
+   "url": "https://jobs.bosch.com/en/?country=de&location=Ingolstadt"
+  },
+  {
+   "at": "2026-12-02T17:18:13+00:00",
+   "kind": "new",
+   "site": "Bosch – München – Neuperlach",
+   "star": true,
+   "title": "Praktikum im Bereich UI/UX - Design",
+   "url": "https://jobs.bosch.com/en/job/REF302332S-praktikum-im-bereich-ui-ux-design"
   }
  ],
  "last_missing_parts": [],
- "last_run": "2026-12-02T17:13:27+00:00",
+ "last_run": "2026-12-02T17:18:34+00:00",
  "last_skipped": 0,
  "last_summary_for": "2026-12-01",
- "runs": 74,
+ "runs": 75,
  "tg_offset": 297408924
 }
