@@ -1,5 +1,5 @@
 {
- "alerts": 287,
+ "alerts": 301,
  "commands_set": true,
  "events": [
   {
@@ -3369,12 +3369,156 @@
    "star": false,
    "title": "1 new text line(s), e.g. es befindet sich ein Roboter im selben Netzwerk (IP 20.169.94.165) wie Sie",
    "url": "https://jobs.bosch.com/en/?country=de&location=Murrhardt"
+  },
+  {
+   "at": "2026-12-02T14:58:22+00:00",
+   "kind": "new",
+   "site": "Siemens Energy",
+   "star": false,
+   "title": "Erfahrener Bauleiter (w/m/d) Fokus Neubau",
+   "url": "https://jobs.omterra.com/en_US/jobs/FolderDetail/Erfahrener-Bauleiter-w-m-d-Fokus-Neubau/308280"
+  },
+  {
+   "at": "2026-12-02T14:58:22+00:00",
+   "kind": "new",
+   "site": "Deutsche Telekom – Munich",
+   "star": false,
+   "title": "Jobdetails",
+   "url": "https://careers.telekom.com/de/jobs/senior-project-manager-sap-hcm-transformation-m-f-d-x-718832"
+  },
+  {
+   "at": "2026-12-02T14:55:48+00:00",
+   "kind": "text",
+   "site": "Bosch – Stuttgart - Ost",
+   "star": false,
+   "title": "1 new text line(s), e.g. es befindet sich ein Roboter im selben Netzwerk (IP 20.118.214.96) wie Sie",
+   "url": "https://jobs.bosch.com/en/?country=de&location=Stuttgart%20-%20Ost"
+  },
+  {
+   "at": "2026-12-02T14:55:48+00:00",
+   "kind": "text",
+   "site": "Bosch – deutschlandweit",
+   "star": false,
+   "title": "1 new text line(s), e.g. es befindet sich ein Roboter im selben Netzwerk (IP 20.118.214.96) wie Sie",
+   "url": "https://jobs.bosch.com/en/?country=de&location=deutschlandweit"
+  },
+  {
+   "at": "2026-12-02T14:55:48+00:00",
+   "kind": "new",
+   "site": "Volkswagen Group – Porsche AG",
+   "star": false,
+   "title": "Hol und Bringfahrer (m/w/d)",
+   "url": "https://jobs.porsche.com/index.php?ac=jobad&id=22302"
+  },
+  {
+   "at": "2026-12-02T14:57:24+00:00",
+   "kind": "text",
+   "site": "Bosch – Ingolstadt",
+   "star": false,
+   "title": "1 new text line(s), e.g. es befindet sich ein Roboter im selben Netzwerk (IP 20.221.62.251) wie Sie",
+   "url": "https://jobs.bosch.com/en/?country=de&location=Ingolstadt"
+  },
+  {
+   "at": "2026-12-02T14:57:24+00:00",
+   "kind": "new",
+   "site": "Deutsche Telekom – Leinfelden-Echterdingen",
+   "star": false,
+   "title": "Jobdetails",
+   "url": "https://careers.telekom.com/de/jobs/senior-project-manager-sap-hcm-transformation-m-f-d-x-718832"
+  },
+  {
+   "at": "2026-12-02T14:55:40+00:00",
+   "kind": "text",
+   "site": "Bosch – Murrhardt",
+   "star": false,
+   "title": "1 new text line(s), e.g. es befindet sich ein Roboter im selben Netzwerk (IP 20.64.24.243) wie Sie",
+   "url": "https://jobs.bosch.com/en/?country=de&location=Murrhardt"
+  },
+  {
+   "at": "2026-12-02T14:55:40+00:00",
+   "kind": "new",
+   "site": "Thales – Ditzingen",
+   "star": true,
+   "title": "Antenna MGSE Designer",
+   "url": "https://careers.thalesgroup.com/global/en/job/TGPTGWGLOBALR0311001EXTERNALENGLOBAL/Antenna-MGSE-Designer"
+  },
+  {
+   "at": "2026-12-02T14:55:40+00:00",
+   "kind": "new",
+   "site": "Thales – Ditzingen",
+   "star": false,
+   "title": "Senior Application Security Sales Engineer - Benelux",
+   "url": "https://careers.thalesgroup.com/global/en/job/TGPTGWGLOBALR0330002EXTERNALENGLOBAL/Senior-Application-Security-Sales-Engineer-Benelux"
+  },
+  {
+   "at": "2026-12-02T14:55:40+00:00",
+   "kind": "new",
+   "site": "Thales – Ditzingen",
+   "star": false,
+   "title": "Technicien de Test F/H",
+   "url": "https://careers.thalesgroup.com/global/en/job/TGPTGWGLOBALR0240375EXTERNALENGLOBAL/Technicien-de-Test-F-H"
+  },
+  {
+   "at": "2026-12-02T14:55:40+00:00",
+   "kind": "new",
+   "site": "Thales – Ditzingen",
+   "star": false,
+   "title": "CDD - Technicien de Test F/H",
+   "url": "https://careers.thalesgroup.com/global/en/job/TGPTGWGLOBALR0240381EXTERNALENGLOBAL/CDD-Technicien-de-Test-F-H"
+  },
+  {
+   "at": "2026-12-02T14:55:40+00:00",
+   "kind": "new",
+   "site": "Thales – Ditzingen",
+   "star": false,
+   "title": "Navigation Payload AIV Engineer",
+   "url": "https://careers.thalesgroup.com/global/en/job/TGPTGWGLOBALR0307056EXTERNALENGLOBAL/Navigation-Payload-AIV-Engineer"
+  },
+  {
+   "at": "2026-12-02T14:55:40+00:00",
+   "kind": "new",
+   "site": "Thales – Ditzingen",
+   "star": false,
+   "title": "Avionic S/S Responsible",
+   "url": "https://careers.thalesgroup.com/global/en/job/TGPTGWGLOBALR0299186EXTERNALENGLOBAL/Avionic-S-S-Responsible"
+  },
+  {
+   "at": "2026-12-02T14:55:40+00:00",
+   "kind": "new",
+   "site": "Thales – Ditzingen",
+   "star": false,
+   "title": "Maintenance Subject Matter Expert",
+   "url": "https://careers.thalesgroup.com/global/en/job/TGPTGWGLOBALR0306816EXTERNALENGLOBAL/Maintenance-Subject-Matter-Expert"
+  },
+  {
+   "at": "2026-12-02T14:55:40+00:00",
+   "kind": "new",
+   "site": "Thales – Ditzingen",
+   "star": false,
+   "title": "Ingénieur Intégration, Vérification, Validation et Qualification",
+   "url": "https://careers.thalesgroup.com/global/en/job/TGPTGWGLOBALR0311150EXTERNALENGLOBAL/Ingénieur-Intégration-Vérification-Validation-et-Qualification"
+  },
+  {
+   "at": "2026-12-02T14:55:40+00:00",
+   "kind": "new",
+   "site": "Thales – Ditzingen",
+   "star": false,
+   "title": "Escalation Engineer – Client Services",
+   "url": "https://careers.thalesgroup.com/global/en/job/TGPTGWGLOBALR0318422EXTERNALENGLOBAL/Escalation-Engineer-Client-Services"
+  },
+  {
+   "at": "2026-12-02T14:55:40+00:00",
+   "kind": "new",
+   "site": "Thales – Ditzingen",
+   "star": false,
+   "title": "Infrastructure Architect (Open also to Protected Categories - Law 68.99)",
+   "url": "https://careers.thalesgroup.com/global/en/job/TGPTGWGLOBALR0310087EXTERNALENGLOBAL/Infrastructure-Architect-Open-also-to-Protected-Categories-Law-68-99"
   }
  ],
  "last_missing_parts": [],
- "last_run": "2026-12-02T14:42:25+00:00",
+ "last_run": "2026-12-02T14:58:54+00:00",
  "last_skipped": 0,
  "last_summary_for": "2026-12-01",
- "runs": 64,
+ "runs": 65,
  "tg_offset": 297408924
 }
