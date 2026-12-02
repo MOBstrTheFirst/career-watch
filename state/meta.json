@@ -1,5 +1,5 @@
 {
- "alerts": 348,
+ "alerts": 352,
  "commands_set": true,
  "events": [
   {
@@ -3833,12 +3833,20 @@
    "star": true,
    "title": "Praktikum im Bereich UI/UX - Design",
    "url": "https://jobs.bosch.com/en/job/REF302332S-praktikum-im-bereich-ui-ux-design"
+  },
+  {
+   "at": "2026-12-02T17:25:30+00:00",
+   "kind": "text",
+   "site": "Bosch – Ingolstadt",
+   "star": false,
+   "title": "1 new text line(s), e.g. es befindet sich ein Roboter im selben Netzwerk (IP 172.185.54.251) wie Sie",
+   "url": "https://jobs.bosch.com/en/?country=de&location=Ingolstadt"
   }
  ],
  "last_missing_parts": [],
- "last_run": "2026-12-02T17:18:34+00:00",
+ "last_run": "2026-12-02T17:29:07+00:00",
  "last_skipped": 0,
  "last_summary_for": "2026-12-01",
- "runs": 75,
+ "runs": 76,
  "tg_offset": 297408924
 }
