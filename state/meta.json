@@ -1,5 +1,5 @@
 {
- "alerts": 149,
+ "alerts": 151,
  "commands_set": true,
  "events": [
   {
@@ -1041,12 +1041,20 @@
    "star": false,
    "title": "1 new text line(s), e.g. es befindet sich ein Roboter im selben Netzwerk (IP 130.131.237.132) wie Sie",
    "url": "https://jobs.bosch.com/en/?country=de&location=Murrhardt"
+  },
+  {
+   "at": "2026-12-02T09:25:13+00:00",
+   "kind": "new",
+   "site": "Mercedes-Benz – Stuttgart area",
+   "star": true,
+   "title": "Praktikant*in Forschung und Entwicklung bei Mercedes-Benz AG Team Fahrwerk- & Triebstranglagerung Mercedes-Benz Plant Sindelfingen, Sindelfingen Start",
+   "url": "https://jobs.mercedes-benz.com/enUS/praktikantin-forschung-und-entwicklung-bei-mercedes-benz-ag-team-fahrwerk-and-triebstranglagerung-249570-mer0004as5"
   }
  ],
  "last_missing_parts": [],
- "last_run": "2026-12-02T09:12:49+00:00",
+ "last_run": "2026-12-02T09:30:10+00:00",
  "last_skipped": 0,
  "last_summary_for": "2026-12-01",
- "runs": 41,
+ "runs": 42,
  "tg_offset": 297408924
 }
