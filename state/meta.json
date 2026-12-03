@@ -1,5 +1,5 @@
 {
- "alerts": 115,
+ "alerts": 122,
  "commands_set": true,
  "events": [
   {
@@ -793,12 +793,60 @@
    "star": false,
    "title": "Manager of IVC Team 1 Yokohama,Yokohama,Japan Product Development Gepostete vor 22 Minuten",
    "url": "https://jobs.ericsson.com/careers/job/563121777228740"
+  },
+  {
+   "at": "2026-12-03T14:26:43+00:00",
+   "kind": "new",
+   "site": "Bosch – Schwieberdingen",
+   "star": true,
+   "title": "Pflichtpraktikum in der Digitalisierung im Produkt-Engineering",
+   "url": "https://jobs.bosch.com/en/job/REF302442W-pflichtpraktikum-in-der-digitalisierung-im-produkt-engineering"
+  },
+  {
+   "at": "2026-12-03T14:26:43+00:00",
+   "kind": "new",
+   "site": "Infineon Technologies – Stuttgart/Ditzingen + Ettlingen",
+   "star": true,
+   "title": "Werkstudent – R&D Software Development & Agentic Workflows (w/m/div) Munich, Deutschland HRC1899776_1 Hybrid",
+   "url": "https://jobs.infineon.com/careers/job/563808972413993?domain=infineon.com"
+  },
+  {
+   "at": "2026-12-03T14:23:43+00:00",
+   "kind": "new",
+   "site": "Bosch – Blaichach",
+   "star": true,
+   "title": "Pflichtpraktikum Automotive Komponentenfertigung - Magnetventil",
+   "url": "https://jobs.bosch.com/en/job/REF302455P-pflichtpraktikum-automotive-komponentenfertigung-magnetventil"
+  },
+  {
+   "at": "2026-12-03T14:23:43+00:00",
+   "kind": "new",
+   "site": "Bosch – Renningen",
+   "star": true,
+   "title": "Pflichtpraktikum Experimentelle Untersuchungen im Kontext alternativer Kraftstoffen und ottomotorischer Brennverfahren",
+   "url": "https://jobs.bosch.com/en/job/REF302463K-pflichtpraktikum-experimentelle-untersuchungen-im-kontext-alternativer-kraftstoffen-und-ottomotorischer-brennverfahren"
+  },
+  {
+   "at": "2026-12-03T14:23:43+00:00",
+   "kind": "new",
+   "site": "NVIDIA",
+   "star": false,
+   "title": "DevOps Engineer - Build & CI/CD",
+   "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/Germany-Berlin/DevOps-Engineer---Build---CI-CD_JR2026439?locations=91336993fab910af6d6fc4f707bcc1f8"
+  },
+  {
+   "at": "2026-12-03T14:25:51+00:00",
+   "kind": "new",
+   "site": "Fraunhofer (central portal) – Augsburg",
+   "star": true,
+   "title": "Abschlussarbeit: Task Planning für Mobile Manipulatoren basierend auf einem semantischem Weltmodell",
+   "url": "https://jobs.fraunhofer.de/job/Augsburg-Abschlussarbeit-Task-Planning-f%C3%BCr-Mobile-Manipulatoren-basierend-auf-einem-semantischem-Weltmodell-86159/1463049533"
   }
  ],
  "last_missing_parts": [],
- "last_run": "2026-12-03T14:12:02+00:00",
+ "last_run": "2026-12-03T14:26:56+00:00",
  "last_skipped": 0,
  "last_summary_for": "2026-12-02",
- "runs": 62,
+ "runs": 63,
  "tg_offset": 297408924
 }
