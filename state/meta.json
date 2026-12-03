@@ -1,5 +1,5 @@
 {
- "alerts": 4,
+ "alerts": 8,
  "commands_set": true,
  "events": [
   {
@@ -9,12 +9,28 @@
    "star": false,
    "title": "Data Protection Specialist (m/f/d)",
    "url": "https://careers.knorr-bremse.com/job/M%C3%BCnchen-Data-Protection-Specialist-%28mfd%29-80809/1462416233"
+  },
+  {
+   "at": "2026-12-03T23:24:13+00:00",
+   "kind": "new",
+   "site": "Mercedes-Benz – Stuttgart area",
+   "star": true,
+   "title": "Praktikant*in im Applikation & Antriebsentwicklung Mercedes-Benz Plant Sindelfingen, Sindelfingen Start from: 15.02.2027",
+   "url": "https://jobs.mercedes-benz.com/enUS/praktikantin-im-applikation-and-antriebsentwicklung-249805-mer00049xy"
+  },
+  {
+   "at": "2026-12-03T23:24:13+00:00",
+   "kind": "new",
+   "site": "Mercedes-Benz – Stuttgart area",
+   "star": true,
+   "title": "Praktikant*in strategische Projektleitung E-Klasse Mercedes-Benz Plant Sindelfingen, Sindelfingen Start from: 15.02.2027",
+   "url": "https://jobs.mercedes-benz.com/enUS/praktikantin-strategische-projektleitung-e-klasse-249764-mer0004baw"
   }
  ],
  "last_missing_parts": [],
- "last_run": "2026-12-03T23:11:42+00:00",
+ "last_run": "2026-12-03T23:26:52+00:00",
  "last_skipped": 0,
  "last_summary_for": "2026-12-03",
- "runs": 1,
+ "runs": 2,
  "tg_offset": 297408924
 }
