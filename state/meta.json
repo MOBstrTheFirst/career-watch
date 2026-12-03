@@ -1,11 +1,20 @@
 {
- "alerts": 0,
+ "alerts": 4,
  "commands_set": true,
- "events": [],
+ "events": [
+  {
+   "at": "2026-12-03T23:08:43+00:00",
+   "kind": "new",
+   "site": "Knorr-Bremse – Germany (newest first)",
+   "star": false,
+   "title": "Data Protection Specialist (m/f/d)",
+   "url": "https://careers.knorr-bremse.com/job/M%C3%BCnchen-Data-Protection-Specialist-%28mfd%29-80809/1462416233"
+  }
+ ],
  "last_missing_parts": [],
- "last_run": "2026-12-03T22:56:57+00:00",
+ "last_run": "2026-12-03T23:11:42+00:00",
  "last_skipped": 0,
  "last_summary_for": "2026-12-03",
- "runs": 0,
+ "runs": 1,
  "tg_offset": 297408924
 }
