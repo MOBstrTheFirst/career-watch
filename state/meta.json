@@ -1,5 +1,5 @@
 {
- "alerts": 183,
+ "alerts": 185,
  "commands_set": true,
  "events": [
   {
@@ -833,12 +833,20 @@
    "star": true,
    "title": "Junior DevOps & AI Automation Engineer (m/f/d) - Hybrid - Košice",
    "url": "https://careers.siemens-healthineers.com/global/en/job/P-101149/Junior-DevOps-AI-Automation-Engineer-m-f-d-Hybrid-Košice"
+  },
+  {
+   "at": "2026-12-04T17:11:48+00:00",
+   "kind": "new",
+   "site": "Volkswagen Group – MAN Truck & Bus",
+   "star": true,
+   "title": "https://jobs.man.eu/job/Praktikant-im-Bereich-Produktplanung-und-Portfoliomanagement-%28wmd%29/7114-de_DE",
+   "url": "https://jobs.man.eu/job/Praktikant-im-Bereich-Produktplanung-und-Portfoliomanagement-%28wmd%29/7114-de_DE"
   }
  ],
  "last_missing_parts": [],
- "last_run": "2026-12-04T16:56:45+00:00",
+ "last_run": "2026-12-04T17:12:09+00:00",
  "last_skipped": 0,
  "last_summary_for": "2026-12-03",
- "runs": 75,
+ "runs": 76,
  "tg_offset": 297408924
 }
