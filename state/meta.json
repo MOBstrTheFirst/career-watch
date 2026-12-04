@@ -1,5 +1,5 @@
 {
- "alerts": 103,
+ "alerts": 104,
  "commands_set": true,
  "events": [
   {
@@ -369,12 +369,28 @@
    "star": false,
    "title": "5. Senior System Architecture Engineer",
    "url": "https://jobs.infineon.com/careers?domain=infineon.com&location=Neubiberg%2C%20Germany&sort_by=timestamp"
+  },
+  {
+   "at": "2026-12-04T09:56:19+00:00",
+   "kind": "new",
+   "site": "Texas Instruments",
+   "star": false,
+   "title": "https://careers.ti.com/en/sites/CX/job/25020473?location=Germany&mode=location&sortBy=POSTING_DATES_DESC",
+   "url": "https://careers.ti.com/en/sites/CX/job/25020473?location=Germany&mode=location&sortBy=POSTING_DATES_DESC"
+  },
+  {
+   "at": "2026-12-04T09:56:19+00:00",
+   "kind": "new",
+   "site": "Texas Instruments",
+   "star": false,
+   "title": "https://careers.ti.com/en/sites/CX/job/25020544?location=Germany&mode=location&sortBy=POSTING_DATES_DESC",
+   "url": "https://careers.ti.com/en/sites/CX/job/25020544?location=Germany&mode=location&sortBy=POSTING_DATES_DESC"
   }
  ],
  "last_missing_parts": [],
- "last_run": "2026-12-04T09:41:25+00:00",
+ "last_run": "2026-12-04T09:56:50+00:00",
  "last_skipped": 0,
  "last_summary_for": "2026-12-03",
- "runs": 44,
+ "runs": 45,
  "tg_offset": 297408924
 }
