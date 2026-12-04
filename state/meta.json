@@ -1,5 +1,5 @@
 {
- "alerts": 16,
+ "alerts": 17,
  "commands_set": true,
  "events": [
   {
@@ -25,12 +25,20 @@
    "star": true,
    "title": "Praktikant*in strategische Projektleitung E-Klasse Mercedes-Benz Plant Sindelfingen, Sindelfingen Start from: 15.02.2027",
    "url": "https://jobs.mercedes-benz.com/enUS/praktikantin-strategische-projektleitung-e-klasse-249764-mer0004baw"
+  },
+  {
+   "at": "2026-12-04T00:54:15+00:00",
+   "kind": "new",
+   "site": "Bosch – Karlsruhe",
+   "star": true,
+   "title": "Praktikum im Business Process Management",
+   "url": "https://jobs.bosch.com/en/job/REF293532F-praktikum-im-business-process-management"
   }
  ],
  "last_missing_parts": [],
- "last_run": "2026-12-04T00:43:48+00:00",
+ "last_run": "2026-12-04T01:02:52+00:00",
  "last_skipped": 0,
  "last_summary_for": "2026-12-03",
- "runs": 7,
+ "runs": 8,
  "tg_offset": 297408924
 }
