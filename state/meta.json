@@ -1,5 +1,5 @@
 {
- "alerts": 179,
+ "alerts": 181,
  "commands_set": true,
  "events": [
   {
@@ -801,12 +801,36 @@
    "star": false,
    "title": "4 new text line(s), e.g. Keine Stellen gefunden",
    "url": "https://jobs.man.eu/search/?q=&sortBy=date&searchResultView=LIST&facetFilters=%7B%22filter7%22%3A%5B%22M%C3%BCnchen%22%2C%22N%C3%BCrnberg%22%2C%22M%C3%BCnchen-Karlsfeld%22%2C%22Augsburg-Gersthofen%22%2C%22Heilbronn%22%2C%22W%C3%BCrzburg%22%2C%22Neckarelz%22%2C%22G%C3%A4rtringen%22%2C%22Neuenstein%22%2C%22Regensburg%22%2C%22Stuttgart%22%2C%22Ampfing%22%2C%22Bad%20Neustadt%22%2C%22Garmisch%22%2C%22Karlsruhe%22%2C%22Kempten%22%2C%22M%C3%BCnchen-Lochham%22%2C%22M%C3%BCnchen-Neufahrn%22%2C%22Neu-Ulm%22%2C%22Rosenheim%22%2C%22Schweinfurt%22%2C%22Aalen%22%2C%22Ansbach%22%2C%22Aschaffenburg%22%2C%22Bamberg%22%2C%22Bayreuth%22%2C%22Cham%22%2C%22Donauw%C3%B6rth%22%2C%22G%C3%B6ppingen%22%2C%22Pilsting%22%2C%22Winterbach%22%2C%22Amberg%22%2C%22Ingolstadt%22%2C%22Memmingen%22%2C%22Neumarkt/Opf.%22%2C%22N%C3%BCrnberg-Gro%C3%9Fgr%C3%BCndlach%22%2C%22Pforzheim%22%2C%22Reutlingen%22%2C%22Weiden%22%2C%22Gro%C3%9Fheubach%22%2C%22Landshut%22%2C%22Balingen%22%5D%7D&pageNumber=0"
+  },
+  {
+   "at": "2026-12-04T16:33:51+00:00",
+   "kind": "possible",
+   "site": "Synopsys – Bavaria",
+   "star": false,
+   "title": "Senior Staff Detection Engineer",
+   "url": "https://careers.synopsys.com/location/bavaria-jobs/44408/2921044-2951839/3"
+  },
+  {
+   "at": "2026-12-04T16:33:51+00:00",
+   "kind": "possible",
+   "site": "Synopsys – Bavaria",
+   "star": false,
+   "title": "Senior Staff Applications Engineer, Physical Verification",
+   "url": "https://careers.synopsys.com/location/bavaria-jobs/44408/2921044-2951839/3"
+  },
+  {
+   "at": "2026-12-04T16:33:51+00:00",
+   "kind": "possible",
+   "site": "Synopsys – Bavaria",
+   "star": false,
+   "title": "Principal Low Power Applications Engineer",
+   "url": "https://careers.synopsys.com/location/bavaria-jobs/44408/2921044-2951839/3"
   }
  ],
  "last_missing_parts": [],
- "last_run": "2026-12-04T16:30:32+00:00",
+ "last_run": "2026-12-04T16:35:20+00:00",
  "last_skipped": 0,
  "last_summary_for": "2026-12-03",
- "runs": 72,
+ "runs": 73,
  "tg_offset": 297408924
 }
