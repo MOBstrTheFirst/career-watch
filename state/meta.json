@@ -1,5 +1,5 @@
 {
- "alerts": 62,
+ "alerts": 64,
  "commands_set": true,
  "events": [
   {
@@ -89,12 +89,20 @@
    "star": false,
    "title": "Jobdetails",
    "url": "https://careers.telekom.com/de/jobs/technical-sales-specialist-for-smes-m-f-d-x-852263"
+  },
+  {
+   "at": "2026-12-04T06:24:49+00:00",
+   "kind": "new",
+   "site": "Deutsche Telekom – Leinfelden-Echterdingen",
+   "star": false,
+   "title": "Jobdetails",
+   "url": "https://careers.telekom.com/de/jobs/technical-sales-specialist-for-smes-m-f-d-x-852263"
   }
  ],
  "last_missing_parts": [],
- "last_run": "2026-12-04T06:20:24+00:00",
+ "last_run": "2026-12-04T06:31:25+00:00",
  "last_skipped": 0,
  "last_summary_for": "2026-12-03",
- "runs": 29,
+ "runs": 30,
  "tg_offset": 297408924
 }
