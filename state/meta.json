@@ -1,5 +1,5 @@
 {
- "alerts": 115,
+ "alerts": 118,
  "commands_set": true,
  "events": [
   {
@@ -425,12 +425,20 @@
    "star": true,
    "title": "Praktikant*in Projektleitung elektrische Antriebe Mercedes-Benz Plant Sindelfingen, Sindelfingen Start from: 01.02.2027",
    "url": "https://jobs.mercedes-benz.com/enUS/praktikantin-projektleitung-elektrische-antriebe-249985-mer0004bft"
+  },
+  {
+   "at": "2026-12-04T11:11:39+00:00",
+   "kind": "new",
+   "site": "Siemens Energy",
+   "star": false,
+   "title": "Teamleiter (w/m/d) Montage",
+   "url": "https://jobs.omterra.com/en_US/jobs/FolderDetail/Teamleiter-w-m-d-Montage/308633"
   }
  ],
  "last_missing_parts": [],
- "last_run": "2026-12-04T11:01:47+00:00",
+ "last_run": "2026-12-04T11:12:03+00:00",
  "last_skipped": 0,
  "last_summary_for": "2026-12-03",
- "runs": 50,
+ "runs": 51,
  "tg_offset": 297408924
 }
