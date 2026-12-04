@@ -1,5 +1,5 @@
 {
- "alerts": 71,
+ "alerts": 74,
  "commands_set": true,
  "events": [
   {
@@ -153,12 +153,20 @@
    "star": true,
    "title": "Industriepraktikum - Infrastruktur am Standort Villach (w/m/div) Villach HRC1829732",
    "url": "https://jobs.infineon.com/careers/job/563808972140580?domain=infineon.com"
+  },
+  {
+   "at": "2026-12-04T07:38:44+00:00",
+   "kind": "new",
+   "site": "Apple – Munich",
+   "star": false,
+   "title": "See full role description",
+   "url": "https://jobs.apple.com/en-us/details/200657765-0963/de-specialist-m-f-d?team=APPST"
   }
  ],
  "last_missing_parts": [],
- "last_run": "2026-12-04T07:27:02+00:00",
+ "last_run": "2026-12-04T07:41:30+00:00",
  "last_skipped": 0,
  "last_summary_for": "2026-12-03",
- "runs": 34,
+ "runs": 35,
  "tg_offset": 297408924
 }
