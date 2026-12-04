@@ -1,5 +1,5 @@
 {
- "alerts": 65,
+ "alerts": 66,
  "commands_set": true,
  "events": [
   {
@@ -105,12 +105,20 @@
    "star": true,
    "title": "Praktikant*in Technische Projektleitung Entwicklung GLC elektrisch (Europa/China/Indien) Mercedes-Benz Plant Sindelfingen, Sindelfingen Start from: 01",
    "url": "https://jobs.mercedes-benz.com/enUS/praktikantin-technische-projektleitung-entwicklung-glc-elektrisch-europachinaindien-249902-mer0004bbt"
+  },
+  {
+   "at": "2026-12-04T06:54:04+00:00",
+   "kind": "new",
+   "site": "Mercedes-Benz – Stuttgart area",
+   "star": true,
+   "title": "Praktikant*in World Premieres & Media Experiences (Pflicht-Praktikum) Mercedes-Benz AG, Stuttgart Start from: 01.03.2027",
+   "url": "https://jobs.mercedes-benz.com/enUS/praktikantin-world-premieres-and-media-experiences-pflicht-praktikum-249904-mer0004arw"
   }
  ],
  "last_missing_parts": [],
- "last_run": "2026-12-04T06:41:47+00:00",
+ "last_run": "2026-12-04T06:57:37+00:00",
  "last_skipped": 0,
  "last_summary_for": "2026-12-03",
- "runs": 31,
+ "runs": 32,
  "tg_offset": 297408924
 }
