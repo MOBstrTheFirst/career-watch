@@ -1,5 +1,5 @@
 {
- "alerts": 131,
+ "alerts": 132,
  "commands_set": true,
  "events": [
   {
@@ -481,12 +481,20 @@
    "star": false,
    "title": "View Job",
    "url": "https://www.hitachirail.com/careers/vacancies/job-details?jobId=R0152645_Stuttgart%2C+Baden-W%C3%BCrttemberg%2C+Germany"
+  },
+  {
+   "at": "2026-12-04T12:08:40+00:00",
+   "kind": "new",
+   "site": "Mercedes-Benz – Stuttgart area",
+   "star": true,
+   "title": "Praktikant*in Vertragsrecht Mercedes-Benz Plant Sindelfingen, Sindelfingen Start from: 01.03.2027",
+   "url": "https://jobs.mercedes-benz.com/enUS/praktikantin-vertragsrecht-249993-mer0004bfs"
   }
  ],
  "last_missing_parts": [],
- "last_run": "2026-12-04T11:57:24+00:00",
+ "last_run": "2026-12-04T12:11:09+00:00",
  "last_skipped": 0,
  "last_summary_for": "2026-12-03",
- "runs": 54,
+ "runs": 55,
  "tg_offset": 297408924
 }
