@@ -1,5 +1,5 @@
 {
- "alerts": 26,
+ "alerts": 28,
  "commands_set": true,
  "events": [
   {
@@ -33,12 +33,28 @@
    "star": true,
    "title": "Praktikum im Business Process Management",
    "url": "https://jobs.bosch.com/en/job/REF293532F-praktikum-im-business-process-management"
+  },
+  {
+   "at": "2026-12-04T02:09:57+00:00",
+   "kind": "possible",
+   "site": "Fraunhofer (central portal) – Stuttgart",
+   "star": true,
+   "title": "Studien-/Masterarbeit - KI-basierte Szenenanalyse in der Produktion",
+   "url": "https://jobs.fraunhofer.de/search/?q=&locationsearch=Stuttgart&sortColumn=referencedate&sortDirection=desc"
+  },
+  {
+   "at": "2026-12-04T02:10:57+00:00",
+   "kind": "new",
+   "site": "Infineon Technologies – Regensburg",
+   "star": false,
+   "title": "Staff Engineer Unit Process Development / Engineering Malakka HRC1911050",
+   "url": "https://jobs.infineon.com/careers/job/563808972450030?domain=infineon.com"
   }
  ],
  "last_missing_parts": [],
- "last_run": "2026-12-04T01:56:59+00:00",
+ "last_run": "2026-12-04T02:11:24+00:00",
  "last_skipped": 0,
  "last_summary_for": "2026-12-03",
- "runs": 12,
+ "runs": 13,
  "tg_offset": 297408924
 }
