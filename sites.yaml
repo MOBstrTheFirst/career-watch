@@ -184,6 +184,54 @@ filter:
     - Produktmanagement
     - Produktmanager
     - Product Manag
+    # business / admin (added 2026-12-05)
+    - Customer Experience
+    - Market Research
+    - Marktforschung
+    - Business Intelligence
+    - Business Operations
+    - Business Process
+    - Risk Manag
+    - Leasing
+    - Banking
+    - Go-To-Market
+    - Aktionsmanagement
+    - Portfoliomanagement
+    - Innovationsmanagement
+    - Innovation Manag
+    - Asset Management
+    - Order Processing
+    - Sachbearbeit
+    - Commodity
+    - Organizational Change
+    - Gesundheitsmanagement
+    - Gesundheitsförderung
+    - Menschenrechte
+    - '\bESG\b'
+    - Fleet Manag
+    - Verkaufsberater
+    - Store Advisor
+    - Territory Manager
+    - Technical Writer
+    - Team Assistant
+    - Administrative
+    # legal / compliance (added 2026-12-05)
+    - Vertragsrecht
+    - Vertragswesen
+    - Compliance
+    - Export Control
+    - Data Protection
+    - Datenschutz
+    - Zoll                  # Zoll, Zollbeauftragter
+    - '\bLegal'            # not "Teilegalvanik"
+    - Intellectual Property
+    - Patentanw
+    # communication / events (added 2026-12-05)
+    - 'Kommunikation(?!s(technik|system|netz|elektronik))'   # keeps Kommunikationstechnik
+    - 'Event ?manag'        # Eventmanager, Event Manager, Eventmanagement
+    - Media Experience
+    - World Premiere
+    - Presse
   show:
     # student jobs
     - Werkstudent           # Werkstudent, Werkstudentin, Werkstudent*in
@@ -879,6 +927,7 @@ sites:
     url: "https://valeo.wd3.myworkdayjobs.com/en-EN/valeo_jobs?locations=1bc7ee912dc9100c1b60a943df080000&locations=1bc7ee912dc9100c1b61d372c9c90000&locations=1bc7ee912dc9100c1b60d970c6f20000&locations=1bc7ee912dc9100c1b61e9bd4f560000&locations=1bc7ee912dc9100c1b60de4171170000&locations=1bc7ee912dc9100c1b5ef09909120000&locations=a7972f0282f51001907e3275ab4f0000&locations=1bc7ee912dc9100c1b61f4949a090000&locations=1bc7ee912dc9100c1b61e7ef20e50000"
     js: true
     link_pattern: "/valeo_jobs/job/"
+    mode: links            # added 2026-12-05: a "0 jobs" page must not count as a text change
     group: "Priority 1"
 
   # tested: 2026-11-05: all 1307 Infineon jobs scanned; German sites: Munich 61, Dresden 38, Warstein 23, Regensburg 20, Ettlingen 4, Langen 4, Ilmenau 4, Erlangen 2, Augsburg 2, Stuttgart(Ditzingen) 2, Hannover 1
@@ -887,6 +936,7 @@ sites:
     url: "https://jobs.infineon.com/careers?domain=infineon.com&location=Neubiberg%2C%20Germany&sort_by=timestamp"
     js: true
     link_pattern: "/careers/job/\\d+"
+    card_must_contain: "München|Munich|Mch CAMP|Neubiberg|Augsburg"   # added 2026-12-05: drops jobs from other places (site mixes them in)
     group: "Priority 1"
 
   # tested: 2026-11-05: 20 jobs
@@ -894,6 +944,7 @@ sites:
     url: "https://jobs.infineon.com/careers?domain=infineon.com&location=Regensburg%2C%20Germany&sort_by=timestamp"
     js: true
     link_pattern: "/careers/job/\\d+"
+    card_must_contain: "Regensburg"   # added 2026-12-05: drops jobs from other places (site mixes them in)
     group: "Priority 1"
 
   # tested: 2026-11-05: 2 jobs (NEW site, was missing before)
@@ -901,6 +952,7 @@ sites:
     url: "https://jobs.infineon.com/careers?domain=infineon.com&location=Erlangen%2C%20Germany&sort_by=timestamp"
     js: true
     link_pattern: "/careers/job/\\d+"
+    card_must_contain: "Erlangen"   # added 2026-12-05: drops jobs from other places (site mixes them in)
     group: "Priority 1"
 
   # tested: 2026-11-05: 6 jobs (Ditzingen 2, Ettlingen 4) (NEW, was missing before)
@@ -908,6 +960,7 @@ sites:
     url: "https://jobs.infineon.com/careers?domain=infineon.com&location=Stuttgart%2C%20Germany&sort_by=timestamp"
     js: true
     link_pattern: "/careers/job/\\d+"
+    card_must_contain: "Stuttgart|Ditzingen|Ettlingen"   # added 2026-12-05: drops jobs from other places (site mixes them in)
     group: "Priority 1"
 
   # tested: 2026-11-05: all Qualcomm Germany jobs scanned: Munich 15, Ingolstadt 2 - both inside the 80 km radius around Munich
@@ -927,6 +980,7 @@ sites:
     js: true
     link_pattern: "/global/en/job/[A-Z]-\\d+"
     pages: ["&from=0&s=1", "&from=10&s=1", "&from=20&s=1", "&from=30&s=1", "&from=40&s=1", "&from=50&s=1", "&from=60&s=1", "&from=70&s=1", "&from=80&s=1", "&from=90&s=1"]
+    card_must_contain: "Bavaria|Bayern"   # added 2026-12-05: drops jobs from other places (site mixes them in)
     group: "Priority 1"
 
   # tested: 2026-11-05: site uses two labels for the same state: 'Bavaria' 86 and 'Bayern' 18
@@ -936,6 +990,7 @@ sites:
     js: true
     link_pattern: "/global/en/job/[A-Z]-\\d+"
     pages: ["&from=0&s=1", "&from=10&s=1", "&from=20&s=1"]
+    card_must_contain: "Bavaria|Bayern"   # added 2026-12-05: drops jobs from other places (site mixes them in)
     group: "Priority 1"
 
   # tested: 2026-11-05: 3 jobs (Stuttgart, Ludwigsburg, Tübingen, Heilbronn, Karlsruhe - all ≤62 km)
@@ -944,6 +999,7 @@ sites:
     url: "https://careers.siemens-healthineers.com/global/en/search-results?qstate=Baden-W%C3%BCrttemberg"
     js: true
     link_pattern: "/global/en/job/[A-Z]-\\d+"
+    card_must_contain: "Baden"   # added 2026-12-05: drops jobs from other places (site mixes them in)
     group: "Priority 1"
 
   # tested: 2026-11-05: work-location list from site: Nuremberg 11, Stuttgart-Feuerbach 3 (all 13 German jobs are in region)
@@ -1045,6 +1101,7 @@ sites:
     url: "https://jobs.man.eu/search/?q=&sortBy=date&searchResultView=LIST&facetFilters=%7B%22filter7%22%3A%5B%22M%C3%BCnchen%22%2C%22N%C3%BCrnberg%22%2C%22M%C3%BCnchen-Karlsfeld%22%2C%22Augsburg-Gersthofen%22%2C%22Heilbronn%22%2C%22W%C3%BCrzburg%22%2C%22Neckarelz%22%2C%22G%C3%A4rtringen%22%2C%22Neuenstein%22%2C%22Regensburg%22%2C%22Stuttgart%22%2C%22Ampfing%22%2C%22Bad%20Neustadt%22%2C%22Garmisch%22%2C%22Karlsruhe%22%2C%22Kempten%22%2C%22M%C3%BCnchen-Lochham%22%2C%22M%C3%BCnchen-Neufahrn%22%2C%22Neu-Ulm%22%2C%22Rosenheim%22%2C%22Schweinfurt%22%2C%22Aalen%22%2C%22Ansbach%22%2C%22Aschaffenburg%22%2C%22Bamberg%22%2C%22Bayreuth%22%2C%22Cham%22%2C%22Donauw%C3%B6rth%22%2C%22G%C3%B6ppingen%22%2C%22Pilsting%22%2C%22Winterbach%22%2C%22Amberg%22%2C%22Ingolstadt%22%2C%22Memmingen%22%2C%22Neumarkt/Opf.%22%2C%22N%C3%BCrnberg-Gro%C3%9Fgr%C3%BCndlach%22%2C%22Pforzheim%22%2C%22Reutlingen%22%2C%22Weiden%22%2C%22Gro%C3%9Fheubach%22%2C%22Landshut%22%2C%22Balingen%22%5D%7D&pageNumber=0"
     js: true
     link_pattern: "/job/[^/]+/\\d+"
+    mode: links            # added 2026-12-05: a "0 jobs" page must not count as a text change
     group: "Priority 1"
 
   # tested: 2026-11-05: link from Ye
@@ -1071,6 +1128,7 @@ sites:
     url: "https://ag.wd3.myworkdayjobs.com/en-US/Airbus?locations=f5811cef9cb501a49eac0a694c0a8244&locations=f5811cef9cb50199bf69196b4c0a674b&locations=f5811cef9cb501505ee2ac6a4c0aff49&locations=f5811cef9cb501bcba58c3684c0a8d43&locations=f786aa96657a1001e06190b71dde0000&locations=f5811cef9cb501d432ccf76a4c0afe4a&locations=a442aaae2e5a010538f8c1fafa00d0d3&locations=652aa3192b9b01014a5aa382f8ee0000&locations=63e8d90102591000fec0eb50638c0000&locations=0b4030fb55f51000ed48d807e5080000&locations=f5811cef9cb50118ca5ff56a4c0af44a&locations=f5811cef9cb501008f6f2e6a4c0a6548&locations=ab26c34a6a180194e9bc2f2ff70067a4&locations=f5811cef9cb501b327399e684c0a0143&locations=f5811cef9cb5014ae49dbd6a4c0a404a&locations=f5811cef9cb50190df20956a4c0aa549"
     js: true
     link_pattern: "/Airbus/job/"
+    mode: links            # added 2026-12-05: a "0 jobs" page must not count as a text change
     group: "Priority 2"
 
   # tested: 2026-11-05: Germany sites in filter: Munich x3, Hamburg, Home Office; picked Munich x3 = 25 jobs
@@ -1079,6 +1137,7 @@ sites:
     url: "https://analogdevices.wd1.myworkdayjobs.com/External?locations=633b03df4f5d1000e7e5c5dff3800000&locations=c057160fc3ff10010d4a00c83f920000&locations=d2ea4eaa412f1001551c71e338ea0000"
     js: true
     link_pattern: "/External/job/"
+    mode: links            # added 2026-12-05: a "0 jobs" page must not count as a text change
     group: "Priority 2"
 
   # tested: 2026-11-05: Germany sites in filter: Munich x2, Hamburg, Dresden, Ingolstadt, Sindelfingen; picked 4 = ~26 jobs
@@ -1087,6 +1146,7 @@ sites:
     url: "https://nxp.wd3.myworkdayjobs.com/careers?locations=3db468d56aa610d69085a48b83d7492d&locations=9dc186eddedc100107f45a24b8b80000&locations=3d89207c42c910013c5af48361630000&locations=d91f6c4e051c10009f0703955b220000"
     js: true
     link_pattern: "/careers/job/"
+    mode: links            # added 2026-12-05: a "0 jobs" page must not count as a text change
     group: "Priority 2"
 
   # tested: 2026-11-05: Germany sites: Munich 19, Würselen, Berlin, 'Germany, Remote' 25; picked Munich
@@ -1095,6 +1155,7 @@ sites:
     url: "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite?locations=91336993fab910af6d6fc4f707bcc1f8"
     js: true
     link_pattern: "/NVIDIAExternalCareerSite/job/"
+    mode: links            # added 2026-12-05: a "0 jobs" page must not count as a text change
     group: "Priority 2"
 
   # tested: 2026-11-05: German entries: STC Home Office BW, STC Home Office Bavaria, Home Office Saarland; picked the 2 STC ones (2 jobs)
@@ -1152,6 +1213,7 @@ sites:
     url: "https://intel.wd1.myworkdayjobs.com/External?locations=1e4a4eb3adf101311d06d076bf815ccf"
     js: true
     link_pattern: "/External/job/"
+    mode: links            # added 2026-12-05: a "0 jobs" page must not count as a text change
     group: "Priority 3"
 
   # tested: 2026-11-05: filter 'State = Bavaria' = 36 jobs (Heimstetten 23, Alzenau 6, Feldkirchen 5, Munich 2)
@@ -1160,6 +1222,7 @@ sites:
     url: "https://amat.wd1.myworkdayjobs.com/External?State_Region_Province=bd89fff5ffa6440a9abeaf2c5c1dc37c"
     js: true
     link_pattern: "/External/job/"
+    mode: links            # added 2026-12-05: a "0 jobs" page must not count as a text change
     group: "Priority 3"
 
   # tested: 2026-11-05: only German site = Feldkirchen (4 jobs)
@@ -1167,6 +1230,7 @@ sites:
     url: "https://cadence.wd1.myworkdayjobs.com/External_Careers?locations=6418637d4d5010bf8a99e1c9d7646160"
     js: true
     link_pattern: "/External_Careers/job/"
+    mode: links            # added 2026-12-05: a "0 jobs" page must not count as a text change
     group: "Priority 3"
 
   # tested: 2026-11-05: German list has ~95 sites; picked Aschaffenburg, Augsburg, Bayreuth, Burgau, Coburg, Dingolfing, Günzburg, Ingolstadt, Kahl am Main, Kronach, Krumbach, Nürnberg, Passau, Pfaffenhofen, Weilbach, Würzburg, Ulm, Esslingen, Ellwangen, Heidenheim, Heilbronn, Karlsruhe, Reutlingen, Schwäbisch Gmünd, Sindelfingen, Stuttgart
@@ -1175,6 +1239,7 @@ sites:
     url: "https://kiongroup.wd3.myworkdayjobs.com/en-US/KIONGroup?locations=224348e9dfee011db0bbe59e940182e7&locations=e1577d0fdc11013580d9a3c07909566c&locations=224348e9dfee015ba5cfc19f940152ea&locations=01fe8c1c6a010100ecddd87783e00000&locations=224348e9dfee015cbc9941a1940175ef&locations=4c70673cb74d1000f0dcefdb50260000&locations=81cf4c0f4eca1000b56e3231db9a0000&locations=224348e9dfee0107e5db42a194017aef&locations=da5cfc58f2291000f03a387065730000&locations=224348e9dfee01dd47cd26a09401a1eb&locations=17a15991ea181000f5c3aed3b7370000&locations=224348e9dfee019371513da1940166ef&locations=224348e9dfee01e995be7da1940142f0&locations=99bd71f907e9010153bd682109860000&locations=e6eb687a1b5101146dff69daf3017fb2&locations=224348e9dfee01ec86e9bd9f940143ea&locations=224348e9dfee01ef722a0da19401b7ee&locations=224348e9dfee018d585951a19401b1ef&locations=9fe8b5937de00100f92b3de241490000&locations=224348e9dfee019e1c4249a1940193ef&locations=fabccd591d1f01018e5eb200ce160000&locations=8213c698c36b015f0109b2f28a0173b3&locations=224348e9dfee016e8b8391a0940104ed&locations=224348e9dfee01fe58bee29e940178e7&locations=224348e9dfee01842cec4ba194019def&locations=fdd6d6f8882f01008b1d76b27e1b0000&locations=224348e9dfee017bfaf397a0940118ed"
     js: true
     link_pattern: "/KIONGroup/job/"
+    mode: links            # added 2026-12-05: a "0 jobs" page must not count as a text change
     group: "Priority 3"
 
   # tested: 2026-11-05: city list from site (Germany 84): Ditzingen 37, Ulm 23, Berlin 8, Kiel 5, Koblenz 5, München 3, Wedel 1
@@ -1184,6 +1249,7 @@ sites:
     js: true
     link_pattern: "/global/en/job/"
     pages: ["&from=0&s=1", "&from=10&s=1", "&from=20&s=1", "&from=30&s=1", "&from=40&s=1"]
+    card_must_contain: "Ditzingen"   # added 2026-12-05: drops jobs from other places (site mixes them in)
     group: "Priority 3"
 
   # tested: 2026-11-05: 23 jobs
@@ -1193,6 +1259,7 @@ sites:
     js: true
     link_pattern: "/global/en/job/"
     pages: ["&from=0&s=1", "&from=10&s=1", "&from=20&s=1"]
+    card_must_contain: "Ulm"   # added 2026-12-05: drops jobs from other places (site mixes them in)
     group: "Priority 3"
 
   # tested: 2026-11-05: 3 jobs
@@ -1201,6 +1268,7 @@ sites:
     url: "https://careers.thalesgroup.com/global/en/search-results?qcity=M%C3%BCnchen"
     js: true
     link_pattern: "/global/en/job/"
+    card_must_contain: "München|Munich"   # added 2026-12-05: drops jobs from other places (site mixes them in)
     group: "Priority 3"
 
   # tested: 2026-11-05: all 103 German jobs read: München 62, Aldersbach 27, Leonberg 6, Pullach 2, Berlin 5, Grünheide 1; 50 per page, newest first
@@ -1249,6 +1317,7 @@ sites:
     url: "https://www.mtu.de/careers/online-job-market/s/all/all/all/all/"
     js: true
     link_pattern: "/online-job-market/job-posting/"
+    card_must_contain: "München|Munich|Aero Engines AG"   # added 2026-12-05: drops jobs from other places (site mixes them in)
     group: "Priority 3"
 
   # tested: 2026-11-04: 11 jobs in Germany-Munich | 2026-11-05 review: site's location list has Germany-Dresden and Germany-Munich; Munich used
@@ -1303,6 +1372,7 @@ sites:
     url: "https://sec.wd3.myworkdayjobs.com/Samsung_Careers?locations=39065a4e567f0126a5c0e8b862498003"
     js: true
     link_pattern: "/Samsung_Careers/job/"
+    mode: links            # added 2026-12-05: a "0 jobs" page must not count as a text change
     group: "Checked - not shortlisted (plausible)"
 
   # tested: 2026-11-05: German sites: Heilbronn, Teltow, Karlsruhe, Neckarbischofsheim, Neu-Ulm, Garching x2, Dresden, Haan; picked 6 = 26 jobs
@@ -1319,6 +1389,7 @@ sites:
     url: "https://jobs.ericsson.com/careers?location=Germany&sort_by=timestamp"
     js: true
     link_pattern: "/careers/job/\\d+"
+    card_must_contain: "Bavaria|Bayern|Baden"   # added 2026-12-05: drops jobs from other places (site mixes them in)
     group: "Checked - not shortlisted (plausible)"
 
   # tested: 2026-11-05: all 83 German jobs read; in region only Schweinfurt ~10, Passau 2, Auerbach 1, Bayreuth 1, München 1. Friedrichshafen (~127 km) is outside

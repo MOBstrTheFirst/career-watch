@@ -135,7 +135,19 @@ EMPTY_RE = re.compile(
 BLOCK_RE = re.compile(
     r"errors\.edgesuite\.net|Reference #\d+\.[0-9a-f]+\.\d+|<title>\s*Access Denied|"
     r"Attention Required! \| Cloudflare|cf-error-details|Request unsuccessful\. Incapsula|"
-    r"<title>\s*Just a moment\.\.\.", re.I)
+    r"<title>\s*Just a moment\.\.\.|<title>\s*Nur einen Moment", re.I)
+# Bot check pages that solve themselves after a few seconds (Cloudflare in front of Workday, ...)
+CHALLENGE_RE = re.compile(r"just a moment|nur einen moment|einen moment bitte|security check|"
+                          r"checking your browser|überprüfung|verifying you are human", re.I)
+# Link texts that are buttons, not job titles: the job title is then taken from the job card around the link
+GENERIC_TITLE_RE = re.compile(r"(job ?details?|stellendetails|details|view job|view details|see full role description|"
+                              r"read more|mehr erfahren|mehr lesen|mehr|more|apply( now)?|jetzt bewerben|zur stelle|"
+                              r"zum job|stellenanzeige|learn more)", re.I)
+# Text cut away from job titles: 'Learn more about ' (Google), BMW job number + 'Veröffentlicht: ...' tail
+GENERIC_WORDS_RE = re.compile(r"\b(job ?details?|stellendetails|view job|view details|see full role description|"
+                              r"read more|mehr erfahren|mehr lesen|apply now|jetzt bewerben|zur stelle|learn more)\b", re.I)
+TITLE_JUNK_RE = [re.compile(r"^learn more about\s+", re.I), re.compile(r"^\d{5,7}\s+(?=\D)"),
+                 re.compile(r"\s+Veröffentlicht:.*$")]
 
 
 # ----------------------------------------------------------------------------- helpers
@@ -269,7 +281,48 @@ def page_urls(site):
 
 
 # ----------------------------------------------------------------------------- parsing
-def parse_pages(pages, page_url, link_re, items=None):
+def card_text(a, link_re, base):
+    """Text of the job card around link <a>: the biggest parent (max 5 levels, max 700 chars)
+    that still holds only this one job. Used for locations and for links without a real title."""
+    best = " ".join(a.get_text(" ", strip=True).split())
+    href0 = normalize_url(urljoin(base, a["href"].strip()))
+    el = a
+    for _ in range(5):
+        el = el.parent
+        if el is None or el.name in ("body", "html", "main", "ul", "ol", "table", "tbody"):
+            break
+        others = {normalize_url(urljoin(base, x["href"].strip())) for x in el.find_all("a", href=True)
+                  if link_re.search(urljoin(base, x["href"].strip()))}
+        if len(others - {href0}) > 0:
+            break
+        t = " ".join(el.get_text(" ", strip=True).split())
+        if len(t) > 700:
+            break
+        best = t
+    extra = [v for k, v in a.attrs.items() if "location" in k.lower() and isinstance(v, str)]
+    return " ".join([best] + extra)          # Phenom sites keep the location in data-ph-at-job-location-text
+
+
+def nice_title(title, card, url):
+    """Replaces button texts ('Jobdetails', 'View Job', a bare URL) by the card text; cuts known junk."""
+    t = (title or "").strip()
+    if not t or t == url or t.startswith("http") or GENERIC_TITLE_RE.fullmatch(_clean_title(t)):
+        c = GENERIC_WORDS_RE.sub(" ", card or "") if card and card != t else ""
+        c = " ".join(c.split())
+        if len(c) >= 8:
+            t = c
+        elif not t or t.startswith("http"):        # last try: words from the link address
+            slug = urlparse(url).path.rstrip("/").split("/")
+            words = [w for w in slug if re.search(r"[A-Za-zÄÖÜäöü]{4}", w) and not w.isdigit()]
+            if words:
+                from urllib.parse import unquote
+                t = re.sub(r"[-_+]+", " ", unquote(max(words, key=len))).strip()
+    for r in TITLE_JUNK_RE:
+        t = r.sub("", t)
+    return t.strip()[:150]
+
+
+def parse_pages(pages, page_url, link_re, items=None, cards=None):
     """pages = list of (html, base_url). Returns (links, cleaned text lines, text char count, cleaned->raw line).
     items = optional dict (see `items:` in the header) for job lists without real links."""
     links, lines = {}, []
@@ -284,6 +337,8 @@ def parse_pages(pages, page_url, link_re, items=None):
                 t_el = el.select_one(items["title"]) if items.get("title") else el
                 title = " ".join((t_el or el).get_text(" ", strip=True).split())[:150]
                 u = str(items["url"]).replace("{id}", str(jid))
+                if cards is not None:
+                    cards[u] = " ".join(el.get_text(" ", strip=True).split())[:700]
                 if title and len(title) > len(links.get(u, "")):
                     links[u] = title
         for a in soup.find_all("a", href=True):
@@ -301,6 +356,10 @@ def parse_pages(pages, page_url, link_re, items=None):
             title = " ".join(a.get_text(" ", strip=True).split())[:150]
             if not title:
                 title = a.get("title") or a.get("aria-label") or nu
+            card = card_text(a, link_re, base)
+            title = nice_title(title, card, nu) or title
+            if cards is not None and len(card) > len(cards.get(nu, "")):
+                cards[nu] = card
             # keep the longest title seen for this URL
             if len(title) > len(links.get(nu, "")):
                 links[nu] = title
@@ -352,6 +411,37 @@ async def fetch_http(client, url):
     return [(r.text, str(r.url))]
 
 
+async def _bot_check_shown(page):
+    try:
+        title = await page.title()
+        if CHALLENGE_RE.search(title or ""):
+            return True
+        body = await page.evaluate("() => (document.body ? document.body.innerText : '').slice(0, 400)")
+        return len(body) < 400 and bool(CHALLENGE_RE.search(body))
+    except Exception:
+        return False
+
+
+async def pass_bot_check(page, url):
+    """Cloudflare-style 'Nur einen Moment... / Security Check' pages pass by themselves after some
+    seconds. Wait up to 45 s; if the page is still stuck, load it once more and wait again."""
+    for attempt in range(2):
+        for _ in range(15):
+            if not await _bot_check_shown(page):
+                if attempt or _:
+                    try:
+                        await page.wait_for_load_state("networkidle", timeout=15000)
+                    except Exception:
+                        pass
+                return
+            await page.wait_for_timeout(3000)
+        if attempt == 0:
+            try:
+                await page.goto(url, wait_until="domcontentloaded", timeout=60000)
+            except Exception:
+                return
+
+
 async def fetch_browser(browser, urls, wait_for=None, scrolls=4, click_text=None, clicks=10):
     """Opens each URL in one browser tab (one after the other) and returns all HTML (page + iframes)."""
     if isinstance(urls, str):
@@ -379,6 +469,7 @@ async def fetch_browser(browser, urls, wait_for=None, scrolls=4, click_text=None
                 await page.wait_for_load_state("networkidle", timeout=20000 if i == 0 else 10000)
             except Exception:
                 pass
+            await pass_bot_check(page, url)
             if wait_for:
                 try:
                     await page.wait_for_selector(wait_for, timeout=20000)
@@ -437,8 +528,34 @@ class BrowserPool:
             await self._pw.stop()
 
 
-async def scan_site(site, defaults, client, pool, prev):
-    """Returns dict with links, lines, used_js, or error. Never takes longer than SITE_TIMEOUT."""
+_HOST_LOCKS = {}
+SLOW_HOSTS_RE = re.compile(r"myworkdayjobs\.com", re.I)   # one page at a time: Workday blocks/limits parallel visits
+
+
+def host_lock(site):
+    """A lock shared by all pages on a 'slow host' (Workday), or None."""
+    m = SLOW_HOSTS_RE.search(site["url"])
+    return _HOST_LOCKS.setdefault(m.group(0).lower(), asyncio.Lock()) if m else None
+
+
+async def scan_site(site, defaults, client, pool, prev, deadline=None):
+    """Returns dict with links, lines, used_js, or error. Never takes longer than SITE_TIMEOUT
+    (plus one retry for Workday bot checks / rate limits, if there is time left)."""
+    res = await _scan_site_limited(site, defaults, client, pool, prev)
+    if host_lock(site) is None:
+        return res
+    loop = asyncio.get_event_loop()
+    if ("error" in res and re.search(r"rate limited|nur einen moment|just a moment|security check", res["error"], re.I)
+            and (deadline is None or loop.time() + 20 + site_timeout(site) < deadline + 60)):
+        await asyncio.sleep(20)                     # one more try after a pause
+        res2 = await _scan_site_limited(site, defaults, client, pool, prev)
+        if "error" not in res2:
+            res = res2
+    await asyncio.sleep(3)
+    return res
+
+
+async def _scan_site_limited(site, defaults, client, pool, prev):
     try:
         limit = site_timeout(site)
         return await asyncio.wait_for(_scan_site(site, defaults, client, pool, prev), limit)
@@ -459,11 +576,15 @@ async def _scan_site(site, defaults, client, pool, prev):
     scrolls = site.get("scrolls", defaults.get("scrolls", 4))
     click_text, clicks = site.get("click_text"), site.get("clicks", 10)
     must = re.compile(site["title_must_contain"], re.I) if site.get("title_must_contain") else None
+    card_must = re.compile(site["card_must_contain"], re.I) if site.get("card_must_contain") else None
 
     def parse(got):
-        res = parse_pages(got, url, link_re, site.get("items"))
+        cards = {}
+        res = parse_pages(got, url, link_re, site.get("items"), cards)
         if must:                       # e.g. drop jobs from other countries the site shows by mistake
             res = ({u: tt for u, tt in res[0].items() if must.search(tt)},) + tuple(res[1:])
+        if card_must:                  # same, but checks the whole job card (title + location + ...)
+            res = ({u: tt for u, tt in res[0].items() if card_must.search(cards.get(u) or tt)},) + tuple(res[1:])
         return res
 
     async def fetch_all_http():
@@ -906,12 +1027,19 @@ async def scan_part(args, cfg, client, k, n):
     messages, baselines, events, skipped = [], [], [], []
 
     async def one(site):
-        async with sem:
-            if asyncio.get_event_loop().time() > deadline:     # out of time: keep old state, try next run
-                return site, None, None
-            prev = state.get(site["url"], {})
-            cur = await scan_site(site, defaults, client, pool, prev)
-            return site, prev, cur
+        lock = host_lock(site)                  # Workday pages: one after the other (they block parallel visits)
+        if lock:
+            await lock.acquire()
+        try:
+            async with sem:
+                if asyncio.get_event_loop().time() > deadline:     # out of time: keep old state, try next run
+                    return site, None, None
+                prev = state.get(site["url"], {})
+                cur = await scan_site(site, defaults, client, pool, prev, deadline)
+                return site, prev, cur
+        finally:
+            if lock:
+                lock.release()
 
     results = await asyncio.gather(*(one(s) for s in sites))
     await pool.close()
