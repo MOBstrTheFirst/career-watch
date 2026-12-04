@@ -1,5 +1,5 @@
 {
- "alerts": 169,
+ "alerts": 170,
  "commands_set": true,
  "events": [
   {
@@ -745,12 +745,28 @@
    "star": false,
    "title": "Diehl Gruppe System Engineer (m/w/d) im Bereich Unified Communications 04.12.2026 Informationstechnologie Nürnberg",
    "url": "https://new.diehl.com/career/de/jobs-bewerbung/stellenboerse/vacancies/system-engineer-m-w-d-im-bereich-unified-communications2"
+  },
+  {
+   "at": "2026-12-04T15:25:12+00:00",
+   "kind": "new",
+   "site": "Infineon Technologies – Munich/Neubiberg (+Augsburg, 80 km radius)",
+   "star": false,
+   "title": "Lead Principal Engineer System Architecture (f/m/div) München HRC1916301 Hybrid",
+   "url": "https://jobs.infineon.com/careers/job/563808972469151?domain=infineon.com"
+  },
+  {
+   "at": "2026-12-04T15:25:12+00:00",
+   "kind": "new",
+   "site": "Infineon Technologies – Munich/Neubiberg (+Augsburg, 80 km radius)",
+   "star": false,
+   "title": "Lead Principal Engineer / Director, System Validation Bangalore BTP HRC1790254",
+   "url": "https://jobs.infineon.com/careers/job/563808971975659?domain=infineon.com"
   }
  ],
  "last_missing_parts": [],
- "last_run": "2026-12-04T15:11:15+00:00",
+ "last_run": "2026-12-04T15:27:03+00:00",
  "last_skipped": 0,
  "last_summary_for": "2026-12-03",
- "runs": 67,
+ "runs": 68,
  "tg_offset": 297408924
 }
