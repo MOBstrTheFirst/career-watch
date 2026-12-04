@@ -1,5 +1,5 @@
 {
- "alerts": 118,
+ "alerts": 124,
  "commands_set": true,
  "events": [
   {
@@ -433,12 +433,52 @@
    "star": false,
    "title": "Teamleiter (w/m/d) Montage",
    "url": "https://jobs.omterra.com/en_US/jobs/FolderDetail/Teamleiter-w-m-d-Montage/308633"
+  },
+  {
+   "at": "2026-12-04T11:26:25+00:00",
+   "kind": "new",
+   "site": "Bosch – Stuttgart - Feuerbach",
+   "star": true,
+   "title": "Praktikum im Bereich Systems Engineering – Sondermaschinenbau",
+   "url": "https://jobs.bosch.com/en/job/REF302533Z-praktikum-im-bereich-systems-engineering-sondermaschinenbau"
+  },
+  {
+   "at": "2026-12-04T11:26:25+00:00",
+   "kind": "new",
+   "site": "Siemens Energy",
+   "star": false,
+   "title": "Master Data Management in Engineering (MDM) (w/m/d)",
+   "url": "https://jobs.omterra.com/en_US/jobs/FolderDetail/Master-Data-Management-in-Engineering-MDM-w-m-d/302107"
+  },
+  {
+   "at": "2026-12-04T11:23:39+00:00",
+   "kind": "new",
+   "site": "Bosch – Renningen",
+   "star": true,
+   "title": "Praktikum Adaptive Regelung des elektrischen Antriebs einer Wärmepumpe",
+   "url": "https://jobs.bosch.com/en/job/REF302528M-praktikum-adaptive-regelung-des-elektrischen-antriebs-einer-waermepumpe"
+  },
+  {
+   "at": "2026-12-04T11:23:39+00:00",
+   "kind": "new",
+   "site": "Mercedes-Benz – Stuttgart area",
+   "star": true,
+   "title": "Praktikant*in Charging, Software-Updates und Testing an zukünftigen Elektrofahrzeugen Mercedes-Benz Plant Sindelfingen, Sindelfingen Start from: 15.01",
+   "url": "https://jobs.mercedes-benz.com/enUS/praktikantin-charging-software-updates-und-testing-an-zukunftigen-elektrofahrzeugen-249980-mer0004bbb"
+  },
+  {
+   "at": "2026-12-04T11:25:22+00:00",
+   "kind": "new",
+   "site": "Fraunhofer (central portal) – Stuttgart",
+   "star": true,
+   "title": "Studien-/Abschlussarbeit - Foundation Models für die Prognose",
+   "url": "https://jobs.fraunhofer.de/job/Stuttgart-Studien-Abschlussarbeit-Foundation-Models-f%C3%BCr-die-Prognose-70569/1463372733"
   }
  ],
  "last_missing_parts": [],
- "last_run": "2026-12-04T11:12:03+00:00",
+ "last_run": "2026-12-04T11:26:53+00:00",
  "last_skipped": 0,
  "last_summary_for": "2026-12-03",
- "runs": 51,
+ "runs": 52,
  "tg_offset": 297408924
 }
