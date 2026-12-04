@@ -1,5 +1,5 @@
 {
- "alerts": 159,
+ "alerts": 163,
  "commands_set": true,
  "events": [
   {
@@ -657,12 +657,44 @@
    "star": true,
    "title": "https://jobs.man.eu/job/Praktikum-im-Bereich-Produktplanung-und-Portfoliomanagement-%28wmd%29/7114-de_DE",
    "url": "https://jobs.man.eu/job/Praktikum-im-Bereich-Produktplanung-und-Portfoliomanagement-%28wmd%29/7114-de_DE"
+  },
+  {
+   "at": "2026-12-04T14:26:07+00:00",
+   "kind": "new",
+   "site": "Bosch – Schwäbisch Gmünd",
+   "star": true,
+   "title": "Praktikum in der Mechanikentwicklung und Simulation",
+   "url": "https://jobs.bosch.com/en/job/REF302555U-praktikum-in-der-mechanikentwicklung-und-simulation"
+  },
+  {
+   "at": "2026-12-04T14:23:42+00:00",
+   "kind": "new",
+   "site": "Bosch – Reutlingen - Kusterdingen",
+   "star": true,
+   "title": "Praktikum Sound Design bei Drive Units für Bosch eBike Systems",
+   "url": "https://jobs.bosch.com/en/job/REF302558S-praktikum-sound-design-bei-drive-units-fuer-bosch-ebike-systems"
+  },
+  {
+   "at": "2026-12-04T14:23:42+00:00",
+   "kind": "new",
+   "site": "Bosch – Reutlingen - Kusterdingen",
+   "star": true,
+   "title": "Praktikum Softwareentwicklung im Projektmanagement-Umfeld",
+   "url": "https://jobs.bosch.com/en/job/REF302549W-praktikum-softwareentwicklung-im-projektmanagement-umfeld"
+  },
+  {
+   "at": "2026-12-04T14:25:45+00:00",
+   "kind": "new",
+   "site": "Bosch – Wernau",
+   "star": true,
+   "title": "Praktikum in der Fertigungsplanung und im Industrial Engineering",
+   "url": "https://jobs.bosch.com/en/job/REF302550W-praktikum-in-der-fertigungsplanung-und-im-industrial-engineering"
   }
  ],
  "last_missing_parts": [],
- "last_run": "2026-12-04T14:12:51+00:00",
+ "last_run": "2026-12-04T14:26:27+00:00",
  "last_skipped": 0,
  "last_summary_for": "2026-12-03",
- "runs": 63,
+ "runs": 64,
  "tg_offset": 297408924
 }
