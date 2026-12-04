@@ -1,5 +1,5 @@
 {
- "alerts": 136,
+ "alerts": 140,
  "commands_set": true,
  "events": [
   {
@@ -521,12 +521,36 @@
    "star": false,
    "title": "Senior Linux Infrastructure Engineer",
    "url": "https://careers.synopsys.com/location/bavaria-jobs/44408/2921044-2951839/3"
+  },
+  {
+   "at": "2026-12-04T12:41:21+00:00",
+   "kind": "new",
+   "site": "Siemens Energy",
+   "star": false,
+   "title": "Mechanical Commissioning Engineer (f/m/d)",
+   "url": "https://jobs.omterra.com/en_US/jobs/FolderDetail/Mechanical-Commissioning-Engineer-f-m-d/308371"
+  },
+  {
+   "at": "2026-12-04T12:39:33+00:00",
+   "kind": "new",
+   "site": "BMW Group",
+   "star": true,
+   "title": "202456 Werkstudent Datenerfassung und Data Engineering in der Fahrzeugentwicklung (w/m/x) Veröffentlicht: 04.12.2026 Elektrik / Elektronik München Neu",
+   "url": "https://www.bmwgroup.jobs/de/de/jobfinder/job-description.202456.html"
+  },
+  {
+   "at": "2026-12-04T12:39:56+00:00",
+   "kind": "new",
+   "site": "Microchip Technology",
+   "star": false,
+   "title": "Test Engineer I (NCG)",
+   "url": "https://wd5.myworkdaysite.com/de-DE/recruiting/microchiphr/External/job/Germany---Heilbronn-MCHP/Test-Engineer-I--NCG-_R4903-26?locations=df8f2155125a013c9ccd35851001a729&locations=cbdaac00f38f01cf6bcc01b18535ba37&locations=cbdaac00f38f0153faa86cb185350a38&locations=cbdaac00f38f0179aafd07b18535bf37&locations=cbdaac00f38f0150518656b18535fb37&locations=be502edcef7701b90abc7ead966ecf1d"
   }
  ],
  "last_missing_parts": [],
- "last_run": "2026-12-04T12:26:07+00:00",
+ "last_run": "2026-12-04T12:41:47+00:00",
  "last_skipped": 0,
  "last_summary_for": "2026-12-03",
- "runs": 56,
+ "runs": 57,
  "tg_offset": 297408924
 }
