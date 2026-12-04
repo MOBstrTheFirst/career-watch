@@ -1,5 +1,5 @@
 {
- "alerts": 185,
+ "alerts": 188,
  "commands_set": true,
  "events": [
   {
@@ -841,12 +841,28 @@
    "star": true,
    "title": "https://jobs.man.eu/job/Praktikant-im-Bereich-Produktplanung-und-Portfoliomanagement-%28wmd%29/7114-de_DE",
    "url": "https://jobs.man.eu/job/Praktikant-im-Bereich-Produktplanung-und-Portfoliomanagement-%28wmd%29/7114-de_DE"
+  },
+  {
+   "at": "2026-12-04T17:23:53+00:00",
+   "kind": "new",
+   "site": "Bosch – Karlsruhe",
+   "star": false,
+   "title": "Senior Software Entwickler (w/m/div.) C++ verteilte Systeme",
+   "url": "https://jobs.bosch.com/en/job/REF266996M-senior-software-entwickler-w-m-div-c-verteilte-systeme"
+  },
+  {
+   "at": "2026-12-04T17:25:21+00:00",
+   "kind": "new",
+   "site": "Bosch – Ulm",
+   "star": true,
+   "title": "Masterarbeit Innovationsmanagement in der Baumaschinenindustrie - Trend- & Foresight-Analyse für Off- Highway-Antriebstechnik",
+   "url": "https://jobs.bosch.com/en/job/REF302570Q-masterarbeit-innovationsmanagement-in-der-baumaschinenindustrie-trend-foresight-analyse-fuer-off-highway-antriebstechnik"
   }
  ],
  "last_missing_parts": [],
- "last_run": "2026-12-04T17:12:09+00:00",
+ "last_run": "2026-12-04T17:27:34+00:00",
  "last_skipped": 0,
  "last_summary_for": "2026-12-03",
- "runs": 76,
+ "runs": 77,
  "tg_offset": 297408924
 }
