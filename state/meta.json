@@ -1,5 +1,5 @@
 {
- "alerts": 152,
+ "alerts": 155,
  "commands_set": true,
  "events": [
   {
@@ -641,12 +641,20 @@
    "star": false,
    "title": "Systemadministrator (w/m/d) OMNIVISE T3K",
    "url": "https://jobs.omterra.com/en_US/jobs/FolderDetail/Systemadministrator-w-m-d-OMNIVISE-T3K/308116"
+  },
+  {
+   "at": "2026-12-04T13:55:06+00:00",
+   "kind": "new",
+   "site": "Alphabet (Google) – Munich",
+   "star": false,
+   "title": "Learn more about Territory Manager, Startups, Google Cloud",
+   "url": "https://www.google.com/about/careers/applications/jobs/results/jobs/results/118678245661909702-territory-manager-startups-google-cloud?location=Munich%2C+Germany&sort_by=date"
   }
  ],
  "last_missing_parts": [],
- "last_run": "2026-12-04T13:41:32+00:00",
+ "last_run": "2026-12-04T13:56:58+00:00",
  "last_skipped": 0,
  "last_summary_for": "2026-12-03",
- "runs": 61,
+ "runs": 62,
  "tg_offset": 297408924
 }
