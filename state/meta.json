@@ -1,5 +1,5 @@
 {
- "alerts": 90,
+ "alerts": 96,
  "commands_set": true,
  "events": [
   {
@@ -297,12 +297,44 @@
    "star": false,
    "title": "https://www.rheinmetall.com/de/job/expert_it_license_management__m_w_d_/1241645",
    "url": "https://www.rheinmetall.com/de/job/expert_it_license_management__m_w_d_/1241645"
+  },
+  {
+   "at": "2026-12-04T09:25:47+00:00",
+   "kind": "new",
+   "site": "Siemens Energy",
+   "star": true,
+   "title": "Messtechniker (w/m/d) Low Power Instrument Transformer (LPIT)",
+   "url": "https://jobs.omterra.com/en_US/jobs/FolderDetail/Messtechniker-w-m-d-Low-Power-Instrument-Transformer-LPIT/307146"
+  },
+  {
+   "at": "2026-12-04T09:25:47+00:00",
+   "kind": "new",
+   "site": "Siemens Energy",
+   "star": false,
+   "title": "Tooling Developer - Electric (m/w/d)",
+   "url": "https://jobs.omterra.com/en_US/jobs/FolderDetail/Tooling-Developer-Electric-m-w-d/301632"
+  },
+  {
+   "at": "2026-12-04T09:24:31+00:00",
+   "kind": "new",
+   "site": "Mercedes-Benz – Stuttgart area",
+   "star": false,
+   "title": "IT Infrastructure & SAP Integration Specialist (d/m/w/x) Mercedes-Benz Office Campus Vaihingen, Stuttgart Start from: 01.01.2027",
+   "url": "https://jobs.mercedes-benz.com/enUS/it-infrastructure-and-sap-integration-specialist-dmwx-249936-mer0004atj"
+  },
+  {
+   "at": "2026-12-04T09:25:31+00:00",
+   "kind": "new",
+   "site": "AGCO (Fendt) – Marktoberdorf",
+   "star": false,
+   "title": "Order Processing Specialist (m/w/d)",
+   "url": "https://careers.agcocorp.com/job/Marktoberdorf-Order-Processing-Specialist-%28mwd%29/1455876100"
   }
  ],
  "last_missing_parts": [],
- "last_run": "2026-12-04T09:12:18+00:00",
+ "last_run": "2026-12-04T09:26:13+00:00",
  "last_skipped": 0,
  "last_summary_for": "2026-12-03",
- "runs": 42,
+ "runs": 43,
  "tg_offset": 297408924
 }
