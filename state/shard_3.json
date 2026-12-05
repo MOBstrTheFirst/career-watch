@@ -3,17 +3,17 @@
  "n": 4,
  "run": {
   "alerts": 0,
-  "at": "2026-12-05T20:25:37+00:00",
+  "at": "2026-12-05T20:40:39+00:00",
   "events": [],
   "pages": 38,
-  "run_id": "47564993395",
+  "run_id": "47566458356",
   "skipped": [],
   "skipped_count": 0
  },
  "sites": {
   "https://amat.wd1.myworkdayjobs.com/External?State_Region_Province=bd89fff5ffa6440a9abeaf2c5c1dc37c": {
-   "fails": 0,
-   "last_error": null,
+   "fails": 1,
+   "last_error": "browser: page nearly empty (0 chars) - blocked or not loaded - site sent: title=\"\" text=\"\"",
    "last_ok": "2026-12-05T20:25:37+00:00",
    "line_seen": {
     "018a20364c": 20792,
@@ -300,7 +300,7 @@
   "https://careers.audi.com/desktop.html#/SEARCH/SIMPLE/": {
    "fails": 0,
    "last_error": null,
-   "last_ok": "2026-12-05T20:25:37+00:00",
+   "last_ok": "2026-12-05T20:40:39+00:00",
    "line_seen": {
     "008451a05e": 20787,
     "00c7f5d17a": 20792,
@@ -667,7 +667,7 @@
    "links": {
     "https://careers.audi.com/commons/resources/downloads/Datenschutzhinweis.pdf": {
      "first_seen": "2026-11-04T23:21:22+00:00",
-     "last_seen": "2026-12-05T20:25:37+00:00",
+     "last_seen": "2026-12-05T20:40:39+00:00",
      "title": "Datenschutzhinweis"
     },
     "https://careers.audi.com/index.html?jobId=8EE99640D9021FE1B997350D8B674F9D": {
@@ -677,7 +677,7 @@
     },
     "https://careers.audi.com/index.html?jobId=8EE99640D9021FE1BA8209861DBFD0B9": {
      "first_seen": "2026-12-02T18:25:34+00:00",
-     "last_seen": "2026-12-05T20:25:37+00:00",
+     "last_seen": "2026-12-05T20:40:39+00:00",
      "title": "Praktikum – Internationales Marktmanagement und Vertriebsstrategie (w/m/d)"
     },
     "https://careers.audi.com/index.html?jobId=8EE99640D9021FE1BACC543345DE1141": {
@@ -692,7 +692,7 @@
     },
     "https://careers.audi.com/index.html?jobId=8EE99640D9021FE1BB9226BBD3D99174": {
      "first_seen": "2026-12-02T18:25:34+00:00",
-     "last_seen": "2026-12-05T20:25:37+00:00",
+     "last_seen": "2026-12-05T20:40:39+00:00",
      "title": "Praktikum – Geometriedatenmanagement in der Virtuellen Fahrzeugentwicklung (w/m/d)"
     },
     "https://careers.audi.com/index.html?jobId=8EE9983996021FE1BBAD69F2306E512D": {
@@ -702,7 +702,7 @@
     },
     "https://careers.audi.com/index.html?jobId=8EE9983996021FE1BBE21556A7E311C6": {
      "first_seen": "2026-12-03T12:10:14+00:00",
-     "last_seen": "2026-12-05T20:25:37+00:00",
+     "last_seen": "2026-12-05T20:40:39+00:00",
      "title": "Praktikum – Supply Chain Management/Bedarfs & Kapazitätsmanagement (w/m/d)"
     },
     "https://careers.audi.com/index.html?jobId=8EE9983996021FE1BBE2351BD812D1C4": {
@@ -712,47 +712,47 @@
     },
     "https://careers.audi.com/index.html?jobId=8EE9983996021FE1BBE290A8FF9C91D4": {
      "first_seen": "2026-12-03T12:40:08+00:00",
-     "last_seen": "2026-12-05T20:25:37+00:00",
+     "last_seen": "2026-12-05T20:40:39+00:00",
      "title": "Praktikum – Virtueller Fahrzeugbau und Aufbausteuerung in der Pilothalle (w/m/d)"
     },
     "https://careers.audi.com/index.html?jobId=8EE9983996021FE1BBE4A069DF3D121A": {
      "first_seen": "2026-12-03T14:40:20+00:00",
-     "last_seen": "2026-12-05T20:25:37+00:00",
+     "last_seen": "2026-12-05T20:40:39+00:00",
      "title": "Praktikum Automotive Cyber Security Analyst"
     },
     "https://careers.audi.com/index.html?jobId=8EE9983996021FE1BBFC4CB7AF949268": {
      "first_seen": "2026-12-04T13:10:35+00:00",
-     "last_seen": "2026-12-05T20:25:37+00:00",
+     "last_seen": "2026-12-05T20:40:39+00:00",
      "title": "Audi FAW NEV Co. - Engineer Digital Transformation, Fire Protection, Plant Security, Environmental Protection, Occupational Safety, Planning and Maint"
     },
     "https://careers.audi.com/index.html?jobId=8EE9983996021FE1BBFE5CD711429267": {
      "first_seen": "2026-12-04T15:39:55+00:00",
-     "last_seen": "2026-12-05T20:25:37+00:00",
+     "last_seen": "2026-12-05T20:40:39+00:00",
      "title": "Internal Promotion - Adversarial AI-Based Fault Detection and Analysis for Software-Defined Vehicles - fixed-term position"
     },
     "https://careers.audi.com/index.html?jobId=CE6634AF2C021FE1B58AF071D9278A9D": {
      "first_seen": "2026-12-02T18:25:34+00:00",
-     "last_seen": "2026-12-05T20:25:37+00:00",
+     "last_seen": "2026-12-05T20:40:39+00:00",
      "title": "Praktikum - Prozessplanung Inbound (w/m/d)"
     },
     "https://careers.audi.com/index.html?jobId=CE6634AF2C021FE1B7EA8CE9B8A58EA1": {
      "first_seen": "2026-12-02T18:25:34+00:00",
-     "last_seen": "2026-12-05T20:25:37+00:00",
+     "last_seen": "2026-12-05T20:40:39+00:00",
      "title": "Praktikum - Pricing und Programmmanagement Audi Original Teile / Original Zubehör (w/m/d)"
     },
     "https://careers.audi.com/index.html?jobId=CE6634AF2C021FE1B8BF60118ACE8FEA": {
      "first_seen": "2026-12-02T18:25:34+00:00",
-     "last_seen": "2026-12-05T20:25:37+00:00",
+     "last_seen": "2026-12-05T20:40:39+00:00",
      "title": "Praktikum - Projektmanagement im Customer Care (w/m/d)"
     },
     "https://careers.audi.com/index.html?jobId=CE6634AF2C021FE1B9FCE8220DC8D21C": {
      "first_seen": "2026-12-02T18:25:34+00:00",
-     "last_seen": "2026-12-05T20:25:37+00:00",
+     "last_seen": "2026-12-05T20:40:39+00:00",
      "title": "Praktikum - Software-Testing und datengetriebene Prozessoptimierung (m/w/d)"
     },
     "https://careers.audi.com/index.html?jobId=CE6634AF2C021FE1BAB486D204B11332": {
      "first_seen": "2026-12-02T18:25:34+00:00",
-     "last_seen": "2026-12-05T20:25:37+00:00",
+     "last_seen": "2026-12-05T20:40:39+00:00",
      "title": "Praktikum - Standortsteuerung Münchsmünster: Werk-Strategie & Unternehmenssteuerung (w/m/d)"
     },
     "https://careers.audi.com/index.html?jobId=CE6634AF2C021FE1BAC8698607C99329": {
@@ -767,52 +767,52 @@
     },
     "https://careers.audi.com/index.html?jobId=CE6634AF2C021FE1BB93C05AA37953EA": {
      "first_seen": "2026-12-02T18:25:34+00:00",
-     "last_seen": "2026-12-05T20:25:37+00:00",
+     "last_seen": "2026-12-05T20:40:39+00:00",
      "title": "Praktikum - Fertigungstechnik im Bereich Druckguss (w/m/d)"
     },
     "https://careers.audi.com/index.html?jobId=CE6634AF2C021FE1BBB2E79E0712148D": {
      "first_seen": "2026-12-02T18:25:34+00:00",
-     "last_seen": "2026-12-05T20:25:37+00:00",
+     "last_seen": "2026-12-05T20:40:39+00:00",
      "title": "Praktikum - Allgemeine Beschaffung Fahrzeug- und Aggregatefertigung (w/m/d)"
     },
     "https://careers.audi.com/index.html?jobId=CE6634AF2C021FE1BBB2F0B179AB148A": {
      "first_seen": "2026-12-02T18:25:34+00:00",
-     "last_seen": "2026-12-05T20:25:37+00:00",
+     "last_seen": "2026-12-05T20:40:39+00:00",
      "title": "Praktikum – E/E-Entwicklung und Softwareintegration in Testfahrzeugen (w/m/d)"
     },
     "https://careers.audi.com/index.html?jobId=CE6634AF2C021FE1BBC86248BFE9948E": {
      "first_seen": "2026-12-02T18:25:34+00:00",
-     "last_seen": "2026-12-05T20:25:37+00:00",
+     "last_seen": "2026-12-05T20:40:39+00:00",
      "title": "Praktikum - Digitalisierung Presswerk Ingolstadt (w/m/d)"
     },
     "https://careers.audi.com/index.html?jobId=CE6634AF2C021FE1BBCCF7839AC914DA": {
      "first_seen": "2026-12-02T18:25:34+00:00",
-     "last_seen": "2026-12-05T20:25:37+00:00",
+     "last_seen": "2026-12-05T20:40:39+00:00",
      "title": "Praktikum - Data Analytics, Insights und strategische Kommunikationsplanung (w/m/d)"
     },
     "https://careers.audi.com/index.html?jobId=CE6634AF2C021FE1BBCD0A2E04E594DD": {
      "first_seen": "2026-12-02T18:25:34+00:00",
-     "last_seen": "2026-12-05T20:25:37+00:00",
+     "last_seen": "2026-12-05T20:40:39+00:00",
      "title": "Praktikum - Qualifizierung, Wissensmanagement und Kultur (w/m/d)"
     },
     "https://careers.audi.com/index.html?jobId=CE6634AF2C021FE1BBCD260F2B8F94DE": {
      "first_seen": "2026-12-03T09:40:36+00:00",
-     "last_seen": "2026-12-05T20:25:37+00:00",
+     "last_seen": "2026-12-05T20:40:39+00:00",
      "title": "Praktikum - Produktionssystem Operational Excellence und Wertstrom (w/m/d)"
     },
     "https://careers.audi.com/index.html?jobId=CE6634AF2C021FE1BBCD3520547B14E3": {
      "first_seen": "2026-12-02T18:25:34+00:00",
-     "last_seen": "2026-12-05T20:25:37+00:00",
+     "last_seen": "2026-12-05T20:40:39+00:00",
      "title": "Praktikum - Machine Learning für humanoide Roboter (w/m/d)"
     },
     "https://careers.audi.com/sap/bc/bsp/sap/z_hcmx_ui_ext/commons/resources/downloads/Datenschutzhinweis.pdf?privacySource=1": {
      "first_seen": "2026-11-04T23:21:22+00:00",
-     "last_seen": "2026-12-05T20:25:37+00:00",
+     "last_seen": "2026-12-05T20:40:39+00:00",
      "title": "Datenschutzhinweis"
     },
     "https://www.audi.com/careers": {
      "first_seen": "2026-11-04T23:21:22+00:00",
-     "last_seen": "2026-12-05T20:25:37+00:00",
+     "last_seen": "2026-12-05T20:40:39+00:00",
      "title": "https://www.audi.com/careers"
     },
     "https://www.audi.com/de/deine-bewerbung-17200": {
@@ -833,7 +833,7 @@
   "https://careers.qualcomm.com/careers?location=Munich%2C%20Germany&sort_by=timestamp&filter_distance=80&filter_include_remote=0&filter_include_relocation=0": {
    "fails": 0,
    "last_error": null,
-   "last_ok": "2026-12-05T20:25:37+00:00",
+   "last_ok": "2026-12-05T20:40:39+00:00",
    "line_seen": {
     "0153b20d96": 20792,
     "0154c0dabe": 20792,
@@ -1448,22 +1448,22 @@
    "links": {
     "https://careers.qualcomm.com/careers/job/446707518930": {
      "first_seen": "2026-11-05T12:40:13+00:00",
-     "last_seen": "2026-12-05T20:25:37+00:00",
+     "last_seen": "2026-12-05T20:40:39+00:00",
      "title": "Artificial Intelligence for Video Compression - Research Scientist Munich, Germany + 2 more Machine Learning Engineering Gepostete vor 10 Tagen"
     },
     "https://careers.qualcomm.com/careers/job/446716320059": {
      "first_seen": "2026-11-06T17:19:06+00:00",
-     "last_seen": "2026-12-05T20:25:37+00:00",
+     "last_seen": "2026-12-05T20:40:39+00:00",
      "title": "Video Research Engineer (Multiple Levels) Munich, Germany + 2 more Video Standards Engineering Gepostete vor 2 Monaten"
     },
     "https://careers.qualcomm.com/careers/job/446719708950": {
      "first_seen": "2026-12-01T11:40:45+00:00",
-     "last_seen": "2026-12-05T20:25:37+00:00",
+     "last_seen": "2026-12-05T20:40:39+00:00",
      "title": "Senior Director Sales (m/f/d) TIER I Automotive - Munich, Germany Qualcomm Munich, Germany Sales - Sales Incentive Plan Gepostete vor 5 Monaten"
     },
     "https://careers.qualcomm.com/careers/job/446719709069": {
      "first_seen": "2026-12-01T11:40:45+00:00",
-     "last_seen": "2026-12-05T20:25:37+00:00",
+     "last_seen": "2026-12-05T20:40:39+00:00",
      "title": "Senior Director Sales (m/f/d) Automotive - Stuttgart Area, Germany Qualcomm Munich, Germany Sales - Sales Incentive Plan Gepostete vor 5 Monaten"
     },
     "https://careers.qualcomm.com/careers/job/446719710127": {
@@ -1478,7 +1478,7 @@
     },
     "https://careers.qualcomm.com/careers/job/446720348869": {
      "first_seen": "2026-11-10T09:54:39+00:00",
-     "last_seen": "2026-12-05T20:25:37+00:00",
+     "last_seen": "2026-12-05T20:40:39+00:00",
      "title": "Automotive -Embedded Software Applications Engineer (m/f/d) – Multimedia - Ingolstadt Ingolstadt, Germany Software Applications Engineering Gepostete "
     },
     "https://careers.qualcomm.com/careers/job/446720348945": {
@@ -1503,7 +1503,7 @@
     },
     "https://careers.qualcomm.com/careers/job/446721052395": {
      "first_seen": "2026-11-10T09:54:39+00:00",
-     "last_seen": "2026-12-05T20:25:37+00:00",
+     "last_seen": "2026-12-05T20:40:39+00:00",
      "title": "Customer Technical Project Manager (m/f/d) Software Applications Engineering Ingolstadt, Germany Software Applications Engineering Gepostete vor 10 St"
     },
     "https://careers.qualcomm.com/careers/job/446721265210": {
@@ -1513,12 +1513,12 @@
     },
     "https://careers.qualcomm.com/careers/job/446721587832": {
      "first_seen": "2026-11-05T12:40:13+00:00",
-     "last_seen": "2026-12-05T20:25:37+00:00",
+     "last_seen": "2026-12-05T20:40:39+00:00",
      "title": "Account Manager (m/f/d), Robotics - Europe Munich, Germany Sales - Sales Incentive Plan Gepostete vor 22 Tagen"
     },
     "https://careers.qualcomm.com/careers/job/446721587936": {
      "first_seen": "2026-11-05T12:40:13+00:00",
-     "last_seen": "2026-12-05T20:25:37+00:00",
+     "last_seen": "2026-12-05T20:40:39+00:00",
      "title": "Robotics Product Expert (m/f/d) - Europe Munich, Germany + 1 more Product Management Gepostete vor 22 Tagen"
     },
     "https://careers.qualcomm.com/careers/job/446721587942": {
@@ -1528,22 +1528,22 @@
     },
     "https://careers.qualcomm.com/careers/job/446722003217": {
      "first_seen": "2026-11-06T17:19:06+00:00",
-     "last_seen": "2026-12-05T20:25:37+00:00",
+     "last_seen": "2026-12-05T20:40:39+00:00",
      "title": "FY27 PhD Internship: Data-Centric AI for End-to-End Autonomous Driving - 6 months, Munich, Unterschleißheim, Germany Munich, Germany Workstudy Intern "
     },
     "https://careers.qualcomm.com/careers/job/446722334540": {
      "first_seen": "2026-11-24T18:25:43+00:00",
-     "last_seen": "2026-12-05T20:25:37+00:00",
+     "last_seen": "2026-12-05T20:40:39+00:00",
      "title": "FY27 Intern – Automated Driving Functions - 6 months, Munich, Germany Unterschleissheim, Bavaria, Germany Workstudy Intern Gepostete vor 18 Stunden"
     },
     "https://careers.qualcomm.com/careers/job/446722417103": {
      "first_seen": "2026-12-01T11:40:45+00:00",
-     "last_seen": "2026-12-05T20:25:37+00:00",
+     "last_seen": "2026-12-05T20:40:39+00:00",
      "title": "Team Assistant, Senior (m/f/d) - Teilzeitstelle, Befristet auf 1 Jahr Munich, Germany Administrative Support Gepostete vor 12 Stunden"
     },
     "https://careers.qualcomm.com/careers/job/446722464437": {
      "first_seen": "2026-12-02T12:40:06+00:00",
-     "last_seen": "2026-12-05T20:25:37+00:00",
+     "last_seen": "2026-12-05T20:40:39+00:00",
      "title": "Senior Marketing-Communications Specialist – Automotive – Munich, Germany Munich, Bavaria, Germany Marketing Communications Gepostete vor 13 Stunden"
     }
    },
@@ -1554,7 +1554,7 @@
   "https://careers.siemens-healthineers.com/global/en/search-results?qstate=Bavaria": {
    "fails": 0,
    "last_error": null,
-   "last_ok": "2026-12-05T20:25:37+00:00",
+   "last_ok": "2026-12-05T20:40:39+00:00",
    "line_seen": {
     "00110df4be": 20792,
     "0018e74ef1": 20789,
@@ -2832,7 +2832,7 @@
     "6e3b4f295d": 20788,
     "6e4c18a7df": 20780,
     "6e5d4fdb36": 20792,
-    "6e5f877d16": 20791,
+    "6e5f877d16": 20792,
     "6e6a6f2086": 20792,
     "6e7236cd39": 20789,
     "6e9b99384f": 20791,
@@ -3006,7 +3006,7 @@
     "7c9be18bc0": 20789,
     "7c9e4b39ec": 20792,
     "7cb974587d": 20792,
-    "7cc65127be": 20790,
+    "7cc65127be": 20792,
     "7ccb6035c9": 20792,
     "7cf4dda7d7": 20789,
     "7d1c7a38b9": 20789,
@@ -3881,7 +3881,7 @@
     "c79b4ae5ec": 20792,
     "c7a4b19c27": 20792,
     "c7af12f888": 20789,
-    "c7bd38c0aa": 20791,
+    "c7bd38c0aa": 20792,
     "c7bf824c8b": 20792,
     "c8041cb60c": 20789,
     "c816cd81c0": 20789,
@@ -4987,7 +4987,7 @@
     },
     "https://careers.siemens-healthineers.com/global/en/job/P-100397/Transaction-Assurance-Manager-in-w-m-d": {
      "first_seen": "2026-11-13T13:39:52+00:00",
-     "last_seen": "2026-12-05T20:25:37+00:00",
+     "last_seen": "2026-12-05T20:40:39+00:00",
      "title": "Transaction Assurance Manager*in (w/m/d)"
     },
     "https://careers.siemens-healthineers.com/global/en/job/P-100401/Senior-Expert-Assurance-Strategy-Innovation-f-m-d": {
@@ -5382,7 +5382,7 @@
     },
     "https://careers.siemens-healthineers.com/global/en/job/P-100677/Senior-Staff-UX-Designer-for-User-Centered-Design-Excellence-w-m-d": {
      "first_seen": "2026-11-23T18:10:43+00:00",
-     "last_seen": "2026-12-05T20:09:47+00:00",
+     "last_seen": "2026-12-05T20:40:39+00:00",
      "title": "Senior Staff UX Designer for User-Centered Design Excellence (w/m/d)"
     },
     "https://careers.siemens-healthineers.com/global/en/job/P-100678/Credit-Cash-Collection-Manager-Sales-Govt-KAM-All-India": {
@@ -5787,7 +5787,7 @@
     },
     "https://careers.siemens-healthineers.com/global/en/job/P-100931/Senior-UI-Designer-for-medical-software-products-f-m-d": {
      "first_seen": "2026-11-11T11:39:44+00:00",
-     "last_seen": "2026-12-05T20:09:47+00:00",
+     "last_seen": "2026-12-05T20:40:39+00:00",
      "title": "Senior UI Designer for medical software products (f/m/d)"
     },
     "https://careers.siemens-healthineers.com/global/en/job/P-100935/Legal-Counsel-Commercial-m-f-d": {
@@ -5847,7 +5847,7 @@
     },
     "https://careers.siemens-healthineers.com/global/en/job/P-101014/Werkstudent-in-w-m-d-HR-IT-und-Prozessmanagement-in-der-Ausbildung": {
      "first_seen": "2026-12-04T15:09:50+00:00",
-     "last_seen": "2026-12-05T20:09:47+00:00",
+     "last_seen": "2026-12-05T20:40:39+00:00",
      "title": "Werkstudent*in (w/m/d) HR-IT und Prozessmanagement in der Ausbildung"
     },
     "https://careers.siemens-healthineers.com/global/en/job/P-101059/Head-Healthcare-AI-India-Center": {
@@ -6122,7 +6122,7 @@
     },
     "https://careers.siemens-healthineers.com/global/en/job/P-101259/Clinical-Data-Workflow-Manager-Women-s-Health-w-m-d": {
      "first_seen": "2026-12-02T11:10:09+00:00",
-     "last_seen": "2026-12-05T20:25:37+00:00",
+     "last_seen": "2026-12-05T20:40:39+00:00",
      "title": "Clinical Data & Workflow Manager Women's Health (w/m/d)"
     },
     "https://careers.siemens-healthineers.com/global/en/job/P-101270/Portfolio-Sales-Professional": {
@@ -6152,12 +6152,12 @@
     },
     "https://careers.siemens-healthineers.com/global/en/job/P-101288/Image-Quality-Specialist-Mobile-C-Arm-Systems-f-m-d": {
      "first_seen": "2026-12-02T11:10:09+00:00",
-     "last_seen": "2026-12-05T20:25:37+00:00",
+     "last_seen": "2026-12-05T20:40:39+00:00",
      "title": "Image Quality Specialist – Mobile C-Arm Systems (f/m/d)"
     },
     "https://careers.siemens-healthineers.com/global/en/job/P-101292/Recruiter-WPA-w-m-d-befristet-für-13-Monate": {
      "first_seen": "2026-12-02T11:10:09+00:00",
-     "last_seen": "2026-12-05T20:25:37+00:00",
+     "last_seen": "2026-12-05T20:40:39+00:00",
      "title": "Recruiter WPA (w/m/d) - befristet für 13 Monate"
     },
     "https://careers.siemens-healthineers.com/global/en/job/P-101294/Head-of-Region-HR-Operations-AMEA-China": {
@@ -6202,17 +6202,17 @@
     },
     "https://careers.siemens-healthineers.com/global/en/job/P-101361/CTA-PTA-Techniker-in-Produktion-und-Qualitätskontrolle-w-m-d": {
      "first_seen": "2026-12-02T11:10:09+00:00",
-     "last_seen": "2026-12-05T20:25:37+00:00",
+     "last_seen": "2026-12-05T20:40:39+00:00",
      "title": "CTA / PTA / Techniker*in Produktion und Qualitätskontrolle (w/m/d)"
     },
     "https://careers.siemens-healthineers.com/global/en/job/P-101362/Werkstudent-in-w-m-d-User-Experience-Research": {
      "first_seen": "2026-12-02T11:10:09+00:00",
-     "last_seen": "2026-12-05T20:25:37+00:00",
+     "last_seen": "2026-12-05T20:40:39+00:00",
      "title": "Werkstudent*in (w/m/d) User Experience Research"
     },
     "https://careers.siemens-healthineers.com/global/en/job/P-101363/Werkstudent-in-w-m-d-Corporate-Governance-Office": {
      "first_seen": "2026-12-02T11:10:09+00:00",
-     "last_seen": "2026-12-05T20:25:37+00:00",
+     "last_seen": "2026-12-05T20:40:39+00:00",
      "title": "Werkstudent*in (w/m/d) Corporate Governance Office"
     },
     "https://careers.siemens-healthineers.com/global/en/job/P-101364/Student-Worker-Marketing-Communications": {
@@ -6232,7 +6232,7 @@
     },
     "https://careers.siemens-healthineers.com/global/en/job/P-101370/Local-HR-Business-Partner-w-m-d-in-Erlangen": {
      "first_seen": "2026-12-02T11:10:09+00:00",
-     "last_seen": "2026-12-05T20:25:37+00:00",
+     "last_seen": "2026-12-05T20:40:39+00:00",
      "title": "Local HR Business Partner (w/m/d) in Erlangen"
     },
     "https://careers.siemens-healthineers.com/global/en/job/P-101381/Test-Architect": {
@@ -6347,7 +6347,7 @@
     },
     "https://careers.siemens-healthineers.com/global/en/job/P-101459/Strategic-Project-Manager-Radiopharma-EU-f-m-d": {
      "first_seen": "2026-12-02T11:10:09+00:00",
-     "last_seen": "2026-12-05T20:25:37+00:00",
+     "last_seen": "2026-12-05T20:40:39+00:00",
      "title": "Strategic Project Manager - Radiopharma EU (f/m/d)"
     },
     "https://careers.siemens-healthineers.com/global/en/job/P-101466/Global-Deliver-Process-Digitalization-Support": {
@@ -6357,12 +6357,12 @@
     },
     "https://careers.siemens-healthineers.com/global/en/job/P-101467/Innovation-Project-Lead-Interventional-Imaging-Image-Processing-f-m-d": {
      "first_seen": "2026-12-02T11:10:09+00:00",
-     "last_seen": "2026-12-05T20:25:37+00:00",
+     "last_seen": "2026-12-05T20:40:39+00:00",
      "title": "Innovation Project Lead Interventional Imaging & Image Processing (f/m/d)"
     },
     "https://careers.siemens-healthineers.com/global/en/job/P-101470/Working-Student-f-m-d-for-Experience-Design": {
      "first_seen": "2026-12-02T11:10:09+00:00",
-     "last_seen": "2026-12-05T20:25:37+00:00",
+     "last_seen": "2026-12-05T20:40:39+00:00",
      "title": "Working Student (f/m/d) for Experience Design"
     },
     "https://careers.siemens-healthineers.com/global/en/job/P-101471/Manufacturing-and-Industrialization-Engineer": {
@@ -6437,7 +6437,7 @@
     },
     "https://careers.siemens-healthineers.com/global/en/job/P-101580/Duales-Masterstudium-Wirtschaftsinformatik-Applied-AI-M-Sc-Erlangen-Forchheim": {
      "first_seen": "2026-12-02T12:40:06+00:00",
-     "last_seen": "2026-12-05T20:25:37+00:00",
+     "last_seen": "2026-12-05T20:40:39+00:00",
      "title": "Duales Masterstudium Wirtschaftsinformatik - Applied AI (M.Sc.) - Erlangen/Forchheim"
     },
     "https://careers.siemens-healthineers.com/global/en/job/P-101581/Application-Engineer-m-w-d-eHealth-Software-Infrastracture": {
@@ -7873,7 +7873,7 @@
   "https://careers.smartrecruiters.com/DENSOINTERNATIONALEUROPE": {
    "fails": 0,
    "last_error": null,
-   "last_ok": "2026-12-05T20:25:37+00:00",
+   "last_ok": "2026-12-05T20:40:39+00:00",
    "line_seen": {
     "0154c0dabe": 20792,
     "0471386edf": 20792,
@@ -7952,27 +7952,27 @@
    "links": {
     "https://jobs.smartrecruiters.com/DENSOINTERNATIONALEUROPE/744000101831345-erosaramu-villamosmernok": {
      "first_seen": "2026-12-02T08:54:52+00:00",
-     "last_seen": "2026-12-05T20:25:37+00:00",
+     "last_seen": "2026-12-05T20:40:39+00:00",
      "title": "Erősáramú villamosmérnök"
     },
     "https://jobs.smartrecruiters.com/DENSOINTERNATIONALEUROPE/744000120418078-sales-executive-independent-aftermarket-france-south-west": {
      "first_seen": "2026-11-04T23:21:22+00:00",
-     "last_seen": "2026-12-05T20:25:37+00:00",
+     "last_seen": "2026-12-05T20:40:39+00:00",
      "title": "Sales Executive – Independent Aftermarket France South-West"
     },
     "https://jobs.smartrecruiters.com/DENSOINTERNATIONALEUROPE/744000124412017-termelesi-operator": {
      "first_seen": "2026-11-09T07:54:53+00:00",
-     "last_seen": "2026-12-05T20:25:37+00:00",
+     "last_seen": "2026-12-05T20:40:39+00:00",
      "title": "Termelési operátor"
     },
     "https://jobs.smartrecruiters.com/DENSOINTERNATIONALEUROPE/744000127892409-strategiai-beszerzo": {
      "first_seen": "2026-11-06T12:09:43+00:00",
-     "last_seen": "2026-12-05T20:25:37+00:00",
+     "last_seen": "2026-12-05T20:40:39+00:00",
      "title": "Stratégiai beszerző"
     },
     "https://jobs.smartrecruiters.com/DENSOINTERNATIONALEUROPE/744000144021795-mechanikus-gepkarbantarto": {
      "first_seen": "2026-11-04T23:21:22+00:00",
-     "last_seen": "2026-12-05T20:25:37+00:00",
+     "last_seen": "2026-12-05T20:40:39+00:00",
      "title": "Mechanikus gépkarbantartó"
     },
     "https://jobs.smartrecruiters.com/DENSOINTERNATIONALEUROPE/744000149240419-sales-representative-independent-automotive-aftermarket-north-germany-m-f-d-": {
@@ -7987,17 +7987,17 @@
     },
     "https://jobs.smartrecruiters.com/DENSOINTERNATIONALEUROPE/744000150636416-sales-engineer-m-f-d-": {
      "first_seen": "2026-11-04T23:21:22+00:00",
-     "last_seen": "2026-12-05T20:25:37+00:00",
+     "last_seen": "2026-12-05T20:40:39+00:00",
      "title": "Sales Engineer (m/f/d)"
     },
     "https://jobs.smartrecruiters.com/DENSOINTERNATIONALEUROPE/744000150959354-customer-service-representative": {
      "first_seen": "2026-11-04T23:21:22+00:00",
-     "last_seen": "2026-12-05T20:25:37+00:00",
+     "last_seen": "2026-12-05T20:40:39+00:00",
      "title": "Customer service representative"
     },
     "https://jobs.smartrecruiters.com/DENSOINTERNATIONALEUROPE/744000150960929-customer-service-representative": {
      "first_seen": "2026-11-04T23:21:22+00:00",
-     "last_seen": "2026-12-05T20:25:37+00:00",
+     "last_seen": "2026-12-05T20:40:39+00:00",
      "title": "Customer service representative"
     },
     "https://jobs.smartrecruiters.com/DENSOINTERNATIONALEUROPE/744000151314454-japanese-interpreter": {
@@ -8012,12 +8012,12 @@
     },
     "https://jobs.smartrecruiters.com/DENSOINTERNATIONALEUROPE/744000151596779-elektromos-gepkarbantarto": {
      "first_seen": "2026-11-04T23:21:22+00:00",
-     "last_seen": "2026-12-05T20:25:37+00:00",
+     "last_seen": "2026-12-05T20:40:39+00:00",
      "title": "Elektromos gépkarbantartó"
     },
     "https://jobs.smartrecruiters.com/DENSOINTERNATIONALEUROPE/744000153148810-plc-programozo-": {
      "first_seen": "2026-11-04T23:21:22+00:00",
-     "last_seen": "2026-12-05T20:25:37+00:00",
+     "last_seen": "2026-12-05T20:40:39+00:00",
      "title": "PLC programozó"
     },
     "https://jobs.smartrecruiters.com/DENSOINTERNATIONALEUROPE/744000154024249-termelest-fejleszto-elektromos-szakember": {
@@ -8032,27 +8032,27 @@
     },
     "https://jobs.smartrecruiters.com/DENSOINTERNATIONALEUROPE/744000155503759-supplier-quality-engineer": {
      "first_seen": "2026-11-04T23:21:22+00:00",
-     "last_seen": "2026-12-05T20:25:37+00:00",
+     "last_seen": "2026-12-05T20:40:39+00:00",
      "title": "Supplier Quality Engineer"
     },
     "https://jobs.smartrecruiters.com/DENSOINTERNATIONALEUROPE/744000156338229-transport-planner-ilx": {
      "first_seen": "2026-11-04T23:21:22+00:00",
-     "last_seen": "2026-12-05T20:25:37+00:00",
+     "last_seen": "2026-12-05T20:40:39+00:00",
      "title": "Transport Planner ILX"
     },
     "https://jobs.smartrecruiters.com/DENSOINTERNATIONALEUROPE/744000156755427-customs-expert": {
      "first_seen": "2026-11-04T23:21:22+00:00",
-     "last_seen": "2026-12-05T20:25:37+00:00",
+     "last_seen": "2026-12-05T20:40:39+00:00",
      "title": "Customs Expert"
     },
     "https://jobs.smartrecruiters.com/DENSOINTERNATIONALEUROPE/744000158290349-vallalati-tervezo-corporate-planner-": {
      "first_seen": "2026-11-04T23:21:22+00:00",
-     "last_seen": "2026-12-05T20:25:37+00:00",
+     "last_seen": "2026-12-05T20:40:39+00:00",
      "title": "Vállalati tervező (Corporate Planner)"
     },
     "https://jobs.smartrecruiters.com/DENSOINTERNATIONALEUROPE/744000159094850-vevoi-minosegbiztositasi-mernok-customer-quality-assurance-engineer": {
      "first_seen": "2026-11-04T23:21:22+00:00",
-     "last_seen": "2026-12-05T20:25:37+00:00",
+     "last_seen": "2026-12-05T20:40:39+00:00",
      "title": "Vevői minőségbiztosítási mérnök - Customer Quality Assurance Engineer"
     },
     "https://jobs.smartrecruiters.com/DENSOINTERNATIONALEUROPE/744000164825619-material-engineer-m-f-d-aluminum": {
@@ -8067,7 +8067,7 @@
     },
     "https://jobs.smartrecruiters.com/DENSOINTERNATIONALEUROPE/744000165031169-material-engineer-m-f-d-aluminum": {
      "first_seen": "2026-12-03T12:55:14+00:00",
-     "last_seen": "2026-12-05T20:25:37+00:00",
+     "last_seen": "2026-12-05T20:40:39+00:00",
      "title": "Material Engineer (m/f/d) – Aluminum"
     }
    },
@@ -8078,7 +8078,7 @@
   "https://careers.synopsys.com/location/bavaria-jobs/44408/2921044-2951839/3": {
    "fails": 0,
    "last_error": null,
-   "last_ok": "2026-12-05T20:25:37+00:00",
+   "last_ok": "2026-12-05T20:40:39+00:00",
    "line_seen": {
     "0049f8894e": 20792,
     "01055fedad": 20782,
@@ -8464,12 +8464,12 @@
    "links": {
     "https://careers.synopsys.com/job/munich/applications-engineering-sr-staff-engineer/44408/103769022800": {
      "first_seen": "2026-11-25T12:25:33+00:00",
-     "last_seen": "2026-12-05T20:25:37+00:00",
+     "last_seen": "2026-12-05T20:40:39+00:00",
      "title": "Applications Engineering, Sr Staff Engineer Munich, Germany Category: Engineering Posted: 11.24.2026 Job ID: 19641"
     },
     "https://careers.synopsys.com/job/munich/asic-digital-design-verification-principal-engineer/44408/95049838624": {
      "first_seen": "2026-11-04T23:21:22+00:00",
-     "last_seen": "2026-12-05T20:25:37+00:00",
+     "last_seen": "2026-12-05T20:40:39+00:00",
      "title": "ASIC Digital Design Verification, Principal Engineer Munich, Germany Category: Engineering Posted: 05.12.2026 Job ID: 15146"
     },
     "https://careers.synopsys.com/job/munich/pcie-soc-application-engineer-sr-staff/44408/98136037904": {
@@ -8479,22 +8479,22 @@
     },
     "https://careers.synopsys.com/job/munich/senior-staff-interface-ip-verification-engineer-pre-silicon-pcie-cxl-ddr-ethernet/44408/99675054320": {
      "first_seen": "2026-11-04T23:21:22+00:00",
-     "last_seen": "2026-12-05T20:25:37+00:00",
+     "last_seen": "2026-12-05T20:40:39+00:00",
      "title": "Senior Staff Interface IP Verification Engineer (Pre-Silicon- PCIe/CXL/DDR/Ethernet) Munich, Germany Category: Engineering Posted: 09.30.2026 Job ID: "
     },
     "https://careers.synopsys.com/job/munich/senior-staff-interface-ip-verification-pre-silicon-pcie-cxl-ddr-ethernet/44408/99675054352": {
      "first_seen": "2026-11-04T23:21:22+00:00",
-     "last_seen": "2026-12-05T20:25:37+00:00",
+     "last_seen": "2026-12-05T20:40:39+00:00",
      "title": "Senior Staff- Interface IP Verification (Pre-Silicon- PCIe/CXL/DDR/Ethernet) Munich, Germany Category: Engineering Posted: 10.01.2026 Job ID: 18424"
     },
     "https://careers.synopsys.com/job/munich/technical-product-management-principal-engineer-m-f-d/44408/101675489312": {
      "first_seen": "2026-11-04T23:21:22+00:00",
-     "last_seen": "2026-12-05T20:25:37+00:00",
+     "last_seen": "2026-12-05T20:40:39+00:00",
      "title": "Technical Product Management, Principal Engineer (m/f/d) Munich, Germany Category: Product Management Posted: 10.06.2026 Job ID: 19122"
     },
     "https://careers.synopsys.com/job/otterfing/sales-development-representative-m-f-d/44408/100128500128": {
      "first_seen": "2026-11-04T23:21:22+00:00",
-     "last_seen": "2026-12-05T20:25:37+00:00",
+     "last_seen": "2026-12-05T20:40:39+00:00",
      "title": "Sales Development Representative (m/f/d) Otterfing, Germany Category: Sales Posted: 09.02.2026 Job ID: 18442"
     }
    },
@@ -8505,7 +8505,7 @@
   "https://careers.telekom.com/de/jobs?location=Hof&sort=date": {
    "fails": 0,
    "last_error": null,
-   "last_ok": "2026-12-05T20:25:37+00:00",
+   "last_ok": "2026-12-05T20:40:39+00:00",
    "line_seen": {
     "052eb108ae": 20792,
     "08fd64732a": 20792,
@@ -8578,17 +8578,17 @@
    "links": {
     "https://careers.telekom.com/de/jobs/apprenticeship-retail-management-assistant-m-f-d-312475": {
      "first_seen": "2026-11-04T23:21:22+00:00",
-     "last_seen": "2026-12-05T20:25:37+00:00",
+     "last_seen": "2026-12-05T20:40:39+00:00",
      "title": "Jobdetails"
     },
     "https://careers.telekom.com/de/jobs/career-orientation-internship-m-f-d-commercial-area-321627": {
      "first_seen": "2026-11-04T23:21:22+00:00",
-     "last_seen": "2026-12-05T20:25:37+00:00",
+     "last_seen": "2026-12-05T20:40:39+00:00",
      "title": "Jobdetails"
     },
     "https://careers.telekom.com/de/jobs/career-orientation-internship-m-f-d-retail-management-assistant-321628": {
      "first_seen": "2026-11-04T23:21:22+00:00",
-     "last_seen": "2026-12-05T20:25:37+00:00",
+     "last_seen": "2026-12-05T20:40:39+00:00",
      "title": "Jobdetails"
     }
    },
@@ -8599,7 +8599,7 @@
   "https://careers.telekom.com/de/jobs?location=Ingolstadt&sort=date": {
    "fails": 0,
    "last_error": null,
-   "last_ok": "2026-12-05T20:25:37+00:00",
+   "last_ok": "2026-12-05T20:40:39+00:00",
    "line_seen": {
     "052eb108ae": 20792,
     "08fd64732a": 20792,
@@ -8672,17 +8672,17 @@
    "links": {
     "https://careers.telekom.com/de/jobs/apprenticeship-commercial-specialist-for-it-system-management-m-f-d-312627": {
      "first_seen": "2026-11-04T23:21:22+00:00",
-     "last_seen": "2026-12-05T20:25:37+00:00",
+     "last_seen": "2026-12-05T20:40:39+00:00",
      "title": "Jobdetails"
     },
     "https://careers.telekom.com/de/jobs/career-orientation-internship-it-system-electronics-engineer-m-f-d-321383": {
      "first_seen": "2026-11-04T23:21:22+00:00",
-     "last_seen": "2026-12-05T20:25:37+00:00",
+     "last_seen": "2026-12-05T20:40:39+00:00",
      "title": "Jobdetails"
     },
     "https://careers.telekom.com/de/jobs/career-orientation-internship-m-f-d-retail-management-assistant-321382": {
      "first_seen": "2026-11-04T23:21:22+00:00",
-     "last_seen": "2026-12-05T20:25:37+00:00",
+     "last_seen": "2026-12-05T20:40:39+00:00",
      "title": "Jobdetails"
     }
    },
@@ -8693,7 +8693,7 @@
   "https://careers.telekom.com/de/jobs?location=Leinfelden-Echterdingen&sort=date": {
    "fails": 0,
    "last_error": null,
-   "last_ok": "2026-12-05T20:25:37+00:00",
+   "last_ok": "2026-12-05T20:40:39+00:00",
    "line_seen": {
     "010a026282": 20792,
     "052eb108ae": 20792,
@@ -8830,7 +8830,7 @@
    "links": {
     "https://careers.telekom.com/de/jobs/apprenticeship-commercial-specialist-for-it-system-management-m-f-d-312671": {
      "first_seen": "2026-11-04T23:21:22+00:00",
-     "last_seen": "2026-12-05T20:25:37+00:00",
+     "last_seen": "2026-12-05T20:40:39+00:00",
      "title": "Jobdetails"
     },
     "https://careers.telekom.com/de/jobs/business-development-manager-crowdstrike-m-w-d-x-854325": {
@@ -8845,17 +8845,17 @@
     },
     "https://careers.telekom.com/de/jobs/dual-study-program-computer-science-and-artificial-intelligence-m-f-d-313260": {
      "first_seen": "2026-11-04T23:21:22+00:00",
-     "last_seen": "2026-12-05T20:25:37+00:00",
+     "last_seen": "2026-12-05T20:40:39+00:00",
      "title": "Jobdetails"
     },
     "https://careers.telekom.com/de/jobs/dual-study-program-computer-science-m-f-d-313284": {
      "first_seen": "2026-11-04T23:21:22+00:00",
-     "last_seen": "2026-12-05T20:25:37+00:00",
+     "last_seen": "2026-12-05T20:40:39+00:00",
      "title": "Jobdetails"
     },
     "https://careers.telekom.com/de/jobs/executive-solution-architect-for-cloud-platform-m-f-d-563465374655647": {
      "first_seen": "2026-11-04T23:21:22+00:00",
-     "last_seen": "2026-12-05T20:25:37+00:00",
+     "last_seen": "2026-12-05T20:40:39+00:00",
      "title": "Jobdetails"
     },
     "https://careers.telekom.com/de/jobs/internship-ai-digital-hr-projects-in-core-operations-in-hr-germany-global-tech-947588": {
@@ -8875,17 +8875,17 @@
     },
     "https://careers.telekom.com/de/jobs/lead-consultant-sap-cash-payments-m-f-d-x-727232": {
      "first_seen": "2026-11-04T23:21:22+00:00",
-     "last_seen": "2026-12-05T20:25:37+00:00",
+     "last_seen": "2026-12-05T20:40:39+00:00",
      "title": "Jobdetails"
     },
     "https://careers.telekom.com/de/jobs/praktikum-online-marketing-social-media-714482": {
      "first_seen": "2026-11-30T12:41:04+00:00",
-     "last_seen": "2026-12-05T20:25:37+00:00",
+     "last_seen": "2026-12-05T20:40:39+00:00",
      "title": "Jobdetails"
     },
     "https://careers.telekom.com/de/jobs/principal-it-project-manager-m-w-d-563465374682088": {
      "first_seen": "2026-11-04T23:21:22+00:00",
-     "last_seen": "2026-12-05T20:25:37+00:00",
+     "last_seen": "2026-12-05T20:40:39+00:00",
      "title": "Jobdetails"
     },
     "https://careers.telekom.com/de/jobs/sap-consultant-kasse-zahlungsverkehr-public-sector-m-w-d-x-856625": {
@@ -8895,12 +8895,12 @@
     },
     "https://careers.telekom.com/de/jobs/sap-lead-consultant-finance-m-f-d-x-821973": {
      "first_seen": "2026-11-05T11:10:01+00:00",
-     "last_seen": "2026-12-05T20:25:37+00:00",
+     "last_seen": "2026-12-05T20:40:39+00:00",
      "title": "Jobdetails"
     },
     "https://careers.telekom.com/de/jobs/sap-senior-consultant-architect-m-f-d-x-718101": {
      "first_seen": "2026-11-23T12:12:32+00:00",
-     "last_seen": "2026-12-05T20:25:37+00:00",
+     "last_seen": "2026-12-05T20:40:39+00:00",
      "title": "Jobdetails"
     },
     "https://careers.telekom.com/de/jobs/senior-cloud-architect-for-multi-cloud-enterprise-transformation-m-f-d-x-936414": {
@@ -8910,17 +8910,17 @@
     },
     "https://careers.telekom.com/de/jobs/senior-consultant-sap-co-ps-fr-s-4hana-transformationen-m-f-d-x-701146": {
      "first_seen": "2026-11-04T23:21:22+00:00",
-     "last_seen": "2026-12-05T20:25:37+00:00",
+     "last_seen": "2026-12-05T20:40:39+00:00",
      "title": "Jobdetails"
     },
     "https://careers.telekom.com/de/jobs/senior-consultant-sap-s-4hana-embedded-analytics-m-f-d-x-807773": {
      "first_seen": "2026-11-04T23:21:22+00:00",
-     "last_seen": "2026-12-05T20:25:37+00:00",
+     "last_seen": "2026-12-05T20:40:39+00:00",
      "title": "Jobdetails"
     },
     "https://careers.telekom.com/de/jobs/senior-key-account-manager-automotive-m-w-d-x-885154": {
      "first_seen": "2026-12-02T11:40:23+00:00",
-     "last_seen": "2026-12-05T20:25:37+00:00",
+     "last_seen": "2026-12-05T20:40:39+00:00",
      "title": "Jobdetails"
     },
     "https://careers.telekom.com/de/jobs/senior-key-account-manager-b2b-ict-solutions-m-f-d-x-885154": {
@@ -8935,12 +8935,12 @@
     },
     "https://careers.telekom.com/de/jobs/senior-project-manager-new-business-b2b-ict-cloud-solutions-m-f-d-x-862850": {
      "first_seen": "2026-11-10T09:39:44+00:00",
-     "last_seen": "2026-12-05T20:25:37+00:00",
+     "last_seen": "2026-12-05T20:40:39+00:00",
      "title": "Jobdetails"
     },
     "https://careers.telekom.com/de/jobs/senior-project-manager-sap-hcm-transformation-m-f-d-x-718832": {
      "first_seen": "2026-12-02T14:57:20+00:00",
-     "last_seen": "2026-12-05T20:25:37+00:00",
+     "last_seen": "2026-12-05T20:40:39+00:00",
      "title": "Jobdetails"
     },
     "https://careers.telekom.com/de/jobs/senior-sales-expert-germany-industries-cloud-public-m-f-d-x-893618": {
@@ -8955,17 +8955,17 @@
     },
     "https://careers.telekom.com/de/jobs/senior-sales-expert-sap-sales-m-f-d-x-759729": {
      "first_seen": "2026-11-04T23:21:22+00:00",
-     "last_seen": "2026-12-05T20:25:37+00:00",
+     "last_seen": "2026-12-05T20:40:39+00:00",
      "title": "Jobdetails"
     },
     "https://careers.telekom.com/de/jobs/senior-sap-consultant-cash-payments-public-sector-m-f-d-x-857210": {
      "first_seen": "2026-11-04T23:21:22+00:00",
-     "last_seen": "2026-12-05T20:25:37+00:00",
+     "last_seen": "2026-12-05T20:40:39+00:00",
      "title": "Jobdetails"
     },
     "https://careers.telekom.com/de/jobs/senior-sap-s-4hana-logistics-consultant-m-f-d-x-835504": {
      "first_seen": "2026-11-04T23:21:22+00:00",
-     "last_seen": "2026-12-05T20:25:37+00:00",
+     "last_seen": "2026-12-05T20:40:39+00:00",
      "title": "Jobdetails"
     },
     "https://careers.telekom.com/de/jobs/senior-sap-technical-consultant-hcm-dev-m-w-d-x-760603": {
@@ -8980,12 +8980,12 @@
     },
     "https://careers.telekom.com/de/jobs/senior-service-manager-hcm-m-f-d-x-779056": {
      "first_seen": "2026-11-04T23:21:22+00:00",
-     "last_seen": "2026-12-05T20:25:37+00:00",
+     "last_seen": "2026-12-05T20:40:39+00:00",
      "title": "Jobdetails"
     },
     "https://careers.telekom.com/de/jobs/senior-t-cloud-sales-manager-for-new-business-acquisition-m-f-d-x-760480": {
      "first_seen": "2026-11-04T23:21:22+00:00",
-     "last_seen": "2026-12-05T20:25:37+00:00",
+     "last_seen": "2026-12-05T20:40:39+00:00",
      "title": "Jobdetails"
     },
     "https://careers.telekom.com/de/jobs/solution-architect-cloud-native-devops-m-f-d-563465374655552": {
@@ -9000,7 +9000,7 @@
     },
     "https://careers.telekom.com/de/jobs/technical-sales-specialist-for-smes-m-f-d-x-852263": {
      "first_seen": "2026-12-04T06:24:47+00:00",
-     "last_seen": "2026-12-05T20:25:37+00:00",
+     "last_seen": "2026-12-05T20:40:39+00:00",
      "title": "Jobdetails"
     },
     "https://careers.telekom.com/de/jobs/working-student-in-hr-m-f-d-x-818683": {
@@ -9016,7 +9016,7 @@
   "https://careers.telekom.com/de/jobs?location=Ludwigsburg&sort=date": {
    "fails": 0,
    "last_error": null,
-   "last_ok": "2026-12-05T20:25:37+00:00",
+   "last_ok": "2026-12-05T20:40:39+00:00",
    "line_seen": {
     "052eb108ae": 20792,
     "08fd64732a": 20792,
@@ -9092,12 +9092,12 @@
     },
     "https://careers.telekom.com/de/jobs/apprenticeship-retail-management-assistant-m-f-d-312467": {
      "first_seen": "2026-11-04T23:21:22+00:00",
-     "last_seen": "2026-12-05T20:25:37+00:00",
+     "last_seen": "2026-12-05T20:40:39+00:00",
      "title": "Jobdetails"
     },
     "https://careers.telekom.com/de/jobs/career-orientation-internship-m-f-d-retail-management-assistant-321601": {
      "first_seen": "2026-11-04T23:21:22+00:00",
-     "last_seen": "2026-12-05T20:25:37+00:00",
+     "last_seen": "2026-12-05T20:40:39+00:00",
      "title": "Jobdetails"
     }
    },
@@ -9108,7 +9108,7 @@
   "https://careers.telekom.com/de/jobs?location=Regensburg&sort=date": {
    "fails": 0,
    "last_error": null,
-   "last_ok": "2026-12-05T20:25:37+00:00",
+   "last_ok": "2026-12-05T20:40:39+00:00",
    "line_seen": {
     "052eb108ae": 20792,
     "06ad301e02": 20792,
@@ -9190,52 +9190,52 @@
    "links": {
     "https://careers.telekom.com/de/jobs/apprenticeship-at-deutsche-telekom-m-f-d-314311": {
      "first_seen": "2026-11-04T23:21:22+00:00",
-     "last_seen": "2026-12-05T20:25:37+00:00",
+     "last_seen": "2026-12-05T20:40:39+00:00",
      "title": "Jobdetails"
     },
     "https://careers.telekom.com/de/jobs/apprenticeship-commercial-specialist-for-it-system-management-m-f-d-312661": {
      "first_seen": "2026-11-04T23:21:22+00:00",
-     "last_seen": "2026-12-05T20:25:37+00:00",
+     "last_seen": "2026-12-05T20:40:39+00:00",
      "title": "Jobdetails"
     },
     "https://careers.telekom.com/de/jobs/apprenticeship-it-system-electronics-engineer-m-f-d-312813": {
      "first_seen": "2026-11-04T23:21:22+00:00",
-     "last_seen": "2026-12-05T20:25:37+00:00",
+     "last_seen": "2026-12-05T20:40:39+00:00",
      "title": "Jobdetails"
     },
     "https://careers.telekom.com/de/jobs/apprenticeship-management-assistant-for-dialogue-marketing-m-f-d-312439": {
      "first_seen": "2026-11-04T23:21:22+00:00",
-     "last_seen": "2026-12-05T20:25:37+00:00",
+     "last_seen": "2026-12-05T20:40:39+00:00",
      "title": "Jobdetails"
     },
     "https://careers.telekom.com/de/jobs/apprenticeship-retail-management-assistant-m-f-d-312440": {
      "first_seen": "2026-11-04T23:21:22+00:00",
-     "last_seen": "2026-12-05T20:25:37+00:00",
+     "last_seen": "2026-12-05T20:40:39+00:00",
      "title": "Jobdetails"
     },
     "https://careers.telekom.com/de/jobs/career-orientation-internship-it-system-electronics-engineer-m-f-d-321548": {
      "first_seen": "2026-11-04T23:21:22+00:00",
-     "last_seen": "2026-12-05T20:25:37+00:00",
+     "last_seen": "2026-12-05T20:40:39+00:00",
      "title": "Jobdetails"
     },
     "https://careers.telekom.com/de/jobs/career-orientation-internship-m-f-d-at-deutsche-telekom-321544": {
      "first_seen": "2026-11-04T23:21:22+00:00",
-     "last_seen": "2026-12-05T20:25:37+00:00",
+     "last_seen": "2026-12-05T20:40:39+00:00",
      "title": "Jobdetails"
     },
     "https://careers.telekom.com/de/jobs/career-orientation-internship-m-f-d-commercial-specialist-for-it-system-management-321545": {
      "first_seen": "2026-11-04T23:21:22+00:00",
-     "last_seen": "2026-12-05T20:25:37+00:00",
+     "last_seen": "2026-12-05T20:40:39+00:00",
      "title": "Jobdetails"
     },
     "https://careers.telekom.com/de/jobs/career-orientation-internship-m-f-d-management-assistant-for-dialogue-marketing-321546": {
      "first_seen": "2026-11-04T23:21:22+00:00",
-     "last_seen": "2026-12-05T20:25:37+00:00",
+     "last_seen": "2026-12-05T20:40:39+00:00",
      "title": "Jobdetails"
     },
     "https://careers.telekom.com/de/jobs/career-orientation-internship-m-f-d-retail-management-assistant-321547": {
      "first_seen": "2026-11-04T23:21:22+00:00",
-     "last_seen": "2026-12-05T20:25:37+00:00",
+     "last_seen": "2026-12-05T20:40:39+00:00",
      "title": "Jobdetails"
     }
    },
@@ -9246,7 +9246,7 @@
   "https://careers.telekom.com/de/jobs?location=Rosenheim&sort=date": {
    "fails": 0,
    "last_error": null,
-   "last_ok": "2026-12-05T20:25:37+00:00",
+   "last_ok": "2026-12-05T20:40:39+00:00",
    "line_seen": {
     "052eb108ae": 20792,
     "08fd64732a": 20792,
@@ -9321,12 +9321,12 @@
    "links": {
     "https://careers.telekom.com/de/jobs/career-orientation-internship-it-system-electronics-engineer-m-f-d-321499": {
      "first_seen": "2026-11-04T23:21:22+00:00",
-     "last_seen": "2026-12-05T20:25:37+00:00",
+     "last_seen": "2026-12-05T20:40:39+00:00",
      "title": "Jobdetails"
     },
     "https://careers.telekom.com/de/jobs/career-orientation-internship-m-f-d-commercial-specialist-for-it-system-management-321498": {
      "first_seen": "2026-11-04T23:21:22+00:00",
-     "last_seen": "2026-12-05T20:25:37+00:00",
+     "last_seen": "2026-12-05T20:40:39+00:00",
      "title": "Jobdetails"
     },
     "https://careers.telekom.com/de/jobs/fiberglass-sales-representative-door-to-door-in-munich-traunstein-rosenheim-m-f-d-x-926518": {
@@ -9342,7 +9342,7 @@
   "https://careers.telekom.com/de/jobs?location=Traunstein&sort=date": {
    "fails": 0,
    "last_error": null,
-   "last_ok": "2026-12-05T20:25:37+00:00",
+   "last_ok": "2026-12-05T20:40:39+00:00",
    "line_seen": {
     "052eb108ae": 20792,
     "08fd64732a": 20792,
@@ -9426,32 +9426,32 @@
    "links": {
     "https://careers.telekom.com/de/jobs/apprenticeship-it-system-electronics-engineer-m-f-d-312794": {
      "first_seen": "2026-11-04T23:21:22+00:00",
-     "last_seen": "2026-12-05T20:25:37+00:00",
+     "last_seen": "2026-12-05T20:40:39+00:00",
      "title": "Jobdetails"
     },
     "https://careers.telekom.com/de/jobs/apprenticeship-management-assistant-for-dialogue-marketing-m-f-d-312424": {
      "first_seen": "2026-11-04T23:21:22+00:00",
-     "last_seen": "2026-12-05T20:25:37+00:00",
+     "last_seen": "2026-12-05T20:40:39+00:00",
      "title": "Jobdetails"
     },
     "https://careers.telekom.com/de/jobs/apprenticeship-retail-management-assistant-m-f-d-312425": {
      "first_seen": "2026-11-04T23:21:22+00:00",
-     "last_seen": "2026-12-05T20:25:37+00:00",
+     "last_seen": "2026-12-05T20:40:39+00:00",
      "title": "Jobdetails"
     },
     "https://careers.telekom.com/de/jobs/career-orientation-internship-it-system-electronics-engineer-m-f-d-321503": {
      "first_seen": "2026-11-04T23:21:22+00:00",
-     "last_seen": "2026-12-05T20:25:37+00:00",
+     "last_seen": "2026-12-05T20:40:39+00:00",
      "title": "Jobdetails"
     },
     "https://careers.telekom.com/de/jobs/career-orientation-internship-m-f-d-management-assistant-for-dialogue-marketing-321501": {
      "first_seen": "2026-11-04T23:21:22+00:00",
-     "last_seen": "2026-12-05T20:25:37+00:00",
+     "last_seen": "2026-12-05T20:40:39+00:00",
      "title": "Jobdetails"
     },
     "https://careers.telekom.com/de/jobs/career-orientation-internship-m-f-d-retail-management-assistant-321502": {
      "first_seen": "2026-11-04T23:21:22+00:00",
-     "last_seen": "2026-12-05T20:25:37+00:00",
+     "last_seen": "2026-12-05T20:40:39+00:00",
      "title": "Jobdetails"
     },
     "https://careers.telekom.com/de/jobs/fiberglass-sales-representative-door-to-door-in-munich-traunstein-rosenheim-m-f-d-x-926518": {
@@ -9461,7 +9461,7 @@
     },
     "https://careers.telekom.com/de/jobs/sales-coach-south-region-m-f-d-x-563465375018214": {
      "first_seen": "2026-11-18T11:55:22+00:00",
-     "last_seen": "2026-12-05T20:25:37+00:00",
+     "last_seen": "2026-12-05T20:40:39+00:00",
      "title": "Jobdetails"
     }
    },
@@ -9472,7 +9472,7 @@
   "https://careers.telekom.com/de/jobs?location=Weiden&sort=date": {
    "fails": 0,
    "last_error": null,
-   "last_ok": "2026-12-05T20:25:37+00:00",
+   "last_ok": "2026-12-05T20:40:39+00:00",
    "line_seen": {
     "052eb108ae": 20792,
     "08fd64732a": 20792,
@@ -9553,37 +9553,37 @@
    "links": {
     "https://careers.telekom.com/de/jobs/apprenticeship-management-assistant-for-dialogue-marketing-m-f-d-312442": {
      "first_seen": "2026-11-04T23:21:22+00:00",
-     "last_seen": "2026-12-05T20:25:37+00:00",
+     "last_seen": "2026-12-05T20:40:39+00:00",
      "title": "Jobdetails"
     },
     "https://careers.telekom.com/de/jobs/apprenticeship-retail-management-assistant-m-f-d-317326": {
      "first_seen": "2026-11-04T23:21:22+00:00",
-     "last_seen": "2026-12-05T20:25:37+00:00",
+     "last_seen": "2026-12-05T20:40:39+00:00",
      "title": "Jobdetails"
     },
     "https://careers.telekom.com/de/jobs/career-orientation-internship-it-system-electronics-engineer-m-f-d-321554": {
      "first_seen": "2026-11-04T23:21:22+00:00",
-     "last_seen": "2026-12-05T20:25:37+00:00",
+     "last_seen": "2026-12-05T20:40:39+00:00",
      "title": "Jobdetails"
     },
     "https://careers.telekom.com/de/jobs/career-orientation-internship-m-f-d-commercial-specialist-for-it-system-management-321552": {
      "first_seen": "2026-11-04T23:21:22+00:00",
-     "last_seen": "2026-12-05T20:25:37+00:00",
+     "last_seen": "2026-12-05T20:40:39+00:00",
      "title": "Jobdetails"
     },
     "https://careers.telekom.com/de/jobs/career-orientation-internship-m-f-d-management-assistant-for-dialogue-marketing-321553": {
      "first_seen": "2026-11-04T23:21:22+00:00",
-     "last_seen": "2026-12-05T20:25:37+00:00",
+     "last_seen": "2026-12-05T20:40:39+00:00",
      "title": "Jobdetails"
     },
     "https://careers.telekom.com/de/jobs/career-orientation-internship-m-f-d-retail-management-assistant-322275": {
      "first_seen": "2026-11-04T23:21:22+00:00",
-     "last_seen": "2026-12-05T20:25:37+00:00",
+     "last_seen": "2026-12-05T20:40:39+00:00",
      "title": "Jobdetails"
     },
     "https://careers.telekom.com/de/jobs/sales-coach-south-region-m-f-d-x-563465375018214": {
      "first_seen": "2026-11-18T11:55:22+00:00",
-     "last_seen": "2026-12-05T20:25:37+00:00",
+     "last_seen": "2026-12-05T20:40:39+00:00",
      "title": "Jobdetails"
     }
    },
@@ -9594,7 +9594,7 @@
   "https://jobs.bosch.com/en/?country=de&location=Abstatt%20bei%20Stuttgart": {
    "fails": 0,
    "last_error": null,
-   "last_ok": "2026-12-05T20:25:37+00:00",
+   "last_ok": "2026-12-05T20:40:39+00:00",
    "line_seen": {
     "0020fdfb45": 20778,
     "003e06c836": 20792,
@@ -9826,7 +9826,7 @@
     "37debebe5d": 20780,
     "37ef76c4ec": 20792,
     "386872a2fb": 20789,
-    "387140e31b": 20787,
+    "387140e31b": 20792,
     "390f9b594f": 20781,
     "39513e8637": 20779,
     "395a4f401b": 20780,
@@ -10665,12 +10665,12 @@
    "links": {
     "https://jobs.bosch.com/en/job/REF128426V-praktikum-im-personalmanagement-mit-schwerpunkt-studierendenbetreuung": {
      "first_seen": "2026-11-25T14:25:23+00:00",
-     "last_seen": "2026-12-05T20:25:37+00:00",
+     "last_seen": "2026-12-05T20:40:39+00:00",
      "title": "Praktikum im Personalmanagement mit Schwerpunkt Studierendenbetreuung"
     },
     "https://jobs.bosch.com/en/job/REF264317Y-pre-master-programm-entwicklung-einer-python-bibliothek-fuer-hardware-prototypen": {
      "first_seen": "2026-11-04T23:21:22+00:00",
-     "last_seen": "2026-12-05T20:25:37+00:00",
+     "last_seen": "2026-12-05T20:40:39+00:00",
      "title": "Pre-Master Programm - Entwicklung einer Python Bibliothek für Hardware-Prototypen"
     },
     "https://jobs.bosch.com/en/job/REF292486H-masterarbeit-smart-temperature-estimation-in-high-performance-brake-systems": {
@@ -10710,7 +10710,7 @@
     },
     "https://jobs.bosch.com/en/job/REF300001T-pflichtpraktikum-data-management-fertigung": {
      "first_seen": "2026-11-04T23:21:22+00:00",
-     "last_seen": "2026-12-05T20:25:37+00:00",
+     "last_seen": "2026-12-05T20:40:39+00:00",
      "title": "Pflichtpraktikum Data Management Fertigung"
     },
     "https://jobs.bosch.com/en/job/REF300587M-pflichtpraktikum-im-bereich-agile-softwareentwicklung-automatisierung-ki": {
@@ -10720,12 +10720,12 @@
     },
     "https://jobs.bosch.com/en/job/REF300871S-praktikum-in-der-bremsregelsystemapplikation": {
      "first_seen": "2026-11-13T15:25:23+00:00",
-     "last_seen": "2026-12-05T20:25:37+00:00",
+     "last_seen": "2026-12-05T20:40:39+00:00",
      "title": "Praktikum in der Bremsregelsystemapplikation"
     },
     "https://jobs.bosch.com/en/job/REF301141E-pflichtpraktikum-im-bereich-international-human-resources-und-hr-strategy": {
      "first_seen": "2026-11-17T15:25:36+00:00",
-     "last_seen": "2026-12-05T20:25:37+00:00",
+     "last_seen": "2026-12-05T20:40:39+00:00",
      "title": "Pflichtpraktikum im Bereich International Human Resources und HR Strategy"
     },
     "https://jobs.bosch.com/en/job/REF301275M-praktikum-im-bereich-reliability-engineering-bremsregelsysteme": {
@@ -10735,12 +10735,12 @@
     },
     "https://jobs.bosch.com/en/job/REF301513A-praktikum-im-bereich-sales-mercedes-benz": {
      "first_seen": "2026-11-20T11:25:46+00:00",
-     "last_seen": "2026-12-05T20:25:37+00:00",
+     "last_seen": "2026-12-05T20:40:39+00:00",
      "title": "Praktikum im Bereich Sales Mercedes-Benz"
     },
     "https://jobs.bosch.com/en/job/REF301521R-werkstudent-fuer-internationale-logistikplanung-w-m-div": {
      "first_seen": "2026-11-20T14:25:06+00:00",
-     "last_seen": "2026-12-05T20:25:37+00:00",
+     "last_seen": "2026-12-05T20:40:39+00:00",
      "title": "Werkstudent für internationale Logistikplanung (w/m/div.)"
     },
     "https://jobs.bosch.com/en/job/REF301811N-pflichtpraktikum-softwareentwicklung-computer-vision-und-ai": {
@@ -10750,7 +10750,7 @@
     },
     "https://jobs.bosch.com/en/job/REF301811N-praktikum-softwareentwicklung-computer-vision-und-ai": {
      "first_seen": "2026-12-01T17:25:34+00:00",
-     "last_seen": "2026-12-05T20:25:37+00:00",
+     "last_seen": "2026-12-05T20:40:39+00:00",
      "title": "Praktikum Softwareentwicklung - Computer Vision und AI"
     }
    },
@@ -10761,7 +10761,7 @@
   "https://jobs.bosch.com/en/?country=de&location=Augsburg": {
    "fails": 0,
    "last_error": null,
-   "last_ok": "2026-12-05T20:25:37+00:00",
+   "last_ok": "2026-12-05T20:40:39+00:00",
    "line_seen": {
     "0020fdfb45": 20778,
     "003e06c836": 20792,
@@ -10989,7 +10989,7 @@
     "37debebe5d": 20780,
     "37ef76c4ec": 20792,
     "386872a2fb": 20789,
-    "387140e31b": 20787,
+    "387140e31b": 20792,
     "390f9b594f": 20781,
     "39513e8637": 20779,
     "395c32ad62": 20786,
@@ -11816,12 +11816,12 @@
     },
     "https://jobs.bosch.com/en/job/REF293449M-elektroniker-servicetechniker-m-w-d-gebaeudeautomation": {
      "first_seen": "2026-11-04T23:21:22+00:00",
-     "last_seen": "2026-12-05T20:25:37+00:00",
+     "last_seen": "2026-12-05T20:40:39+00:00",
      "title": "Elektroniker / Servicetechniker (m/w/d) Gebäudeautomation"
     },
     "https://jobs.bosch.com/en/job/REF296780K-elektroniker-servicetechniker-m-w-d-gebaeudeautomation": {
      "first_seen": "2026-11-04T23:21:22+00:00",
-     "last_seen": "2026-12-05T20:25:37+00:00",
+     "last_seen": "2026-12-05T20:40:39+00:00",
      "title": "Elektroniker / Servicetechniker (m/w/d) Gebäudeautomation"
     }
    },
@@ -11832,7 +11832,7 @@
   "https://jobs.bosch.com/en/?country=de&location=Bamberg": {
    "fails": 0,
    "last_error": null,
-   "last_ok": "2026-12-05T20:25:37+00:00",
+   "last_ok": "2026-12-05T20:40:39+00:00",
    "line_seen": {
     "0020fdfb45": 20778,
     "003e06c836": 20792,
@@ -12061,7 +12061,7 @@
     "37debebe5d": 20780,
     "37ef76c4ec": 20792,
     "386872a2fb": 20789,
-    "387140e31b": 20787,
+    "387140e31b": 20792,
     "390f9b594f": 20781,
     "391999ef15": 20791,
     "39513e8637": 20779,
@@ -12918,12 +12918,12 @@
     },
     "https://jobs.bosch.com/en/job/REF301523F-praktikum-digitalisierung-und-automatisierung-in-der-logistik": {
      "first_seen": "2026-11-20T14:25:06+00:00",
-     "last_seen": "2026-12-05T20:25:37+00:00",
+     "last_seen": "2026-12-05T20:40:39+00:00",
      "title": "Praktikum - Digitalisierung und Automatisierung in der Logistik"
     },
     "https://jobs.bosch.com/en/job/REF302110N-praktikum-it-projektmanagement-im-automobilbereich": {
      "first_seen": "2026-11-30T11:24:55+00:00",
-     "last_seen": "2026-12-05T20:25:37+00:00",
+     "last_seen": "2026-12-05T20:40:39+00:00",
      "title": "Praktikum - IT-Projektmanagement im Automobilbereich"
     }
    },
@@ -12934,7 +12934,7 @@
   "https://jobs.bosch.com/en/?country=de&location=Bietigheim%20-%20Bissingen": {
    "fails": 0,
    "last_error": null,
-   "last_ok": "2026-12-05T20:25:37+00:00",
+   "last_ok": "2026-12-05T20:40:39+00:00",
    "line_seen": {
     "0020fdfb45": 20778,
     "003e06c836": 20792,
@@ -13164,7 +13164,7 @@
     "37debebe5d": 20780,
     "37ef76c4ec": 20792,
     "386872a2fb": 20789,
-    "387140e31b": 20787,
+    "387140e31b": 20792,
     "390f9b594f": 20781,
     "39513e8637": 20779,
     "395c32ad62": 20786,
@@ -14005,7 +14005,7 @@
     },
     "https://jobs.bosch.com/en/job/REF296552M-premaster-programm-gap-year-strategy-und-produktmanagement-shopfloor-solutions": {
      "first_seen": "2026-11-04T23:21:22+00:00",
-     "last_seen": "2026-12-05T20:25:37+00:00",
+     "last_seen": "2026-12-05T20:40:39+00:00",
      "title": "PreMaster Programm - Gap Year - Strategy und Produktmanagement-Shopfloor Solutions"
     },
     "https://jobs.bosch.com/en/job/REF299106D-pflichtpraktikum-in-der-logistikplanung-digitalisierung-und-fabrikplanung": {
@@ -14015,37 +14015,37 @@
     },
     "https://jobs.bosch.com/en/job/REF299736F-pflichtpraktikum-im-bereich-logistik-und-supply-chain": {
      "first_seen": "2026-11-04T23:21:22+00:00",
-     "last_seen": "2026-12-05T20:25:37+00:00",
+     "last_seen": "2026-12-05T20:40:39+00:00",
      "title": "Pflichtpraktikum im Bereich Logistik und Supply Chain"
     },
     "https://jobs.bosch.com/en/job/REF301014F-pflichtpraktikum-im-produktmanagement-shopfloor-solutions": {
      "first_seen": "2026-11-16T15:25:41+00:00",
-     "last_seen": "2026-12-05T20:25:37+00:00",
+     "last_seen": "2026-12-05T20:40:39+00:00",
      "title": "Pflichtpraktikum im Produktmanagement Shopfloor Solutions"
     },
     "https://jobs.bosch.com/en/job/REF301112A-pflichtpraktikum-in-der-entwicklung-und-konstruktion": {
      "first_seen": "2026-11-17T12:25:10+00:00",
-     "last_seen": "2026-12-05T20:25:37+00:00",
+     "last_seen": "2026-12-05T20:40:39+00:00",
      "title": "Pflichtpraktikum in der Entwicklung und Konstruktion"
     },
     "https://jobs.bosch.com/en/job/REF301386Z-pflichtpraktikum-im-bereich-werks-und-business-unit-controlling": {
      "first_seen": "2026-11-19T14:25:09+00:00",
-     "last_seen": "2026-12-05T20:25:37+00:00",
+     "last_seen": "2026-12-05T20:40:39+00:00",
      "title": "Pflichtpraktikum im Bereich Werks- und Business-Unit-Controlling"
     },
     "https://jobs.bosch.com/en/job/REF301642L-pflichtpraktikum-im-projektmanagement": {
      "first_seen": "2026-11-23T17:28:48+00:00",
-     "last_seen": "2026-12-05T20:25:37+00:00",
+     "last_seen": "2026-12-05T20:40:39+00:00",
      "title": "Pflichtpraktikum im Projektmanagement"
     },
     "https://jobs.bosch.com/en/job/REF301766Z-pflichtpraktikum-im-bereich-der-softwareentwicklung": {
      "first_seen": "2026-11-25T11:25:17+00:00",
-     "last_seen": "2026-12-05T20:25:37+00:00",
+     "last_seen": "2026-12-05T20:40:39+00:00",
      "title": "Pflichtpraktikum im Bereich der Softwareentwicklung"
     },
     "https://jobs.bosch.com/en/job/REF301913H-pflichtpraktikum-in-der-entwicklung-und-konstruktion": {
      "first_seen": "2026-11-27T11:24:52+00:00",
-     "last_seen": "2026-12-05T20:25:37+00:00",
+     "last_seen": "2026-12-05T20:40:39+00:00",
      "title": "Pflichtpraktikum in der Entwicklung und Konstruktion"
     }
    },
@@ -14056,7 +14056,7 @@
   "https://jobs.bosch.com/en/?country=de&location=Gerlingen%20-%20Schillerh%C3%B6he": {
    "fails": 0,
    "last_error": null,
-   "last_ok": "2026-12-05T20:25:37+00:00",
+   "last_ok": "2026-12-05T20:40:39+00:00",
    "line_seen": {
     "0020fdfb45": 20778,
     "003e06c836": 20792,
@@ -14291,7 +14291,7 @@
     "37debebe5d": 20780,
     "37ef76c4ec": 20792,
     "386872a2fb": 20789,
-    "387140e31b": 20787,
+    "387140e31b": 20792,
     "390f9b594f": 20781,
     "39513e8637": 20779,
     "395c32ad62": 20786,
@@ -15136,12 +15136,12 @@
     },
     "https://jobs.bosch.com/en/job/REF20329L-junior-managers-program-trainee-unsolicited-application": {
      "first_seen": "2026-11-13T15:25:23+00:00",
-     "last_seen": "2026-12-05T20:25:37+00:00",
+     "last_seen": "2026-12-05T20:40:39+00:00",
      "title": "Junior Managers Program (Trainee) - Unsolicited Application"
     },
     "https://jobs.bosch.com/en/job/REF285432U-director-consulting-business-strategy-innovation-new-technologies-f-m-div": {
      "first_seen": "2026-11-17T12:25:10+00:00",
-     "last_seen": "2026-12-05T20:25:37+00:00",
+     "last_seen": "2026-12-05T20:40:39+00:00",
      "title": "Director Consulting: Business Strategy, Innovation & New Technologies (f/m/div.)"
     },
     "https://jobs.bosch.com/en/job/REF297942D-pflichtpraktikum-im-bereich-change-management-kommunikation-und-design": {
@@ -15161,12 +15161,12 @@
     },
     "https://jobs.bosch.com/en/job/REF299800U-bosch-management-consulting-innovation-consultant-go-to-market-practice-f-m-div": {
      "first_seen": "2026-11-04T23:21:22+00:00",
-     "last_seen": "2026-12-05T20:25:37+00:00",
+     "last_seen": "2026-12-05T20:40:39+00:00",
      "title": "Bosch Management Consulting Innovation: Consultant, Go-to-Market Practice (f/m/div)"
     },
     "https://jobs.bosch.com/en/job/REF300418T-junior-managers-program-trainee-start-your-leadership-journey-in-r-d": {
      "first_seen": "2026-11-11T12:39:40+00:00",
-     "last_seen": "2026-12-05T20:25:37+00:00",
+     "last_seen": "2026-12-05T20:40:39+00:00",
      "title": "Junior Managers Program (Trainee) - Start your Leadership Journey in R&D"
     },
     "https://jobs.bosch.com/en/job/REF300418T-junior-managers-program-trainee-start-your-leadership-journey-in-r-d-powertrain-solutions-home-comfort": {
@@ -15176,22 +15176,22 @@
     },
     "https://jobs.bosch.com/en/job/REF301515R-pflichtpraktikum-im-bereich-real-estate-portfolio-management": {
      "first_seen": "2026-11-20T14:25:06+00:00",
-     "last_seen": "2026-12-05T20:25:37+00:00",
+     "last_seen": "2026-12-05T20:40:39+00:00",
      "title": "Pflichtpraktikum im Bereich Real Estate Portfolio Management"
     },
     "https://jobs.bosch.com/en/job/REF301625D-pflichtpraktikum-in-generative-ai-leadership-intelligence": {
      "first_seen": "2026-11-23T17:28:48+00:00",
-     "last_seen": "2026-12-05T20:25:37+00:00",
+     "last_seen": "2026-12-05T20:40:39+00:00",
      "title": "Pflichtpraktikum in Generative AI & Leadership Intelligence"
     },
     "https://jobs.bosch.com/en/job/REF302217S-pflichtpraktikum-bosch-management-consulting-innovation-pricing-marketing-sales": {
      "first_seen": "2026-12-01T14:25:26+00:00",
-     "last_seen": "2026-12-05T20:25:37+00:00",
+     "last_seen": "2026-12-05T20:40:39+00:00",
      "title": "Pflichtpraktikum Bosch Management Consulting - Innovation Pricing, Marketing & Sales"
     },
     "https://jobs.bosch.com/en/job/REF302222P-internship-global-recruiting-governance-diversity-equity-and-inclusion-m-f-d": {
      "first_seen": "2026-12-01T14:25:26+00:00",
-     "last_seen": "2026-12-05T20:25:37+00:00",
+     "last_seen": "2026-12-05T20:40:39+00:00",
      "title": "Internship: Global Recruiting Governance & Diversity, Equity and Inclusion (m/f/d)"
     },
     "https://jobs.bosch.com/en/job/REF38394P-junior-managers-program-trainee-start-your-leadership-journey-in-sales-mobility": {
@@ -15207,7 +15207,7 @@
   "https://jobs.bosch.com/en/?country=de&location=Ingolstadt": {
    "fails": 0,
    "last_error": null,
-   "last_ok": "2026-12-05T20:25:37+00:00",
+   "last_ok": "2026-12-05T20:40:39+00:00",
    "line_seen": {
     "0020fdfb45": 20778,
     "003e06c836": 20792,
@@ -15432,7 +15432,7 @@
     "37debebe5d": 20780,
     "37ef76c4ec": 20792,
     "386872a2fb": 20789,
-    "387140e31b": 20787,
+    "387140e31b": 20792,
     "390f9b594f": 20781,
     "39513e8637": 20779,
     "395c32ad62": 20786,
@@ -16250,7 +16250,7 @@
   "https://jobs.bosch.com/en/?country=de&location=Leinfelden%20-%20Echterdingen": {
    "fails": 0,
    "last_error": null,
-   "last_ok": "2026-12-05T20:25:37+00:00",
+   "last_ok": "2026-12-05T20:40:39+00:00",
    "line_seen": {
     "0020fdfb45": 20778,
     "003e06c836": 20792,
@@ -16480,7 +16480,7 @@
     "37debebe5d": 20780,
     "37ef76c4ec": 20792,
     "386872a2fb": 20789,
-    "387140e31b": 20787,
+    "387140e31b": 20792,
     "38c705d4f1": 20792,
     "390f9b594f": 20781,
     "39513e8637": 20779,
@@ -17338,17 +17338,17 @@
     },
     "https://jobs.bosch.com/en/job/REF297146U-area-sales-manager-region-mainz-mannheim-m-f-div-eg14": {
      "first_seen": "2026-11-30T14:25:14+00:00",
-     "last_seen": "2026-12-05T20:25:37+00:00",
+     "last_seen": "2026-12-05T20:40:39+00:00",
      "title": "Area Sales Manager Region Mainz / Mannheim (m/f/div.), EG14"
     },
     "https://jobs.bosch.com/en/job/REF297527T-area-sales-manager-region-magdeburg-sachsen-anhalt-m-f-div-eg14": {
      "first_seen": "2026-11-30T14:25:14+00:00",
-     "last_seen": "2026-12-05T20:25:37+00:00",
+     "last_seen": "2026-12-05T20:40:39+00:00",
      "title": "Area Sales Manager Region Magdeburg / Sachsen-Anhalt (m/f/div.), EG14"
     },
     "https://jobs.bosch.com/en/job/REF298708I-area-sales-manager-accessoires-fuer-kreissaegeblaetter-und-schneidwerkzeuge-fuer-die-region-deutschland-sued-m-w-div-eg14": {
      "first_seen": "2026-11-30T14:25:14+00:00",
-     "last_seen": "2026-12-05T20:25:37+00:00",
+     "last_seen": "2026-12-05T20:40:39+00:00",
      "title": "Area Sales Manager Accessoires für „Kreissägeblätter und Schneidwerkzeuge“ für die Region Deutschland - Süd (m/w/div.), EG14"
     },
     "https://jobs.bosch.com/en/job/REF298925N-praktikum-key-account-management-marketing": {
@@ -17378,7 +17378,7 @@
     },
     "https://jobs.bosch.com/en/job/REF300117E-praktikum-im-launch-management-promotion-marketing": {
      "first_seen": "2026-11-19T11:20:11+00:00",
-     "last_seen": "2026-12-05T20:25:37+00:00",
+     "last_seen": "2026-12-05T20:40:39+00:00",
      "title": "Praktikum im Launch Management & Promotion Marketing"
     },
     "https://jobs.bosch.com/en/job/REF300117E-praktikum-trade-marketing": {
@@ -17433,22 +17433,22 @@
     },
     "https://jobs.bosch.com/en/job/REF301963C-internship-global-portfolio-and-strategy-outdoor-garden": {
      "first_seen": "2026-11-26T14:25:07+00:00",
-     "last_seen": "2026-12-05T20:25:37+00:00",
+     "last_seen": "2026-12-05T20:40:39+00:00",
      "title": "Internship Global Portfolio and Strategy – Outdoor Garden"
     },
     "https://jobs.bosch.com/en/job/REF302150W-praktikum-marketing-customer-success-bei-bosch-officeon": {
      "first_seen": "2026-11-30T17:25:13+00:00",
-     "last_seen": "2026-12-05T20:25:37+00:00",
+     "last_seen": "2026-12-05T20:40:39+00:00",
      "title": "Praktikum Marketing & Customer Success bei Bosch OfficeOn"
     },
     "https://jobs.bosch.com/en/job/REF302212R-praktikum-im-vertrieb-key-account-management": {
      "first_seen": "2026-12-01T14:25:26+00:00",
-     "last_seen": "2026-12-05T20:25:37+00:00",
+     "last_seen": "2026-12-05T20:40:39+00:00",
      "title": "Praktikum im Vertrieb - Key Account Management"
     },
     "https://jobs.bosch.com/en/job/REF302425G-praktikum-im-internationalen-vertrieb-und-sales-sales-excellence-projektmanagement": {
      "first_seen": "2026-12-03T11:25:58+00:00",
-     "last_seen": "2026-12-05T20:25:37+00:00",
+     "last_seen": "2026-12-05T20:40:39+00:00",
      "title": "Praktikum im internationalen Vertrieb und Sales – Sales Excellence & Projektmanagement"
     }
    },
@@ -17459,7 +17459,7 @@
   "https://jobs.bosch.com/en/?country=de&location=N%C3%BCrnberg": {
    "fails": 0,
    "last_error": null,
-   "last_ok": "2026-12-05T20:25:37+00:00",
+   "last_ok": "2026-12-05T20:40:39+00:00",
    "line_seen": {
     "0020fdfb45": 20778,
     "003e06c836": 20792,
@@ -17694,7 +17694,7 @@
     "37debebe5d": 20780,
     "37ef76c4ec": 20792,
     "386872a2fb": 20789,
-    "387140e31b": 20787,
+    "387140e31b": 20792,
     "390f9b594f": 20781,
     "39513e8637": 20779,
     "395c32ad62": 20786,
@@ -18539,17 +18539,17 @@
     },
     "https://jobs.bosch.com/en/job/REF227963L-mitarbeiter-im-bereich-produktion-w-m-div-befristet": {
      "first_seen": "2026-11-16T15:25:41+00:00",
-     "last_seen": "2026-12-05T20:25:37+00:00",
+     "last_seen": "2026-12-05T20:40:39+00:00",
      "title": "Mitarbeiter im Bereich Produktion (w/m/div.) – befristet"
     },
     "https://jobs.bosch.com/en/job/REF277925V-facharzt-arbeitsmedizin-werksarzt-teilzeit-w-m-div": {
      "first_seen": "2026-11-04T23:21:22+00:00",
-     "last_seen": "2026-12-05T20:25:37+00:00",
+     "last_seen": "2026-12-05T20:40:39+00:00",
      "title": "Facharzt Arbeitsmedizin / Werksarzt (Teilzeit, w/m/div.)"
     },
     "https://jobs.bosch.com/en/job/REF286558S-kundendiensttechniker-raum-nuernberg-w-m-div": {
      "first_seen": "2026-11-04T23:21:22+00:00",
-     "last_seen": "2026-12-05T20:25:37+00:00",
+     "last_seen": "2026-12-05T20:40:39+00:00",
      "title": "Kundendiensttechniker Raum Nürnberg (w/m/div.)"
     },
     "https://jobs.bosch.com/en/job/REF297765H-elektroniker-sicherheitstechniker-gebiet-bayreuth-hof-w-m-div": {
@@ -18564,7 +18564,7 @@
     },
     "https://jobs.bosch.com/en/job/REF298041F-junior-sales-manager-w-m-div-befristet-fuer-24-monate": {
      "first_seen": "2026-11-04T23:21:22+00:00",
-     "last_seen": "2026-12-05T20:25:37+00:00",
+     "last_seen": "2026-12-05T20:40:39+00:00",
      "title": "Junior Sales Manager (w/m/div.) (befristet für 24 Monate)"
     },
     "https://jobs.bosch.com/en/job/REF299477H-facharbeiter-w-m-div-im-fertigungsumfeld": {
@@ -18579,12 +18579,12 @@
     },
     "https://jobs.bosch.com/en/job/REF299602C-werkstudent-in-der-instandhaltungsplanung-w-m-div": {
      "first_seen": "2026-11-04T23:21:22+00:00",
-     "last_seen": "2026-12-05T20:25:37+00:00",
+     "last_seen": "2026-12-05T20:40:39+00:00",
      "title": "Werkstudent in der Instandhaltungsplanung (w/m/div.)"
     },
     "https://jobs.bosch.com/en/job/REF300185A-werkstudent-im-bereich-industrial-engineering-und-digitalisierung-w-m-div": {
      "first_seen": "2026-11-04T23:21:22+00:00",
-     "last_seen": "2026-12-05T20:25:37+00:00",
+     "last_seen": "2026-12-05T20:40:39+00:00",
      "title": "Werkstudent im Bereich Industrial Engineering und Digitalisierung (w/m/div.)"
     },
     "https://jobs.bosch.com/en/job/REF300286M-versandmitarbeiter-lagermitarbeiter-kommissionierer-m-w-d": {
@@ -18594,12 +18594,12 @@
     },
     "https://jobs.bosch.com/en/job/REF300525S-anerkennungsjahr-sozialberatung-im-rahmen-der-staatlichen-anerkennung": {
      "first_seen": "2026-11-09T18:25:02+00:00",
-     "last_seen": "2026-12-05T20:25:37+00:00",
+     "last_seen": "2026-12-05T20:40:39+00:00",
      "title": "Anerkennungsjahr Sozialberatung im Rahmen der staatlichen Anerkennung"
     },
     "https://jobs.bosch.com/en/job/REF300786B-pflichtpraktikum-in-der-kunden-und-beschaffungsplanung": {
      "first_seen": "2026-11-12T15:40:37+00:00",
-     "last_seen": "2026-12-05T20:25:37+00:00",
+     "last_seen": "2026-12-05T20:40:39+00:00",
      "title": "Pflichtpraktikum in der Kunden- und Beschaffungsplanung"
     }
    },
@@ -18610,7 +18610,7 @@
   "https://jobs.bosch.com/en/?country=de&location=Plochingen%20bei%20Stuttgart": {
    "fails": 0,
    "last_error": null,
-   "last_ok": "2026-12-05T20:25:37+00:00",
+   "last_ok": "2026-12-05T20:40:39+00:00",
    "line_seen": {
     "0020fdfb45": 20778,
     "003e06c836": 20792,
@@ -18841,7 +18841,7 @@
     "37debebe5d": 20780,
     "37ef76c4ec": 20792,
     "386872a2fb": 20789,
-    "387140e31b": 20787,
+    "387140e31b": 20792,
     "390f9b594f": 20781,
     "39513e8637": 20779,
     "395c32ad62": 20786,
@@ -19664,32 +19664,32 @@
    "links": {
     "https://jobs.bosch.com/en/job/REF297936N-pflichtpraktikum-entwicklung-kalibrierequipment-fuer-fahrerassistenzsysteme": {
      "first_seen": "2026-11-04T23:21:22+00:00",
-     "last_seen": "2026-12-05T20:25:37+00:00",
+     "last_seen": "2026-12-05T20:40:39+00:00",
      "title": "Pflichtpraktikum Entwicklung - Kalibrierequipment für Fahrerassistenzsysteme"
     },
     "https://jobs.bosch.com/en/job/REF299808X-werkstudent-im-bereich-training-w-m-div": {
      "first_seen": "2026-11-04T23:21:22+00:00",
-     "last_seen": "2026-12-05T20:25:37+00:00",
+     "last_seen": "2026-12-05T20:40:39+00:00",
      "title": "Werkstudent im Bereich Training (w/m/div.)"
     },
     "https://jobs.bosch.com/en/job/REF299834E-pflichtpraktikum-in-der-produktkommunikation": {
      "first_seen": "2026-11-04T23:21:22+00:00",
-     "last_seen": "2026-12-05T20:25:37+00:00",
+     "last_seen": "2026-12-05T20:40:39+00:00",
      "title": "Pflichtpraktikum in der Produktkommunikation"
     },
     "https://jobs.bosch.com/en/job/REF300402M-pflichtpraktikum-im-qualitaetsmanagement": {
      "first_seen": "2026-11-06T15:25:55+00:00",
-     "last_seen": "2026-12-05T20:25:37+00:00",
+     "last_seen": "2026-12-05T20:40:39+00:00",
      "title": "Pflichtpraktikum im Qualitätsmanagement"
     },
     "https://jobs.bosch.com/en/job/REF302200V-premaster-program-project-and-product-management-for-e-mobility-high-voltage-batteries": {
      "first_seen": "2026-12-02T11:25:08+00:00",
-     "last_seen": "2026-12-05T20:25:37+00:00",
+     "last_seen": "2026-12-05T20:40:39+00:00",
      "title": "PreMaster Program - Project- and Product Management for E-Mobility & High-Voltage Batteries"
     },
     "https://jobs.bosch.com/en/job/REF302342X-pflichtpraktikum-im-einkauf": {
      "first_seen": "2026-12-02T14:29:46+00:00",
-     "last_seen": "2026-12-05T20:25:37+00:00",
+     "last_seen": "2026-12-05T20:40:39+00:00",
      "title": "Pflichtpraktikum im Einkauf"
     }
    },
@@ -19700,7 +19700,7 @@
   "https://jobs.bosch.com/en/?country=de&location=Schweinfurt": {
    "fails": 0,
    "last_error": null,
-   "last_ok": "2026-12-05T20:25:37+00:00",
+   "last_ok": "2026-12-05T20:40:39+00:00",
    "line_seen": {
     "0020fdfb45": 20778,
     "003e06c836": 20792,
@@ -19936,7 +19936,7 @@
     "37debebe5d": 20780,
     "37ef76c4ec": 20792,
     "386872a2fb": 20789,
-    "387140e31b": 20787,
+    "387140e31b": 20792,
     "390f9b594f": 20781,
     "39513e8637": 20779,
     "395c32ad62": 20786,
@@ -20786,7 +20786,7 @@
     },
     "https://jobs.bosch.com/en/job/REF283271J-fertigungsplaner-im-value-stream-actuators-and-systems-w-m-div": {
      "first_seen": "2026-11-25T11:25:17+00:00",
-     "last_seen": "2026-12-05T20:25:37+00:00",
+     "last_seen": "2026-12-05T20:40:39+00:00",
      "title": "Fertigungsplaner im Value Stream Actuators and Systems (w/m/div.)"
     },
     "https://jobs.bosch.com/en/job/REF287824Y-facharbeiter-mechatronik-oder-elektrik-w-m-div": {
@@ -20831,7 +20831,7 @@
     },
     "https://jobs.bosch.com/en/job/REF299988M-pflichtpraktikum-assistenz-werkleitung-organisationsentwicklung": {
      "first_seen": "2026-11-05T12:40:13+00:00",
-     "last_seen": "2026-12-05T20:25:37+00:00",
+     "last_seen": "2026-12-05T20:40:39+00:00",
      "title": "Pflichtpraktikum Assistenz Werkleitung & Organisationsentwicklung"
     },
     "https://jobs.bosch.com/en/job/REF299988M-pflichtpraktikum-people-culture-und-support-werkleitung": {
@@ -20846,7 +20846,7 @@
     },
     "https://jobs.bosch.com/en/job/REF300029G-pflichtpraktikum-hr-people-culture-personalentwicklung": {
      "first_seen": "2026-11-09T12:25:01+00:00",
-     "last_seen": "2026-12-05T20:25:37+00:00",
+     "last_seen": "2026-12-05T20:40:39+00:00",
      "title": "Pflichtpraktikum HR People & Culture - Personalentwicklung"
     },
     "https://jobs.bosch.com/en/job/REF300029G-pflichtpraktikum-personalabteilung-aus-und-weiterbildung": {
@@ -20861,27 +20861,27 @@
     },
     "https://jobs.bosch.com/en/job/REF300372M-fertigungsplaner-im-value-stream-actuators-and-systems-im-bereich-semicon-w-m-div": {
      "first_seen": "2026-11-25T11:25:17+00:00",
-     "last_seen": "2026-12-05T20:25:37+00:00",
+     "last_seen": "2026-12-05T20:40:39+00:00",
      "title": "Fertigungsplaner im Value Stream Actuators and Systems im Bereich Semicon (w/m/div.)"
     },
     "https://jobs.bosch.com/en/job/REF300603Z-pflichtpraktikum-facility-management": {
      "first_seen": "2026-11-10T15:26:22+00:00",
-     "last_seen": "2026-12-05T20:25:37+00:00",
+     "last_seen": "2026-12-05T20:40:39+00:00",
      "title": "Pflichtpraktikum Facility Management"
     },
     "https://jobs.bosch.com/en/job/REF300958K-facharbeiter-im-bereich-stahleinlagen-schleifen-w-m-div": {
      "first_seen": "2026-11-16T15:25:41+00:00",
-     "last_seen": "2026-12-05T20:25:37+00:00",
+     "last_seen": "2026-12-05T20:40:39+00:00",
      "title": "Facharbeiter im Bereich Stahleinlagen Schleifen (w/m/div.)"
     },
     "https://jobs.bosch.com/en/job/REF301251R-maschinenbediener-adjustage-w-m-div-befristet": {
      "first_seen": "2026-11-19T08:32:55+00:00",
-     "last_seen": "2026-12-05T20:25:37+00:00",
+     "last_seen": "2026-12-05T20:40:39+00:00",
      "title": "Maschinenbediener Adjustage (w/m/div.) - befristet"
     },
     "https://jobs.bosch.com/en/job/REF302359H-pflichtpraktikum-im-werblichen-marketing": {
      "first_seen": "2026-12-02T14:29:46+00:00",
-     "last_seen": "2026-12-05T20:25:37+00:00",
+     "last_seen": "2026-12-05T20:40:39+00:00",
      "title": "Pflichtpraktikum im werblichen Marketing"
     }
    },
@@ -20892,7 +20892,7 @@
   "https://jobs.bosch.com/en/?country=de&location=Stuttgart%20-%20Weilimdorf": {
    "fails": 0,
    "last_error": null,
-   "last_ok": "2026-12-05T20:25:37+00:00",
+   "last_ok": "2026-12-05T20:40:39+00:00",
    "line_seen": {
     "0020fdfb45": 20778,
     "003e06c836": 20792,
@@ -21141,7 +21141,7 @@
     "37debebe5d": 20780,
     "37ef76c4ec": 20792,
     "386872a2fb": 20789,
-    "387140e31b": 20787,
+    "387140e31b": 20792,
     "390f9b594f": 20781,
     "39513e8637": 20779,
     "395c32ad62": 20786,
@@ -22019,17 +22019,17 @@
    "links": {
     "https://jobs.bosch.com/en/job/REF285208K-servicetechniker-m-w-d-gebaeudeautomation": {
      "first_seen": "2026-11-12T11:10:01+00:00",
-     "last_seen": "2026-12-05T20:25:37+00:00",
+     "last_seen": "2026-12-05T20:40:39+00:00",
      "title": "Servicetechniker (m/w/d) Gebäudeautomation"
     },
     "https://jobs.bosch.com/en/job/REF286582T-techniker-in-der-region-rastatt-w-m-div": {
      "first_seen": "2026-11-04T23:21:22+00:00",
-     "last_seen": "2026-12-05T20:25:37+00:00",
+     "last_seen": "2026-12-05T20:40:39+00:00",
      "title": "Techniker in der Region Rastatt (w/m/div.)"
     },
     "https://jobs.bosch.com/en/job/REF290982D-vertriebsmitarbeiter-innendienst-m-w-d": {
      "first_seen": "2026-11-04T23:21:22+00:00",
-     "last_seen": "2026-12-05T20:25:37+00:00",
+     "last_seen": "2026-12-05T20:40:39+00:00",
      "title": "Vertriebsmitarbeiter Innendienst (m/w/d)"
     },
     "https://jobs.bosch.com/en/job/REF293659N-solution-architect-w-m-div": {
@@ -22039,17 +22039,17 @@
     },
     "https://jobs.bosch.com/en/job/REF294466Y-enterprise-architect-w-m-div": {
      "first_seen": "2026-11-04T23:21:22+00:00",
-     "last_seen": "2026-12-05T20:25:37+00:00",
+     "last_seen": "2026-12-05T20:40:39+00:00",
      "title": "Enterprise Architect (w/m/div.)"
     },
     "https://jobs.bosch.com/en/job/REF297632F-servicetechniker-m-w-d-gebaeudeautomation": {
      "first_seen": "2026-11-04T23:21:22+00:00",
-     "last_seen": "2026-12-05T20:25:37+00:00",
+     "last_seen": "2026-12-05T20:40:39+00:00",
      "title": "Servicetechniker (m/w/d) Gebäudeautomation"
     },
     "https://jobs.bosch.com/en/job/REF298431E-pflichtpraktikum-im-technischen-vertrieb": {
      "first_seen": "2026-11-04T23:21:22+00:00",
-     "last_seen": "2026-12-05T20:25:37+00:00",
+     "last_seen": "2026-12-05T20:40:39+00:00",
      "title": "Pflichtpraktikum im technischen Vertrieb"
     },
     "https://jobs.bosch.com/en/job/REF299437R-techniker-meister-ingenieur-w-m-div-fuer-gebaeudeautomation": {
@@ -22064,7 +22064,7 @@
     },
     "https://jobs.bosch.com/en/job/REF300772M-praktikum-im-strategischen-einkauf": {
      "first_seen": "2026-11-12T12:39:55+00:00",
-     "last_seen": "2026-12-05T20:25:37+00:00",
+     "last_seen": "2026-12-05T20:40:39+00:00",
      "title": "Praktikum im Strategischen Einkauf"
     },
     "https://jobs.bosch.com/en/job/REF300851H-werkstudent-im-bereich-service-marketing-w-m-div": {
@@ -22080,7 +22080,7 @@
   "https://jobs.bosch.com/en/?country=de&location=Ulm": {
    "fails": 0,
    "last_error": null,
-   "last_ok": "2026-12-05T20:25:37+00:00",
+   "last_ok": "2026-12-05T20:40:39+00:00",
    "line_seen": {
     "0020fdfb45": 20778,
     "003e06c836": 20792,
@@ -22314,7 +22314,7 @@
     "37debebe5d": 20780,
     "37ef76c4ec": 20792,
     "386872a2fb": 20789,
-    "387140e31b": 20787,
+    "387140e31b": 20792,
     "38c705d4f1": 20792,
     "390f9b594f": 20781,
     "39513e8637": 20779,
@@ -23156,7 +23156,7 @@
    "links": {
     "https://jobs.bosch.com/en/job/REF267485P-elektroniker-elektriker-mit-schwachstromkenntnissen-gebiet-biberach-an-der-riss-w-m-div": {
      "first_seen": "2026-11-04T23:21:22+00:00",
-     "last_seen": "2026-12-05T20:25:37+00:00",
+     "last_seen": "2026-12-05T20:40:39+00:00",
      "title": "Elektroniker / Elektriker mit Schwachstromkenntnissen - Gebiet Biberach an der Riß (w/m/div.)"
     },
     "https://jobs.bosch.com/en/job/REF282480N-process-designer-produce-to-supply-w-m-div": {
@@ -23171,7 +23171,7 @@
     },
     "https://jobs.bosch.com/en/job/REF287979A-technischer-berater-heizungstechnik-shk-fuer-die-buderus-niederlassung-neu-ulm-w-m-div": {
      "first_seen": "2026-12-03T11:25:58+00:00",
-     "last_seen": "2026-12-05T20:25:37+00:00",
+     "last_seen": "2026-12-05T20:40:39+00:00",
      "title": "Technischer Berater Heizungstechnik / SHK für die Buderus Niederlassung Neu-Ulm (w/m/div.)"
     },
     "https://jobs.bosch.com/en/job/REF287979A-technischer-systemberater-w-m-div": {
@@ -23211,7 +23211,7 @@
     },
     "https://jobs.bosch.com/en/job/REF300323N-kundendiensttechniker-raum-landkreis-unterallgaeu-memmingen-w-m-div": {
      "first_seen": "2026-11-06T12:24:58+00:00",
-     "last_seen": "2026-12-05T20:25:37+00:00",
+     "last_seen": "2026-12-05T20:40:39+00:00",
      "title": "Kundendiensttechniker Raum Landkreis Unterallgäu / Memmingen (w/m/div.)"
     },
     "https://jobs.bosch.com/en/job/REF301522G-internship-in-development-of-an-ai-based-competitive-database-and-product-matching-tool": {
@@ -23221,12 +23221,12 @@
     },
     "https://jobs.bosch.com/en/job/REF302199R-promotion-physics-informed-ai-for-hydraulic-systems-in-operation": {
      "first_seen": "2026-12-01T17:25:34+00:00",
-     "last_seen": "2026-12-05T20:25:37+00:00",
+     "last_seen": "2026-12-05T20:40:39+00:00",
      "title": "Promotion - Physics-Informed AI for Hydraulic Systems in Operation"
     },
     "https://jobs.bosch.com/en/job/REF302570Q-masterarbeit-innovationsmanagement-in-der-baumaschinenindustrie-trend-foresight-analyse-fuer-off-highway-antriebstechnik": {
      "first_seen": "2026-12-04T17:25:19+00:00",
-     "last_seen": "2026-12-05T20:25:37+00:00",
+     "last_seen": "2026-12-05T20:40:39+00:00",
      "title": "Masterarbeit Innovationsmanagement in der Baumaschinenindustrie - Trend- & Foresight-Analyse für Off- Highway-Antriebstechnik"
     }
    },
@@ -23237,7 +23237,7 @@
   "https://jobs.bosch.com/en/?country=de&location=Waltenhofen": {
    "fails": 0,
    "last_error": null,
-   "last_ok": "2026-12-05T20:25:37+00:00",
+   "last_ok": "2026-12-05T20:40:39+00:00",
    "line_seen": {
     "0020fdfb45": 20778,
     "003e06c836": 20792,
@@ -23465,7 +23465,7 @@
     "37debebe5d": 20780,
     "37ef76c4ec": 20792,
     "386872a2fb": 20789,
-    "387140e31b": 20787,
+    "387140e31b": 20792,
     "390f9b594f": 20781,
     "39513e8637": 20779,
     "395c32ad62": 20786,
@@ -24292,7 +24292,7 @@
    "links": {
     "https://jobs.bosch.com/en/job/REF290129Q-elektroniker-msr-techniker-m-w-d-gebaeudeautomation": {
      "first_seen": "2026-11-04T23:21:22+00:00",
-     "last_seen": "2026-12-05T20:25:37+00:00",
+     "last_seen": "2026-12-05T20:40:39+00:00",
      "title": "Elektroniker / MSR-Techniker (m/w/d) Gebäudeautomation"
     },
     "https://jobs.bosch.com/en/job/REF297841F-elektrotechniker-elektromeister-konstruktion-m-w-d": {
@@ -24302,7 +24302,7 @@
     },
     "https://jobs.bosch.com/en/job/REF300717J-elektrokonstrukteur-elektrotechniker-w-m-div": {
      "first_seen": "2026-11-11T18:25:10+00:00",
-     "last_seen": "2026-12-05T20:25:37+00:00",
+     "last_seen": "2026-12-05T20:40:39+00:00",
      "title": "Elektrokonstrukteur/ Elektrotechniker (w/m/div.)"
     },
     "https://jobs.bosch.com/en/job/REF301393Z-controller-m-w-d": {
@@ -24312,12 +24312,12 @@
     },
     "https://jobs.bosch.com/en/job/REF301393Z-controller-w-m-div-befristet-24-monate": {
      "first_seen": "2026-11-26T00:55:33+00:00",
-     "last_seen": "2026-12-05T20:25:37+00:00",
+     "last_seen": "2026-12-05T20:40:39+00:00",
      "title": "Controller (w/m/div.) befristet 24 Monate"
     },
     "https://jobs.bosch.com/en/job/REF301603U-werkstudent-agentic-ai-microsoft-copilot-studio-w-m-div": {
      "first_seen": "2026-11-23T11:18:23+00:00",
-     "last_seen": "2026-12-05T20:25:37+00:00",
+     "last_seen": "2026-12-05T20:40:39+00:00",
      "title": "Werkstudent Agentic AI & Microsoft Copilot Studio (w/m/div.)"
     }
    },
@@ -24326,8 +24326,8 @@
    "needs_js": true
   },
   "https://jobs.fraunhofer.de/search/?q=&locationsearch=Alzenau&sortColumn=referencedate&sortDirection=desc": {
-   "fails": 0,
-   "last_error": null,
+   "fails": 1,
+   "last_error": "browser: TimeoutError: Page.goto: Timeout 60000ms exceeded.",
    "last_ok": "2026-12-05T20:25:37+00:00",
    "line_seen": {
     "05381ac8af": 20792,
@@ -24407,8 +24407,8 @@
    "needs_js": true
   },
   "https://jobs.fraunhofer.de/search/?q=&locationsearch=Stuttgart&sortColumn=referencedate&sortDirection=desc": {
-   "fails": 0,
-   "last_error": null,
+   "fails": 1,
+   "last_error": "browser: TimeoutError: Page.goto: Timeout 60000ms exceeded.",
    "last_ok": "2026-12-05T20:25:37+00:00",
    "line_seen": {
     "04ea6d3abf": 20792,
@@ -24942,8 +24942,8 @@
    "needs_js": true
   },
   "https://jobs.fraunhofer.de/search/?q=&locationsearch=W%C3%BCrzburg&sortColumn=referencedate&sortDirection=desc": {
-   "fails": 0,
-   "last_error": null,
+   "fails": 1,
+   "last_error": "browser: TimeoutError: Page.goto: Timeout 60000ms exceeded.",
    "last_ok": "2026-12-05T20:25:37+00:00",
    "line_seen": {
     "05381ac8af": 20792,
@@ -25046,7 +25046,7 @@
   "https://jobs.infineon.com/careers?domain=infineon.com&location=Erlangen%2C%20Germany&sort_by=timestamp": {
    "fails": 0,
    "last_error": null,
-   "last_ok": "2026-12-05T20:25:37+00:00",
+   "last_ok": "2026-12-05T20:40:39+00:00",
    "line_seen": {
     "0016faa3d1": 20791,
     "00de5efe7c": 20792,
@@ -25244,7 +25244,7 @@
   "https://jobs.infineon.com/careers?domain=infineon.com&location=Neubiberg%2C%20Germany&sort_by=timestamp": {
    "fails": 0,
    "last_error": null,
-   "last_ok": "2026-12-05T20:25:37+00:00",
+   "last_ok": "2026-12-05T20:40:39+00:00",
    "line_seen": {
     "000aed5891": 20787,
     "0016faa3d1": 20791,
@@ -30214,7 +30214,7 @@
     },
     "https://jobs.infineon.com/careers/job/563808972359408?domain=infineon.com": {
      "first_seen": "2026-11-30T09:55:38+00:00",
-     "last_seen": "2026-12-05T20:25:37+00:00",
+     "last_seen": "2026-12-05T20:40:39+00:00",
      "title": "Lead Principal Engineer SoC Hardware Architect (f/m/div) München HRC1882873 Hybrid"
     },
     "https://jobs.infineon.com/careers/job/563808972359672?domain=infineon.com": {
@@ -30284,7 +30284,7 @@
     },
     "https://jobs.infineon.com/careers/job/563808972370014?domain=infineon.com": {
      "first_seen": "2026-11-19T13:56:56+00:00",
-     "last_seen": "2026-12-05T20:25:37+00:00",
+     "last_seen": "2026-12-05T20:40:39+00:00",
      "title": "Principal Engineer Technical Marketing Solid State Transformer (SST) (f/m/div) Munich + 1 more HRC1881844 Hybrid"
     },
     "https://jobs.infineon.com/careers/job/563808972370460?domain=infineon.com": {
@@ -30524,7 +30524,7 @@
     },
     "https://jobs.infineon.com/careers/job/563808972413993?domain=infineon.com": {
      "first_seen": "2026-11-24T11:25:22+00:00",
-     "last_seen": "2026-12-05T20:25:37+00:00",
+     "last_seen": "2026-12-05T20:40:39+00:00",
      "title": "Werkstudent - R&D Interne Kommunikation (w/m/div) Munich, Deutschland HRC1899776_1 Hybrid"
     },
     "https://jobs.infineon.com/careers/job/563808972414574?domain=infineon.com": {
@@ -30639,7 +30639,7 @@
     },
     "https://jobs.infineon.com/careers/job/563808972434636?domain=infineon.com": {
      "first_seen": "2026-12-02T16:25:44+00:00",
-     "last_seen": "2026-12-05T20:25:37+00:00",
+     "last_seen": "2026-12-05T20:40:39+00:00",
      "title": "Working Student - Automation and AI Engineering for Support Workflows (f/m/div) München HRC1908617"
     },
     "https://jobs.infineon.com/careers/job/563808972446712?domain=infineon.com": {
@@ -30649,12 +30649,12 @@
     },
     "https://jobs.infineon.com/careers/job/563808972447235?domain=infineon.com": {
      "first_seen": "2026-12-04T12:25:39+00:00",
-     "last_seen": "2026-12-05T20:25:37+00:00",
+     "last_seen": "2026-12-05T20:40:39+00:00",
      "title": "Working Student – AI & Software at Sales, Marketing and Distribution (f/m/div) München HRC1909838"
     },
     "https://jobs.infineon.com/careers/job/563808972447238?domain=infineon.com": {
      "first_seen": "2026-12-04T08:55:16+00:00",
-     "last_seen": "2026-12-05T20:25:37+00:00",
+     "last_seen": "2026-12-05T20:40:39+00:00",
      "title": "Principal Engineer System Architecture (f/m/div) München HRC1905499 Hybrid"
     },
     "https://jobs.infineon.com/careers/job/563808972450032?domain=infineon.com": {
@@ -30664,7 +30664,7 @@
     },
     "https://jobs.infineon.com/careers/job/563808972452967?domain=infineon.com": {
      "first_seen": "2026-12-02T13:14:47+00:00",
-     "last_seen": "2026-12-05T20:25:37+00:00",
+     "last_seen": "2026-12-05T20:40:39+00:00",
      "title": "Doctoral Thesis - Superconducting Qubits (f/m/div) München, Deutschland HRC1912025 Hybrid"
     },
     "https://jobs.infineon.com/careers/job/563808972458169?domain=infineon.com": {
@@ -30674,17 +30674,17 @@
     },
     "https://jobs.infineon.com/careers/job/563808972465761?domain=infineon.com": {
      "first_seen": "2026-12-03T09:40:36+00:00",
-     "last_seen": "2026-12-05T20:25:37+00:00",
+     "last_seen": "2026-12-05T20:40:39+00:00",
      "title": "Werkstudent/Praktikum - Personalmanagement - HR Business Partner (w/m/div) München HRC1915187"
     },
     "https://jobs.infineon.com/careers/job/563808972467894?domain=infineon.com": {
      "first_seen": "2026-12-03T08:54:59+00:00",
-     "last_seen": "2026-12-05T20:25:37+00:00",
+     "last_seen": "2026-12-05T20:40:39+00:00",
      "title": "Praktikum - Business Operations & China Market Support (w/m/div) München HRC1916102 Hybrid"
     },
     "https://jobs.infineon.com/careers/job/563808972469151?domain=infineon.com": {
      "first_seen": "2026-12-04T15:25:10+00:00",
-     "last_seen": "2026-12-05T20:25:37+00:00",
+     "last_seen": "2026-12-05T20:40:39+00:00",
      "title": "Lead Principal Engineer System Architecture (f/m/div) München HRC1916301 Hybrid"
     },
     "https://jobs.infineon.com/careers/job/563808972470529?domain=infineon.com": {
@@ -30694,12 +30694,12 @@
     },
     "https://jobs.infineon.com/careers/job/563808972474840?domain=infineon.com": {
      "first_seen": "2026-12-03T12:25:11+00:00",
-     "last_seen": "2026-12-05T20:25:37+00:00",
+     "last_seen": "2026-12-05T20:40:39+00:00",
      "title": "Werkstudent - AI & Digitalisierung im Technical Marketing (w/m/div) München HRC1918183 Hybrid"
     },
     "https://jobs.infineon.com/careers/job/563808972488970?domain=infineon.com": {
      "first_seen": "2026-12-04T12:25:39+00:00",
-     "last_seen": "2026-12-05T20:25:37+00:00",
+     "last_seen": "2026-12-05T20:40:39+00:00",
      "title": "Working Student - Digitalization & Project Management Support (f/m/div) München HRC1921553 Hybrid"
     }
    },
@@ -30708,8 +30708,8 @@
    "needs_js": true
   },
   "https://jobs.schaeffler.com/search/?q=&optionsFacetsDD_country=DE&sortColumn=referencedate&sortDirection=desc&locale=en_US": {
-   "fails": 0,
-   "last_error": null,
+   "fails": 1,
+   "last_error": "browser: TimeoutError: Page.goto: Timeout 60000ms exceeded.",
    "last_ok": "2026-12-05T20:25:37+00:00",
    "line_seen": {
     "0037451b66": 20792,
@@ -32149,7 +32149,7 @@
    "needs_js": true
   },
   "https://jobs.siemens.com/en_US/externaljobs/SearchJobs/?42386=%5B812132%5D&42386_format=17546&42387=%5B814103%2C813141%5D&42387_format=17547&listFilterMode=1&folderRecordsPerPage=6&folderOffset=0": {
-   "fails": 321,
+   "fails": 322,
    "last_error": "browser: page nearly empty (231 chars) - blocked or not loaded - site sent: title=\"Request not processed\" text=\"Request not processed We could not process your request Please try again later.\"",
    "last_ok": "2026-12-02T14:12:08+00:00",
    "line_seen": {
@@ -33579,7 +33579,7 @@
    "needs_js": true
   },
   "https://nxp.wd3.myworkdayjobs.com/careers?locations=3db468d56aa610d69085a48b83d7492d&locations=9dc186eddedc100107f45a24b8b80000&locations=3d89207c42c910013c5af48361630000&locations=d91f6c4e051c10009f0703955b220000": {
-   "fails": 2792,
+   "fails": 2793,
    "last_error": "no job links found this time (page may not have loaded)",
    "last_ok": "2026-11-07T17:09:30+00:00",
    "line_seen": {
@@ -33823,7 +33823,7 @@
   "https://wd5.myworkdaysite.com/recruiting/microchiphr/External?locations=df8f2155125a013c9ccd35851001a729&locations=cbdaac00f38f01cf6bcc01b18535ba37&locations=cbdaac00f38f0153faa86cb185350a38&locations=cbdaac00f38f0179aafd07b18535bf37&locations=cbdaac00f38f0150518656b18535fb37&locations=be502edcef7701b90abc7ead966ecf1d": {
    "fails": 0,
    "last_error": null,
-   "last_ok": "2026-12-05T20:25:37+00:00",
+   "last_ok": "2026-12-05T20:40:39+00:00",
    "line_seen": {
     "00ba19717c": 20792,
     "0129e23ab6": 20789,
@@ -33952,57 +33952,57 @@
     },
     "https://wd5.myworkdaysite.com/de-DE/recruiting/microchiphr/External/job/Germany---Garching---30-Parkring/Business-Development-Manager_R1170-26?locations=df8f2155125a013c9ccd35851001a729&locations=cbdaac00f38f01cf6bcc01b18535ba37&locations=cbdaac00f38f0153faa86cb185350a38&locations=cbdaac00f38f0179aafd07b18535bf37&locations=cbdaac00f38f0150518656b18535fb37&locations=be502edcef7701b90abc7ead966ecf1d": {
      "first_seen": "2026-11-04T23:21:22+00:00",
-     "last_seen": "2026-12-05T20:25:37+00:00",
+     "last_seen": "2026-12-05T20:40:39+00:00",
      "title": "Business Development Manager"
     },
     "https://wd5.myworkdaysite.com/de-DE/recruiting/microchiphr/External/job/Germany---Heilbronn-MCHP/Engineer-I---AMS-Verification-Engineer_R4704-26?locations=df8f2155125a013c9ccd35851001a729&locations=cbdaac00f38f01cf6bcc01b18535ba37&locations=cbdaac00f38f0153faa86cb185350a38&locations=cbdaac00f38f0179aafd07b18535bf37&locations=cbdaac00f38f0150518656b18535fb37&locations=be502edcef7701b90abc7ead966ecf1d": {
      "first_seen": "2026-12-01T12:40:27+00:00",
-     "last_seen": "2026-12-05T20:25:37+00:00",
+     "last_seen": "2026-12-05T20:40:39+00:00",
      "title": "Engineer I - AMS Verification Engineer"
     },
     "https://wd5.myworkdaysite.com/de-DE/recruiting/microchiphr/External/job/Germany---Heilbronn-MCHP/Principal-Com-Sys-Design-Engineer_R3848-26?locations=df8f2155125a013c9ccd35851001a729&locations=cbdaac00f38f01cf6bcc01b18535ba37&locations=cbdaac00f38f0153faa86cb185350a38&locations=cbdaac00f38f0179aafd07b18535bf37&locations=cbdaac00f38f0150518656b18535fb37&locations=be502edcef7701b90abc7ead966ecf1d": {
      "first_seen": "2026-11-04T23:21:22+00:00",
-     "last_seen": "2026-12-05T20:25:37+00:00",
+     "last_seen": "2026-12-05T20:40:39+00:00",
      "title": "Principal Com-Sys Design Engineer"
     },
     "https://wd5.myworkdaysite.com/de-DE/recruiting/microchiphr/External/job/Germany---Heilbronn-MCHP/Principal-Engineer---Analog-Design_R2767-25-1?locations=df8f2155125a013c9ccd35851001a729&locations=cbdaac00f38f01cf6bcc01b18535ba37&locations=cbdaac00f38f0153faa86cb185350a38&locations=cbdaac00f38f0179aafd07b18535bf37&locations=cbdaac00f38f0150518656b18535fb37&locations=be502edcef7701b90abc7ead966ecf1d": {
      "first_seen": "2026-11-04T23:21:22+00:00",
-     "last_seen": "2026-12-05T20:25:37+00:00",
+     "last_seen": "2026-12-05T20:40:39+00:00",
      "title": "Principal Engineer - Analog Design"
     },
     "https://wd5.myworkdaysite.com/de-DE/recruiting/microchiphr/External/job/Germany---Heilbronn-MCHP/Principal-Engineer-Analog-Design-RF_R1831-26-1?locations=df8f2155125a013c9ccd35851001a729&locations=cbdaac00f38f01cf6bcc01b18535ba37&locations=cbdaac00f38f0153faa86cb185350a38&locations=cbdaac00f38f0179aafd07b18535bf37&locations=cbdaac00f38f0150518656b18535fb37&locations=be502edcef7701b90abc7ead966ecf1d": {
      "first_seen": "2026-11-04T23:21:22+00:00",
-     "last_seen": "2026-12-05T20:25:37+00:00",
+     "last_seen": "2026-12-05T20:40:39+00:00",
      "title": "Principal Engineer-Analog Design RF"
     },
     "https://wd5.myworkdaysite.com/de-DE/recruiting/microchiphr/External/job/Germany---Heilbronn-MCHP/Senior-Manager---Product-Marketing_R4371-26?locations=df8f2155125a013c9ccd35851001a729&locations=cbdaac00f38f01cf6bcc01b18535ba37&locations=cbdaac00f38f0153faa86cb185350a38&locations=cbdaac00f38f0179aafd07b18535bf37&locations=cbdaac00f38f0150518656b18535fb37&locations=be502edcef7701b90abc7ead966ecf1d": {
      "first_seen": "2026-11-04T23:21:22+00:00",
-     "last_seen": "2026-12-05T20:25:37+00:00",
+     "last_seen": "2026-12-05T20:40:39+00:00",
      "title": "Senior Manager - Product Marketing"
     },
     "https://wd5.myworkdaysite.com/de-DE/recruiting/microchiphr/External/job/Germany---Heilbronn-MCHP/Test-Engineer-I--NCG-_R4903-26?locations=df8f2155125a013c9ccd35851001a729&locations=cbdaac00f38f01cf6bcc01b18535ba37&locations=cbdaac00f38f0153faa86cb185350a38&locations=cbdaac00f38f0179aafd07b18535bf37&locations=cbdaac00f38f0150518656b18535fb37&locations=be502edcef7701b90abc7ead966ecf1d": {
      "first_seen": "2026-12-04T12:39:54+00:00",
-     "last_seen": "2026-12-05T20:25:37+00:00",
+     "last_seen": "2026-12-05T20:40:39+00:00",
      "title": "Test Engineer I (NCG)"
     },
     "https://wd5.myworkdaysite.com/de-DE/recruiting/microchiphr/External/job/Germany---Karlsruhe/Principal-Engineer-Applications--f-m-d-_R2701-26?locations=df8f2155125a013c9ccd35851001a729&locations=cbdaac00f38f01cf6bcc01b18535ba37&locations=cbdaac00f38f0153faa86cb185350a38&locations=cbdaac00f38f0179aafd07b18535bf37&locations=cbdaac00f38f0150518656b18535fb37&locations=be502edcef7701b90abc7ead966ecf1d": {
      "first_seen": "2026-11-04T23:21:22+00:00",
-     "last_seen": "2026-12-05T20:25:37+00:00",
+     "last_seen": "2026-12-05T20:40:39+00:00",
      "title": "Principal Engineer-Applications (f/m/d)"
     },
     "https://wd5.myworkdaysite.com/de-DE/recruiting/microchiphr/External/job/Germany---Karlsruhe/Senior-Applications-Engineer-II---Physical-Layer--m-f-d-_R2170-26?locations=df8f2155125a013c9ccd35851001a729&locations=cbdaac00f38f01cf6bcc01b18535ba37&locations=cbdaac00f38f0153faa86cb185350a38&locations=cbdaac00f38f0179aafd07b18535bf37&locations=cbdaac00f38f0150518656b18535fb37&locations=be502edcef7701b90abc7ead966ecf1d": {
      "first_seen": "2026-11-04T23:21:22+00:00",
-     "last_seen": "2026-12-05T20:25:37+00:00",
+     "last_seen": "2026-12-05T20:40:39+00:00",
      "title": "Senior Applications Engineer II – Physical Layer (m/f/d)"
     },
     "https://wd5.myworkdaysite.com/de-DE/recruiting/microchiphr/External/job/Germany---Karlsruhe/Senior-Applications-Engineer-II---Physical-Layer--m-f-d-_R2171-26?locations=df8f2155125a013c9ccd35851001a729&locations=cbdaac00f38f01cf6bcc01b18535ba37&locations=cbdaac00f38f0153faa86cb185350a38&locations=cbdaac00f38f0179aafd07b18535bf37&locations=cbdaac00f38f0150518656b18535fb37&locations=be502edcef7701b90abc7ead966ecf1d": {
      "first_seen": "2026-11-04T23:21:22+00:00",
-     "last_seen": "2026-12-05T20:25:37+00:00",
+     "last_seen": "2026-12-05T20:40:39+00:00",
      "title": "Senior Applications Engineer II – Physical Layer (m/f/d)"
     },
     "https://wd5.myworkdaysite.com/de-DE/recruiting/microchiphr/External/job/Germany---Neckarbischofsheim-NBH/Finanzbuchhalter--m-w-d----Financial-Accountant--m-f-d-_R3032-26?locations=df8f2155125a013c9ccd35851001a729&locations=cbdaac00f38f01cf6bcc01b18535ba37&locations=cbdaac00f38f0153faa86cb185350a38&locations=cbdaac00f38f0179aafd07b18535bf37&locations=cbdaac00f38f0150518656b18535fb37&locations=be502edcef7701b90abc7ead966ecf1d": {
      "first_seen": "2026-11-04T23:21:22+00:00",
-     "last_seen": "2026-12-05T20:25:37+00:00",
+     "last_seen": "2026-12-05T20:40:39+00:00",
      "title": "Finanzbuchhalter (m/w/d) / Financial Accountant (m/f/d)"
     },
     "https://wd5.myworkdaysite.com/de-DE/recruiting/microchiphr/External/job/Germany---Neckarbischofsheim-NBH/Produktionsmitarbeiter--m-w-d----Production-Specialist--m-f-d-_R1401-26?locations=df8f2155125a013c9ccd35851001a729&locations=cbdaac00f38f01cf6bcc01b18535ba37&locations=cbdaac00f38f0153faa86cb185350a38&locations=cbdaac00f38f0179aafd07b18535bf37&locations=cbdaac00f38f0150518656b18535fb37&locations=be502edcef7701b90abc7ead966ecf1d": {
@@ -34012,27 +34012,27 @@
     },
     "https://wd5.myworkdaysite.com/de-DE/recruiting/microchiphr/External/job/Germany---Neckarbischofsheim-NBH/Produktionsmitarbeiter--m-w-d----Production-Specialist--m-f-d-_R1404-26?locations=df8f2155125a013c9ccd35851001a729&locations=cbdaac00f38f01cf6bcc01b18535ba37&locations=cbdaac00f38f0153faa86cb185350a38&locations=cbdaac00f38f0179aafd07b18535bf37&locations=cbdaac00f38f0150518656b18535fb37&locations=be502edcef7701b90abc7ead966ecf1d": {
      "first_seen": "2026-11-04T23:21:22+00:00",
-     "last_seen": "2026-12-05T20:25:37+00:00",
+     "last_seen": "2026-12-05T20:40:39+00:00",
      "title": "Produktionsmitarbeiter (m/w/d)"
     },
     "https://wd5.myworkdaysite.com/de-DE/recruiting/microchiphr/External/job/Germany---Neckarbischofsheim-NBH/Produktionsmitarbeiter--m-w-d----Production-Specialist--m-f-d-_R3835-26-1?locations=df8f2155125a013c9ccd35851001a729&locations=cbdaac00f38f01cf6bcc01b18535ba37&locations=cbdaac00f38f0153faa86cb185350a38&locations=cbdaac00f38f0179aafd07b18535bf37&locations=cbdaac00f38f0150518656b18535fb37&locations=be502edcef7701b90abc7ead966ecf1d": {
      "first_seen": "2026-11-12T09:39:36+00:00",
-     "last_seen": "2026-12-05T20:25:37+00:00",
+     "last_seen": "2026-12-05T20:40:39+00:00",
      "title": "Produktionsmitarbeiter (m/w/d) / Production Specialist (m/f/d)"
     },
     "https://wd5.myworkdaysite.com/de-DE/recruiting/microchiphr/External/job/Germany---Neckarbischofsheim-NBH/Produktionsmitarbeiter--m-w-d----Production-Specialist--m-f-d-_R4555-26?locations=df8f2155125a013c9ccd35851001a729&locations=cbdaac00f38f01cf6bcc01b18535ba37&locations=cbdaac00f38f0153faa86cb185350a38&locations=cbdaac00f38f0179aafd07b18535bf37&locations=cbdaac00f38f0150518656b18535fb37&locations=be502edcef7701b90abc7ead966ecf1d": {
      "first_seen": "2026-12-01T09:55:20+00:00",
-     "last_seen": "2026-12-05T20:25:37+00:00",
+     "last_seen": "2026-12-05T20:40:39+00:00",
      "title": "Produktionsmitarbeiter (m/w/d) / Production Specialist (m/f/d)"
     },
     "https://wd5.myworkdaysite.com/de-DE/recruiting/microchiphr/External/job/Germany---Neckarbischofsheim-NBH/Senior-Supply-Chain-Planner_R1400-26?locations=df8f2155125a013c9ccd35851001a729&locations=cbdaac00f38f01cf6bcc01b18535ba37&locations=cbdaac00f38f0153faa86cb185350a38&locations=cbdaac00f38f0179aafd07b18535bf37&locations=cbdaac00f38f0150518656b18535fb37&locations=be502edcef7701b90abc7ead966ecf1d": {
      "first_seen": "2026-11-04T23:21:22+00:00",
-     "last_seen": "2026-12-05T20:25:37+00:00",
+     "last_seen": "2026-12-05T20:40:39+00:00",
      "title": "Senior Specialist Supply Chain (m/w/d) / Senior Supply Chain Planner (m/f/d)"
     },
     "https://wd5.myworkdaysite.com/de-DE/recruiting/microchiphr/External/job/Germany---Neu-Ulm/Principal-Engineer---Design_R5113-26?locations=df8f2155125a013c9ccd35851001a729&locations=cbdaac00f38f01cf6bcc01b18535ba37&locations=cbdaac00f38f0153faa86cb185350a38&locations=cbdaac00f38f0179aafd07b18535bf37&locations=cbdaac00f38f0150518656b18535fb37&locations=be502edcef7701b90abc7ead966ecf1d": {
      "first_seen": "2026-12-02T13:14:47+00:00",
-     "last_seen": "2026-12-05T20:25:37+00:00",
+     "last_seen": "2026-12-05T20:40:39+00:00",
      "title": "Principal Engineer - Design"
     },
     "https://wd5.myworkdaysite.com/de-DE/recruiting/microchiphr/External/job/Munich-Garching/Client-Engagement-Manager---Distribbution_R1661-25?locations=df8f2155125a013c9ccd35851001a729&locations=cbdaac00f38f01cf6bcc01b18535ba37&locations=cbdaac00f38f0153faa86cb185350a38&locations=cbdaac00f38f0179aafd07b18535bf37&locations=cbdaac00f38f0150518656b18535fb37&locations=be502edcef7701b90abc7ead966ecf1d": {
@@ -34042,12 +34042,12 @@
     },
     "https://wd5.myworkdaysite.com/de-DE/recruiting/microchiphr/External/job/Munich-Garching/Senior-Client-Engagement-Manager_R4172-26?locations=df8f2155125a013c9ccd35851001a729&locations=cbdaac00f38f01cf6bcc01b18535ba37&locations=cbdaac00f38f0153faa86cb185350a38&locations=cbdaac00f38f0179aafd07b18535bf37&locations=cbdaac00f38f0150518656b18535fb37&locations=be502edcef7701b90abc7ead966ecf1d": {
      "first_seen": "2026-11-04T23:21:22+00:00",
-     "last_seen": "2026-12-05T20:25:37+00:00",
+     "last_seen": "2026-12-05T20:40:39+00:00",
      "title": "Senior Client Engagement Manager"
     },
     "https://wd5.myworkdaysite.com/de-DE/recruiting/microchiphr/External/job/United-Kingdom---Cambridge/Senior-Technical-Staff-Engineer---Architect--SoC-_R2548-26-1?locations=df8f2155125a013c9ccd35851001a729&locations=cbdaac00f38f01cf6bcc01b18535ba37&locations=cbdaac00f38f0153faa86cb185350a38&locations=cbdaac00f38f0179aafd07b18535bf37&locations=cbdaac00f38f0150518656b18535fb37&locations=be502edcef7701b90abc7ead966ecf1d": {
      "first_seen": "2026-11-04T23:21:22+00:00",
-     "last_seen": "2026-12-05T20:25:37+00:00",
+     "last_seen": "2026-12-05T20:40:39+00:00",
      "title": "Senior Technical Staff Engineer - Architect (SoC)"
     }
    },
@@ -34058,7 +34058,7 @@
   "https://www.google.com/about/careers/applications/jobs/results/?location=Munich%2C%20Germany&sort_by=date": {
    "fails": 0,
    "last_error": null,
-   "last_ok": "2026-12-05T20:25:37+00:00",
+   "last_ok": "2026-12-05T20:40:39+00:00",
    "line_seen": {
     "01dfa8b064": 20781,
     "02532ff54c": 20792,
@@ -34387,7 +34387,7 @@
     },
     "https://www.google.com/about/careers/applications/jobs/results/jobs/results/101168305019986630-industry-manager-retail-fixed-term-contract-english-german?location=Munich%2C+Germany&sort_by=date": {
      "first_seen": "2026-11-16T14:10:33+00:00",
-     "last_seen": "2026-12-05T20:25:37+00:00",
+     "last_seen": "2026-12-05T20:40:39+00:00",
      "title": "Learn more about Industry Manager, Retail (Fixed Term Contract) (English, German)"
     },
     "https://www.google.com/about/careers/applications/jobs/results/jobs/results/104709412408435398-senior-staff-software-engineer-android-automotive-os?location=Munich%2C+Germany&sort_by=date": {
@@ -34407,12 +34407,12 @@
     },
     "https://www.google.com/about/careers/applications/jobs/results/jobs/results/111285665542349510-research-scientist-phd-intern-2027?location=Munich%2C+Germany&sort_by=date": {
      "first_seen": "2026-11-04T23:21:22+00:00",
-     "last_seen": "2026-12-05T20:25:37+00:00",
+     "last_seen": "2026-12-05T20:40:39+00:00",
      "title": "Learn more about Research Scientist PhD Intern, 2027"
     },
     "https://www.google.com/about/careers/applications/jobs/results/jobs/results/113772054053823174-senior-customer-engineer-digital-natives?location=Munich%2C+Germany&sort_by=date": {
      "first_seen": "2026-11-11T11:55:04+00:00",
-     "last_seen": "2026-12-05T20:25:37+00:00",
+     "last_seen": "2026-12-05T20:40:39+00:00",
      "title": "Learn more about Senior Customer Engineer, Digital Natives"
     },
     "https://www.google.com/about/careers/applications/jobs/results/jobs/results/114800855487521478-senior-forward-deployed-engineer-generative-ai-google-cloud?location=Munich%2C+Germany&sort_by=date": {
@@ -34422,22 +34422,22 @@
     },
     "https://www.google.com/about/careers/applications/jobs/results/jobs/results/116974862706057926-software-engineer-proof-and-verification-engineer?location=Munich%2C+Germany&sort_by=date": {
      "first_seen": "2026-11-10T17:54:42+00:00",
-     "last_seen": "2026-12-05T20:25:37+00:00",
+     "last_seen": "2026-12-05T20:40:39+00:00",
      "title": "Learn more about Software Engineer, Proof and Verification Engineer"
     },
     "https://www.google.com/about/careers/applications/jobs/results/jobs/results/117991588839203526-youtube-account-executive-fixedterm-contract-german-english?location=Munich%2C+Germany&sort_by=date": {
      "first_seen": "2026-11-17T13:56:01+00:00",
-     "last_seen": "2026-12-05T20:25:37+00:00",
+     "last_seen": "2026-12-05T20:40:39+00:00",
      "title": "Learn more about YouTube Account Executive (Fixed-Term Contract) (German, English)"
     },
     "https://www.google.com/about/careers/applications/jobs/results/jobs/results/118678245661909702-territory-manager-startups-google-cloud?location=Munich%2C+Germany&sort_by=date": {
      "first_seen": "2026-12-04T13:55:04+00:00",
-     "last_seen": "2026-12-05T20:25:37+00:00",
+     "last_seen": "2026-12-05T20:40:39+00:00",
      "title": "Learn more about Territory Manager, Startups, Google Cloud"
     },
     "https://www.google.com/about/careers/applications/jobs/results/jobs/results/119758086339470022-senior-customer-engineer-platform-mobility-dach-english-german?location=Munich%2C+Germany&sort_by=date": {
      "first_seen": "2026-11-30T13:56:05+00:00",
-     "last_seen": "2026-12-05T20:25:37+00:00",
+     "last_seen": "2026-12-05T20:40:39+00:00",
      "title": "Learn more about Senior Customer Engineer, Platform, Mobility, DACH (English, German)"
     },
     "https://www.google.com/about/careers/applications/jobs/results/jobs/results/122410815981527750-strategic-partner-development-manager-dsbo-fixed-term-contract-english-german?location=Munich%2C+Germany&sort_by=date": {
@@ -34447,7 +34447,7 @@
     },
     "https://www.google.com/about/careers/applications/jobs/results/jobs/results/124361935872238278-data-cloud-sales-specialist-dach?location=Munich%2C+Germany&sort_by=date": {
      "first_seen": "2026-11-17T23:14:03+00:00",
-     "last_seen": "2026-12-05T20:25:37+00:00",
+     "last_seen": "2026-12-05T20:40:39+00:00",
      "title": "Learn more about Data Cloud Sales Specialist, DACH"
     },
     "https://www.google.com/about/careers/applications/jobs/results/jobs/results/125348182769967814-senior-staff-software-engineer-full-stack-codeai?location=Munich%2C+Germany&sort_by=date": {
@@ -34457,7 +34457,7 @@
     },
     "https://www.google.com/about/careers/applications/jobs/results/jobs/results/125683950428267206-customer-engineer-regulated-industries-dach-german?location=Munich%2C+Germany&sort_by=date": {
      "first_seen": "2026-11-06T07:33:46+00:00",
-     "last_seen": "2026-12-05T20:25:37+00:00",
+     "last_seen": "2026-12-05T20:40:39+00:00",
      "title": "Learn more about Customer Engineer, Regulated Industries, DACH (German)"
     },
     "https://www.google.com/about/careers/applications/jobs/results/jobs/results/127607286443975366-deployment-engineer-gdc-air-gapped-google-cloud-public-sector?location=Munich%2C+Germany&sort_by=date": {
@@ -34487,7 +34487,7 @@
     },
     "https://www.google.com/about/careers/applications/jobs/results/jobs/results/136074306319721158-customer-engineer-digital-natives?location=Munich%2C+Germany&sort_by=date": {
      "first_seen": "2026-12-04T13:10:35+00:00",
-     "last_seen": "2026-12-05T20:25:37+00:00",
+     "last_seen": "2026-12-05T20:40:39+00:00",
      "title": "Learn more about Customer Engineer, Digital Natives"
     },
     "https://www.google.com/about/careers/applications/jobs/results/jobs/results/136445532154274502-senior-security-engineer-security-research?location=Munich%2C+Germany&sort_by=date": {
@@ -34507,12 +34507,12 @@
     },
     "https://www.google.com/about/careers/applications/jobs/results/jobs/results/143244099506315974-isv-sales-specialist-google-cloud-german-english?location=Munich%2C+Germany&sort_by=date": {
      "first_seen": "2026-11-04T23:21:22+00:00",
-     "last_seen": "2026-12-05T20:25:37+00:00",
+     "last_seen": "2026-12-05T20:40:39+00:00",
      "title": "Learn more about ISV Sales Specialist, Google Cloud (German, English)"
     },
     "https://www.google.com/about/careers/applications/jobs/results/jobs/results/72456132160824006-solution-architect-capital-markets-and-exchanges-google-cloud?location=Munich%2C+Germany&sort_by=date": {
      "first_seen": "2026-11-04T23:21:22+00:00",
-     "last_seen": "2026-12-05T20:25:37+00:00",
+     "last_seen": "2026-12-05T20:40:39+00:00",
      "title": "Learn more about Solution Architect, Capital Markets and Exchanges, Google Cloud"
     },
     "https://www.google.com/about/careers/applications/jobs/results/jobs/results/75492331247018694-software-engineer-iii-information-security?location=Munich%2C+Germany&sort_by=date": {
@@ -34537,12 +34537,12 @@
     },
     "https://www.google.com/about/careers/applications/jobs/results/jobs/results/79578135783187142-senior-product-manager-google-design-platform?location=Munich%2C+Germany&sort_by=date": {
      "first_seen": "2026-11-11T10:45:51+00:00",
-     "last_seen": "2026-12-05T20:25:37+00:00",
+     "last_seen": "2026-12-05T20:40:39+00:00",
      "title": "Learn more about Senior Product Manager, Google Design Platform"
     },
     "https://www.google.com/about/careers/applications/jobs/results/jobs/results/81738571978810054-field-sales-representative-google-cloud?location=Munich%2C+Germany&sort_by=date": {
      "first_seen": "2026-12-02T22:10:29+00:00",
-     "last_seen": "2026-12-05T20:25:37+00:00",
+     "last_seen": "2026-12-05T20:40:39+00:00",
      "title": "Learn more about Field Sales Representative, Google Cloud"
     },
     "https://www.google.com/about/careers/applications/jobs/results/jobs/results/83860581102035654-principal-architect-telecommunications-emea?location=Munich%2C+Germany&sort_by=date": {
@@ -34552,17 +34552,17 @@
     },
     "https://www.google.com/about/careers/applications/jobs/results/jobs/results/83932103044932294-technical-safety-and-fire-engineering-lead?location=Munich%2C+Germany&sort_by=date": {
      "first_seen": "2026-11-19T13:56:57+00:00",
-     "last_seen": "2026-12-05T20:25:37+00:00",
+     "last_seen": "2026-12-05T20:40:39+00:00",
      "title": "Learn more about Technical Safety and Fire Engineering Lead"
     },
     "https://www.google.com/about/careers/applications/jobs/results/jobs/results/85821055431516870-customer-engineer-platform-mobility-dach-english-german?location=Munich%2C+Germany&sort_by=date": {
      "first_seen": "2026-11-23T13:09:52+00:00",
-     "last_seen": "2026-12-05T20:25:37+00:00",
+     "last_seen": "2026-12-05T20:40:39+00:00",
      "title": "Learn more about Customer Engineer, Platform, Mobility, DACH (English, German)"
     },
     "https://www.google.com/about/careers/applications/jobs/results/jobs/results/86585993670337222-security-sales-specialist-iii-financial-services-google-cloud?location=Munich%2C+Germany&sort_by=date": {
      "first_seen": "2026-11-30T09:47:07+00:00",
-     "last_seen": "2026-12-05T20:25:37+00:00",
+     "last_seen": "2026-12-05T20:40:39+00:00",
      "title": "Learn more about Security Sales Specialist III, Financial Services, Google Cloud"
     },
     "https://www.google.com/about/careers/applications/jobs/results/jobs/results/86601143093732038-software-engineering-manager-securityprivacy?location=Munich%2C+Germany&sort_by=date": {
@@ -34572,7 +34572,7 @@
     },
     "https://www.google.com/about/careers/applications/jobs/results/jobs/results/86733690079453894-student-researcher-2027?location=Munich%2C+Germany&sort_by=date": {
      "first_seen": "2026-11-30T09:10:13+00:00",
-     "last_seen": "2026-12-05T20:25:37+00:00",
+     "last_seen": "2026-12-05T20:40:39+00:00",
      "title": "Learn more about Student Researcher, 2027"
     },
     "https://www.google.com/about/careers/applications/jobs/results/jobs/results/87366923683013318-customer-engineer-digital-natives?location=Munich%2C+Germany&sort_by=date": {
@@ -34592,7 +34592,7 @@
     },
     "https://www.google.com/about/careers/applications/jobs/results/jobs/results/95108819129901766-senior-systems-development-engineer-google-distributed-cloud-airgapped?location=Munich%2C+Germany&sort_by=date": {
      "first_seen": "2026-11-26T13:10:33+00:00",
-     "last_seen": "2026-12-05T20:25:37+00:00",
+     "last_seen": "2026-12-05T20:40:39+00:00",
      "title": "Learn more about Senior Systems Development Engineer, Google Distributed Cloud Air-Gapped"
     },
     "https://www.google.com/about/careers/applications/jobs/results/jobs/results/96799335437476550-ai-innovation-engineer-google-cloud?location=Munich%2C+Germany&sort_by=date": {
@@ -34611,9 +34611,9 @@
    "needs_js": true
   },
   "https://www.ibm.com/careers/search?field_keyword_05[0]=Germany&sort=dcdate_desc": {
-   "fails": 1,
-   "last_error": "browser: page nearly empty (127 chars) - blocked or not loaded - site sent: title=\"Search jobs | IBM Careers\" text=\"Search jobs | IBM Careers Support What's new Overview Resolve product issues with self-service tools Community Share knowledge in a collaborative environment to unlock innovation Developer Access digital resources, code samples and code trials Documentation Understand, develop and deploy our product\"",
-   "last_ok": "2026-12-05T20:09:47+00:00",
+   "fails": 0,
+   "last_error": null,
+   "last_ok": "2026-12-05T20:40:39+00:00",
    "line_seen": {
     "00256df679": 20789,
     "0126ef3907": 20781,
@@ -34854,7 +34854,7 @@
     "8067364d44": 20792,
     "80e0e13f06": 20790,
     "80efc955d9": 20780,
-    "81804f534c": 20791,
+    "81804f534c": 20792,
     "8236c91ceb": 20788,
     "8291135bcd": 20791,
     "82c92fb221": 20792,
@@ -35084,7 +35084,7 @@
    "links": {
     "https://careers.ibm.com/en_US/careers/JobDetail?jobId=103465": {
      "first_seen": "2026-11-04T23:21:22+00:00",
-     "last_seen": "2026-12-05T20:09:47+00:00",
+     "last_seen": "2026-12-05T20:40:39+00:00",
      "title": "Cloud Duales Studium Bachelor@IBM: Informatik - Künstliche Intelligenz 2027 (f/m/x) Internship Ehningen, DE"
     },
     "https://careers.ibm.com/en_US/careers/JobDetail?jobId=103600": {
@@ -35094,12 +35094,12 @@
     },
     "https://careers.ibm.com/en_US/careers/JobDetail?jobId=106385": {
      "first_seen": "2026-11-04T23:21:22+00:00",
-     "last_seen": "2026-12-05T20:09:47+00:00",
+     "last_seen": "2026-12-05T20:40:39+00:00",
      "title": "Software Engineering SAP Architect (m/w/d) - Defense Professional Multiple Cities"
     },
     "https://careers.ibm.com/en_US/careers/JobDetail?jobId=116351": {
      "first_seen": "2026-11-30T08:40:15+00:00",
-     "last_seen": "2026-12-05T20:09:47+00:00",
+     "last_seen": "2026-12-05T20:40:39+00:00",
      "title": "Enterprise Operations Cross Communications Professional, DACH Professional Multiple Cities"
     },
     "https://careers.ibm.com/en_US/careers/JobDetail?jobId=118489": {
@@ -35109,7 +35109,7 @@
     },
     "https://careers.ibm.com/en_US/careers/JobDetail?jobId=126367": {
      "first_seen": "2026-11-04T23:21:22+00:00",
-     "last_seen": "2026-12-05T20:09:47+00:00",
+     "last_seen": "2026-12-05T20:40:39+00:00",
      "title": "Software Engineering Senior Software Engineer II - Confluent - FlinkSQL Professional Ehningen, DE"
     },
     "https://careers.ibm.com/en_US/careers/JobDetail?jobId=128882": {
@@ -35124,7 +35124,7 @@
     },
     "https://careers.ibm.com/en_US/careers/JobDetail?jobId=129289": {
      "first_seen": "2026-11-20T16:25:41+00:00",
-     "last_seen": "2026-12-05T20:09:47+00:00",
+     "last_seen": "2026-12-05T20:40:39+00:00",
      "title": "Infrastructure & Technology Hardware Development Engineer – Signal & Power Integrity (f/m/x) Entry Level Ehningen, DE"
     },
     "https://careers.ibm.com/en_US/careers/JobDetail?jobId=129586": {
@@ -35139,7 +35139,7 @@
     },
     "https://careers.ibm.com/en_US/careers/JobDetail?jobId=131514": {
      "first_seen": "2026-11-04T23:21:22+00:00",
-     "last_seen": "2026-12-05T20:09:47+00:00",
+     "last_seen": "2026-12-05T20:40:39+00:00",
      "title": "Software Engineering Confluent - Senior Software Engineer - Flink Autopilot Professional Ehningen, DE"
     },
     "https://careers.ibm.com/en_US/careers/JobDetail?jobId=132927": {
@@ -35184,12 +35184,12 @@
     },
     "https://careers.ibm.com/en_US/careers/JobDetail?jobId=135456": {
      "first_seen": "2026-11-04T23:21:22+00:00",
-     "last_seen": "2026-12-05T20:09:47+00:00",
+     "last_seen": "2026-12-05T20:40:39+00:00",
      "title": "Software Engineering Master@IBM Werkstudent - Software Developer (f/m/x) Internship Ehningen, DE"
     },
     "https://careers.ibm.com/en_US/careers/JobDetail?jobId=135502": {
      "first_seen": "2026-11-04T23:21:22+00:00",
-     "last_seen": "2026-12-05T20:09:47+00:00",
+     "last_seen": "2026-12-05T20:40:39+00:00",
      "title": "Software Engineering Internship - Software Developer (f/m/x) Internship Ehningen, DE"
     },
     "https://careers.ibm.com/en_US/careers/JobDetail?jobId=135860": {
@@ -35199,27 +35199,27 @@
     },
     "https://careers.ibm.com/en_US/careers/JobDetail?jobId=136291": {
      "first_seen": "2026-11-04T23:21:22+00:00",
-     "last_seen": "2026-12-05T20:09:47+00:00",
+     "last_seen": "2026-12-05T20:40:39+00:00",
      "title": "Infrastructure & Technology IBM Z Firmware Partition Infrastructure Developer (f/m/x) Entry Level Ehningen, DE"
     },
     "https://careers.ibm.com/en_US/careers/JobDetail?jobId=136920": {
      "first_seen": "2026-11-04T23:21:22+00:00",
-     "last_seen": "2026-12-05T20:09:47+00:00",
+     "last_seen": "2026-12-05T20:40:39+00:00",
      "title": "Infrastructure & Technology IBM Z Firmware Developer - Millicode (f/m/x) Entry Level Ehningen, DE"
     },
     "https://careers.ibm.com/en_US/careers/JobDetail?jobId=136929": {
      "first_seen": "2026-11-04T23:21:22+00:00",
-     "last_seen": "2026-12-05T20:09:47+00:00",
+     "last_seen": "2026-12-05T20:40:39+00:00",
      "title": "Infrastructure & Technology Senior AI Architect (m/w/d) Professional Multiple Cities"
     },
     "https://careers.ibm.com/en_US/careers/JobDetail?jobId=137001": {
      "first_seen": "2026-11-04T23:21:22+00:00",
-     "last_seen": "2026-12-05T20:09:47+00:00",
+     "last_seen": "2026-12-05T20:40:39+00:00",
      "title": "Infrastructure & Technology Software Engineer – Firmware Development (f/m/x) Entry Level Ehningen, DE"
     },
     "https://careers.ibm.com/en_US/careers/JobDetail?jobId=137019": {
      "first_seen": "2026-11-04T23:21:22+00:00",
-     "last_seen": "2026-12-05T20:09:47+00:00",
+     "last_seen": "2026-12-05T20:40:39+00:00",
      "title": "Cloud Praktikum – Firmware Development, Test Analytics & Firmware Tooling (f/m/x) Internship Ehningen, DE"
     },
     "https://careers.ibm.com/en_US/careers/JobDetail?jobId=137210": {
@@ -35229,7 +35229,7 @@
     },
     "https://careers.ibm.com/en_US/careers/JobDetail?jobId=137328": {
      "first_seen": "2026-11-04T23:21:22+00:00",
-     "last_seen": "2026-12-05T20:09:47+00:00",
+     "last_seen": "2026-12-05T20:40:39+00:00",
      "title": "Infrastructure & Technology IBM Z Firmware Delivery Software Engineer (f/m/x) Entry Level Ehningen, DE"
     },
     "https://careers.ibm.com/en_US/careers/JobDetail?jobId=137514": {
@@ -35239,7 +35239,7 @@
     },
     "https://careers.ibm.com/en_US/careers/JobDetail?jobId=137556": {
      "first_seen": "2026-11-09T11:40:35+00:00",
-     "last_seen": "2026-12-05T20:09:47+00:00",
+     "last_seen": "2026-12-05T20:40:39+00:00",
      "title": "Software Engineering Senior Software Engineer II - Flink Table API Professional Ehningen, DE"
     },
     "https://careers.ibm.com/en_US/careers/JobDetail?jobId=137654": {
@@ -35264,12 +35264,12 @@
     },
     "https://careers.ibm.com/en_US/careers/JobDetail?jobId=138790": {
      "first_seen": "2026-11-04T23:21:22+00:00",
-     "last_seen": "2026-12-05T20:09:47+00:00",
+     "last_seen": "2026-12-05T20:40:39+00:00",
      "title": "Cloud Master@IBM - Werkstudent Linux Kernel Developer (f/m/x) Internship Ehningen, DE"
     },
     "https://careers.ibm.com/en_US/careers/JobDetail?jobId=139090": {
      "first_seen": "2026-11-13T17:39:39+00:00",
-     "last_seen": "2026-12-05T20:09:47+00:00",
+     "last_seen": "2026-12-05T20:40:39+00:00",
      "title": "Infrastructure & Technology Software Engineer - Linux, KVM & OpenShift Virtualization (w/m/x) Entry Level Ehningen, DE"
     },
     "https://careers.ibm.com/en_US/careers/JobDetail?jobId=139192": {
@@ -35284,7 +35284,7 @@
     },
     "https://careers.ibm.com/en_US/careers/JobDetail?jobId=139640": {
      "first_seen": "2026-11-24T12:10:39+00:00",
-     "last_seen": "2026-12-05T20:09:47+00:00",
+     "last_seen": "2026-12-05T20:40:39+00:00",
      "title": "Infrastructure & Technology Developer for Linux Kernel AI Accelerator Driver (f/m/x) Entry Level Ehningen, DE"
     },
     "https://careers.ibm.com/en_US/careers/JobDetail?jobId=139778": {
@@ -35294,12 +35294,12 @@
     },
     "https://careers.ibm.com/en_US/careers/JobDetail?jobId=139801": {
      "first_seen": "2026-11-24T14:55:15+00:00",
-     "last_seen": "2026-12-05T20:09:47+00:00",
+     "last_seen": "2026-12-05T20:40:39+00:00",
      "title": "Cloud Masterthesis: AI-Driven Performance Analysis of Linux / KVM (f/m/x) Internship Ehningen, DE"
     },
     "https://careers.ibm.com/en_US/careers/JobDetail?jobId=140091": {
      "first_seen": "2026-11-30T14:55:33+00:00",
-     "last_seen": "2026-12-05T20:09:47+00:00",
+     "last_seen": "2026-12-05T20:40:39+00:00",
      "title": "Infrastructure & Technology Working Student – Software Dependency Management (f/m/x) Internship Ehningen, DE"
     },
     "https://careers.ibm.com/en_US/careers/JobDetail?jobId=140111": {
@@ -35309,7 +35309,7 @@
     },
     "https://careers.ibm.com/en_US/careers/JobDetail?jobId=140319": {
      "first_seen": "2026-11-20T16:10:51+00:00",
-     "last_seen": "2026-12-05T20:09:47+00:00",
+     "last_seen": "2026-12-05T20:40:39+00:00",
      "title": "Sales Staff Solutions Engineer (f/m/x) Professional Multiple Cities"
     },
     "https://careers.ibm.com/en_US/careers/JobDetail?jobId=141649": {
@@ -35339,42 +35339,42 @@
     },
     "https://careers.ibm.com/en_US/careers/JobDetail?jobId=142442": {
      "first_seen": "2026-11-13T15:09:59+00:00",
-     "last_seen": "2026-12-05T20:09:47+00:00",
+     "last_seen": "2026-12-05T20:40:39+00:00",
      "title": "Software Engineering Senior AI Architekt (m/w/d) für den Defense-Sektor Professional Multiple Cities"
     },
     "https://careers.ibm.com/en_US/careers/JobDetail?jobId=142595": {
      "first_seen": "2026-11-13T14:55:21+00:00",
-     "last_seen": "2026-12-05T20:09:47+00:00",
+     "last_seen": "2026-12-05T20:40:39+00:00",
      "title": "Software Engineering Senior Cloud Full Stack Developer (m/w/d) Professional Multiple Cities"
     },
     "https://careers.ibm.com/en_US/careers/JobDetail?jobId=142619": {
      "first_seen": "2026-11-13T14:55:21+00:00",
-     "last_seen": "2026-12-05T20:09:47+00:00",
+     "last_seen": "2026-12-05T20:40:39+00:00",
      "title": "Consulting Business Transformation Consultant (m/w/d) im Bereich Finance Professional Multiple Cities"
     },
     "https://careers.ibm.com/en_US/careers/JobDetail?jobId=142938": {
      "first_seen": "2026-11-13T14:55:21+00:00",
-     "last_seen": "2026-12-05T20:09:47+00:00",
+     "last_seen": "2026-12-05T20:40:39+00:00",
      "title": "Consulting Business Transformation Consultant (m/w/d) im Bereich Banking & Digital Euro Professional Multiple Cities"
     },
     "https://careers.ibm.com/en_US/careers/JobDetail?jobId=142945": {
      "first_seen": "2026-11-13T14:55:21+00:00",
-     "last_seen": "2026-12-05T20:09:47+00:00",
+     "last_seen": "2026-12-05T20:40:39+00:00",
      "title": "Software Engineering Senior AI Architect (m/w/d) Professional Multiple Cities"
     },
     "https://careers.ibm.com/en_US/careers/JobDetail?jobId=142963": {
      "first_seen": "2026-11-13T14:55:21+00:00",
-     "last_seen": "2026-12-05T20:09:47+00:00",
+     "last_seen": "2026-12-05T20:40:39+00:00",
      "title": "Software Engineering SAP Application Architect (m/w/d) Professional Multiple Cities"
     },
     "https://careers.ibm.com/en_US/careers/JobDetail?jobId=143338": {
      "first_seen": "2026-11-20T16:25:41+00:00",
-     "last_seen": "2026-12-05T20:09:47+00:00",
+     "last_seen": "2026-12-05T20:40:39+00:00",
      "title": "Infrastructure & Technology Application Architect - Application Modernization (m/w/d) Professional Multiple Cities"
     },
     "https://careers.ibm.com/en_US/careers/JobDetail?jobId=145268": {
      "first_seen": "2026-11-20T16:25:41+00:00",
-     "last_seen": "2026-12-05T20:09:47+00:00",
+     "last_seen": "2026-12-05T20:40:39+00:00",
      "title": "Consulting Quantum Safe Consultant (m/w/d) Professional Multiple Cities"
     },
     "https://careers.ibm.com/en_US/careers/JobDetail?jobId=145446": {
@@ -35394,7 +35394,7 @@
     },
     "https://careers.ibm.com/en_US/careers/JobDetail?jobId=146940": {
      "first_seen": "2026-12-03T11:55:29+00:00",
-     "last_seen": "2026-12-05T20:09:47+00:00",
+     "last_seen": "2026-12-05T20:40:39+00:00",
      "title": "Consulting SAP Security Consultant (m/w/d) Professional Multiple Cities"
     },
     "https://careers.ibm.com/en_US/careers/JobDetail?jobId=83936": {
