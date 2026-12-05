@@ -1,108 +1,11 @@
 {
- "alerts": 46,
+ "alerts": 0,
  "commands_set": true,
- "events": [
-  {
-   "at": "2026-12-04T23:39:53+00:00",
-   "kind": "possible",
-   "site": "Volkswagen Group – Audi",
-   "star": false,
-   "title": "Audi FAW NEV Co. - Engineer Digital Transformation, Fire Protection, Plant Security, Env. Protection, Occupational Safety, Planning and Maintenance",
-   "url": "https://careers.audi.com/desktop.html#/SEARCH/SIMPLE/"
-  },
-  {
-   "at": "2026-12-05T00:10:53+00:00",
-   "kind": "possible",
-   "site": "Bosch – Stuttgart - Weilimdorf",
-   "star": false,
-   "title": "Bosch Engineering GmbH",
-   "url": "https://jobs.bosch.com/en/?country=de&location=Stuttgart%20-%20Weilimdorf"
-  },
-  {
-   "at": "2026-12-05T00:10:53+00:00",
-   "kind": "possible",
-   "site": "Bosch – Stuttgart - Weilimdorf",
-   "star": false,
-   "title": "ITK Engineering",
-   "url": "https://jobs.bosch.com/en/?country=de&location=Stuttgart%20-%20Weilimdorf"
-  },
-  {
-   "at": "2026-12-05T01:08:49+00:00",
-   "kind": "new",
-   "site": "Mercedes-Benz – Stuttgart area",
-   "star": true,
-   "title": "Praktikant*in Softwareentwicklung zur CAD-basierten Fahrzeugabsicherung Mercedes-Benz Plant Sindelfingen, Sindelfingen Start from: 01.02.2027",
-   "url": "https://jobs.mercedes-benz.com/enUS/praktikantin-softwareentwicklung-zur-cad-basierten-fahrzeugabsicherung-250017-mer0004bg4"
-  },
-  {
-   "at": "2026-12-05T01:08:49+00:00",
-   "kind": "new",
-   "site": "Mercedes-Benz – Stuttgart area",
-   "star": true,
-   "title": "Praktikant*in Prototypenbau Mercedes-Benz Plant Sindelfingen, Sindelfingen Start from: 01.03.2027",
-   "url": "https://jobs.mercedes-benz.com/enUS/praktikantin-prototypenbau-250025-mer0004b92"
-  },
-  {
-   "at": "2026-12-05T02:10:04+00:00",
-   "kind": "possible",
-   "site": "Fraunhofer (central portal) – Stuttgart",
-   "star": true,
-   "title": "Studentische Hilfskraft im Bereich Transformation Bau",
-   "url": "https://jobs.fraunhofer.de/search/?q=&locationsearch=Stuttgart&sortColumn=referencedate&sortDirection=desc"
-  },
-  {
-   "at": "2026-12-05T02:10:04+00:00",
-   "kind": "possible",
-   "site": "Fraunhofer (central portal) – Stuttgart",
-   "star": true,
-   "title": "Masterarbeit - Semantisches Pointcloud Filtering und Matching für Long-Term SLAM",
-   "url": "https://jobs.fraunhofer.de/search/?q=&locationsearch=Stuttgart&sortColumn=referencedate&sortDirection=desc"
-  },
-  {
-   "at": "2026-12-05T08:10:37+00:00",
-   "kind": "possible",
-   "site": "Synopsys – Bavaria",
-   "star": true,
-   "title": "Experienced Analog Design Engineer",
-   "url": "https://careers.synopsys.com/location/bavaria-jobs/44408/2921044-2951839/3"
-  },
-  {
-   "at": "2026-12-05T08:10:37+00:00",
-   "kind": "possible",
-   "site": "Synopsys – Bavaria",
-   "star": true,
-   "title": "Analog Design, Architect – SI Modeling Engineer",
-   "url": "https://careers.synopsys.com/location/bavaria-jobs/44408/2921044-2951839/3"
-  },
-  {
-   "at": "2026-12-05T15:25:50+00:00",
-   "kind": "possible",
-   "site": "Infineon Technologies – Munich/Neubiberg (+Augsburg, 80 km radius)",
-   "star": false,
-   "title": "4. Senior Engineer",
-   "url": "https://jobs.infineon.com/careers?domain=infineon.com&location=Neubiberg%2C%20Germany&sort_by=timestamp"
-  },
-  {
-   "at": "2026-12-05T15:25:50+00:00",
-   "kind": "possible",
-   "site": "Infineon Technologies – Munich/Neubiberg (+Augsburg, 80 km radius)",
-   "star": false,
-   "title": "5. Lead Engineer",
-   "url": "https://jobs.infineon.com/careers?domain=infineon.com&location=Neubiberg%2C%20Germany&sort_by=timestamp"
-  },
-  {
-   "at": "2026-12-05T20:54:44+00:00",
-   "kind": "possible",
-   "site": "Synopsys – Bavaria",
-   "star": true,
-   "title": "Synopsys Internship",
-   "url": "https://careers.synopsys.com/location/bavaria-jobs/44408/2921044-2951839/3"
-  }
- ],
+ "events": [],
  "last_missing_parts": [],
- "last_run": "2026-12-05T22:45:57+00:00",
+ "last_run": "2026-12-05T22:58:02+00:00",
  "last_skipped": 0,
- "last_summary_for": "2026-12-04",
- "runs": 100,
+ "last_summary_for": "2026-12-05",
+ "runs": 0,
  "tg_offset": 297408924
 }
