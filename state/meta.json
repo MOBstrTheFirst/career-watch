@@ -1,5 +1,5 @@
 {
- "alerts": 2,
+ "alerts": 3,
  "commands_set": true,
  "events": [
   {
@@ -41,12 +41,28 @@
    "star": false,
    "title": "5 new text line(s), e.g. Innerhalb von 80 km",
    "url": "https://jobs.infineon.com/careers?domain=infineon.com&location=Erlangen%2C%20Germany&sort_by=timestamp"
+  },
+  {
+   "at": "2026-12-06T11:40:00+00:00",
+   "kind": "possible",
+   "site": "Siemens Healthineers – Bavaria",
+   "star": false,
+   "title": "Angular & C# developer (m/f/d)",
+   "url": "https://careers.siemens-healthineers.com/global/en/search-results?qstate=Bavaria"
+  },
+  {
+   "at": "2026-12-06T11:40:00+00:00",
+   "kind": "possible",
+   "site": "Siemens Healthineers – Bavaria",
+   "star": false,
+   "title": "Save Angular & C# developer (m/f/d)",
+   "url": "https://careers.siemens-healthineers.com/global/en/search-results?qstate=Bavaria"
   }
  ],
  "last_missing_parts": [],
- "last_run": "2026-12-06T11:26:39+00:00",
+ "last_run": "2026-12-06T11:44:27+00:00",
  "last_skipped": 0,
  "last_summary_for": "2026-12-05",
- "runs": 53,
+ "runs": 54,
  "tg_offset": 297408924
 }
