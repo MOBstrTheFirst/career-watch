@@ -1,5 +1,5 @@
 {
- "alerts": 37,
+ "alerts": 40,
  "commands_set": true,
  "events": [
   {
@@ -433,12 +433,36 @@
    "star": false,
    "title": "ICT Engineer- PKI Security",
    "url": "https://jobs.ericsson.com/careers?location=Germany&sort_by=timestamp"
+  },
+  {
+   "at": "2026-12-07T11:23:56+00:00",
+   "kind": "new",
+   "site": "Apple – Munich",
+   "star": false,
+   "title": "PMU Design Verification Engineer (m/f/d)",
+   "url": "https://jobs.apple.com/en-us/details/200695788-1731/pmu-design-verification-engineer-m-f-d?team=HRDWR"
+  },
+  {
+   "at": "2026-12-07T11:25:43+00:00",
+   "kind": "new",
+   "site": "Fraunhofer (central portal) – Karlsruhe",
+   "star": true,
+   "title": "Studentische Hilfskraft im Bereich Entwicklung LLM-basierter Anwendungen für digitale Zwillinge",
+   "url": "https://jobs.fraunhofer.de/job/Karlsruhe-Studentische-Hilfskraft-im-Bereich-Entwicklung-LLM-basierter-Anwendungen-f%C3%BCr-digitale-Zwillinge-76131/1463823933"
+  },
+  {
+   "at": "2026-12-07T11:25:43+00:00",
+   "kind": "new",
+   "site": "Fraunhofer (central portal) – Ettlingen",
+   "star": true,
+   "title": "Studentische Hilfskraft im Bereich Entwicklung LLM-basierter Anwendungen für digitale Zwillinge",
+   "url": "https://jobs.fraunhofer.de/job/Karlsruhe-Studentische-Hilfskraft-im-Bereich-Entwicklung-LLM-basierter-Anwendungen-f%C3%BCr-digitale-Zwillinge-76131/1463823933"
   }
  ],
  "last_missing_parts": [],
- "last_run": "2026-12-07T11:12:20+00:00",
+ "last_run": "2026-12-07T11:26:42+00:00",
  "last_skipped": 0,
  "last_summary_for": "2026-12-06",
- "runs": 52,
+ "runs": 53,
  "tg_offset": 297408924
 }
