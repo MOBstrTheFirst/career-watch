@@ -1,5 +1,5 @@
 {
- "alerts": 17,
+ "alerts": 20,
  "commands_set": true,
  "events": [
   {
@@ -169,12 +169,60 @@
    "star": false,
    "title": "Save Solution Architect - Platforms (m/f/d) - Hybrid - Bratislava/Žilina/Košice",
    "url": "https://careers.siemens-healthineers.com/global/en/search-results?qstate=Bavaria"
+  },
+  {
+   "at": "2026-12-07T09:42:47+00:00",
+   "kind": "new",
+   "site": "Siemens Energy",
+   "star": false,
+   "title": "Techniker (w/m/d) Mechatronik im Forschungslabor",
+   "url": "https://jobs.omterra.com/en_US/jobs/FolderDetail/Techniker-w-m-d-Mechatronik-im-Forschungslabor/306914"
+  },
+  {
+   "at": "2026-12-07T09:40:25+00:00",
+   "kind": "new",
+   "site": "Mercedes-Benz – Stuttgart area",
+   "star": true,
+   "title": "Praktikant*in im Supplier Performance Engineering Mercedes-Benz Plant Sindelfingen, Sindelfingen Start from: 01.02.2027",
+   "url": "https://jobs.mercedes-benz.com/enUS/praktikantin-im-supplier-performance-engineering-250074-mer0004a63"
+  },
+  {
+   "at": "2026-12-07T09:40:25+00:00",
+   "kind": "new",
+   "site": "Mercedes-Benz – Stuttgart area",
+   "star": true,
+   "title": "Praktikant*in Projektleitung Compact Cars (A-Klasse, CLA, GLA, GLB) Mercedes-Benz Plant Sindelfingen, Sindelfingen Start from: 01.04.2027",
+   "url": "https://jobs.mercedes-benz.com/enUS/praktikantin-projektleitung-compact-cars-a-klasse-cla-gla-glb-250068-mer0004bgv"
+  },
+  {
+   "at": "2026-12-07T09:40:25+00:00",
+   "kind": "new",
+   "site": "ZF Friedrichshafen – Germany (newest first)",
+   "star": false,
+   "title": "Material Booking Clerk DPH",
+   "url": "https://jobs.zf.com/job/Diepholz-Material-Booking-Clerk-DPH-NI-49356/1463771133"
+  },
+  {
+   "at": "2026-12-07T09:40:25+00:00",
+   "kind": "new",
+   "site": "ZF Friedrichshafen – Germany (newest first)",
+   "star": false,
+   "title": "Mitarbeiter Behältersteuerung und -verwaltung (m/w/d)",
+   "url": "https://jobs.zf.com/job/Wagenfeld-Mitarbeiter-Beh%C3%A4ltersteuerung-und-verwaltung-%28mwd%29-NI-49419/1463771033"
+  },
+  {
+   "at": "2026-12-07T09:40:25+00:00",
+   "kind": "new",
+   "site": "ZF Friedrichshafen – Germany (newest first)",
+   "star": false,
+   "title": "Mitarbeiter Wareneingang & Lagerbuchungen (m/w/d)",
+   "url": "https://jobs.zf.com/job/Diepholz-Mitarbeiter-Wareneingang-&-Lagerbuchungen-%28mwd%29-NI-49356/1463771833"
   }
  ],
  "last_missing_parts": [],
- "last_run": "2026-12-07T09:28:04+00:00",
+ "last_run": "2026-12-07T09:43:06+00:00",
  "last_skipped": 0,
  "last_summary_for": "2026-12-06",
- "runs": 44,
+ "runs": 45,
  "tg_offset": 297408924
 }
