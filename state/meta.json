@@ -1,5 +1,5 @@
 {
- "alerts": 4,
+ "alerts": 5,
  "commands_set": true,
  "events": [
   {
@@ -17,12 +17,28 @@
    "star": true,
    "title": "Masterarbeit - Reinforcement Learning für zweibeinigen Outdoor-Roboter auf Rädern mit Isaac Lab",
    "url": "https://jobs.fraunhofer.de/search/?q=&locationsearch=Stuttgart&sortColumn=referencedate&sortDirection=desc"
+  },
+  {
+   "at": "2026-12-07T07:25:13+00:00",
+   "kind": "possible",
+   "site": "Siemens Healthineers – Bavaria",
+   "star": false,
+   "title": "Clinical IT Service Manager (m/w/d) KIS/HIS & PACS & Interoperability",
+   "url": "https://careers.siemens-healthineers.com/global/en/search-results?qstate=Bavaria"
+  },
+  {
+   "at": "2026-12-07T07:25:13+00:00",
+   "kind": "possible",
+   "site": "Siemens Healthineers – Bavaria",
+   "star": false,
+   "title": "Save Clinical IT Service Manager (m/w/d) KIS/HIS & PACS & Interoperability",
+   "url": "https://careers.siemens-healthineers.com/global/en/search-results?qstate=Bavaria"
   }
  ],
  "last_missing_parts": [],
- "last_run": "2026-12-07T07:15:03+00:00",
+ "last_run": "2026-12-07T07:28:14+00:00",
  "last_skipped": 0,
  "last_summary_for": "2026-12-06",
- "runs": 35,
+ "runs": 36,
  "tg_offset": 297408924
 }
