@@ -1,5 +1,5 @@
 {
- "alerts": 20,
+ "alerts": 24,
  "commands_set": true,
  "events": [
   {
@@ -217,12 +217,76 @@
    "star": false,
    "title": "Mitarbeiter Wareneingang & Lagerbuchungen (m/w/d)",
    "url": "https://jobs.zf.com/job/Diepholz-Mitarbeiter-Wareneingang-&-Lagerbuchungen-%28mwd%29-NI-49356/1463771833"
+  },
+  {
+   "at": "2026-12-07T09:58:49+00:00",
+   "kind": "possible",
+   "site": "Infineon Technologies – Stuttgart/Ditzingen + Ettlingen",
+   "star": false,
+   "title": "Software Project Manager (f/m/div)",
+   "url": "https://jobs.infineon.com/careers?domain=infineon.com&location=Stuttgart%2C%20Germany&sort_by=timestamp"
+  },
+  {
+   "at": "2026-12-07T09:58:49+00:00",
+   "kind": "possible",
+   "site": "Infineon Technologies – Stuttgart/Ditzingen + Ettlingen",
+   "star": false,
+   "title": "teams, including software developers, test engineers, and quality assurance",
+   "url": "https://jobs.infineon.com/careers?domain=infineon.com&location=Stuttgart%2C%20Germany&sort_by=timestamp"
+  },
+  {
+   "at": "2026-12-07T09:58:49+00:00",
+   "kind": "possible",
+   "site": "Infineon Technologies – Stuttgart/Ditzingen + Ettlingen",
+   "star": false,
+   "title": "1. Engineer",
+   "url": "https://jobs.infineon.com/careers?domain=infineon.com&location=Stuttgart%2C%20Germany&sort_by=timestamp"
+  },
+  {
+   "at": "2026-12-07T09:58:49+00:00",
+   "kind": "possible",
+   "site": "Infineon Technologies – Stuttgart/Ditzingen + Ettlingen",
+   "star": false,
+   "title": "2. Assistant Engineer",
+   "url": "https://jobs.infineon.com/careers?domain=infineon.com&location=Stuttgart%2C%20Germany&sort_by=timestamp"
+  },
+  {
+   "at": "2026-12-07T09:58:49+00:00",
+   "kind": "possible",
+   "site": "Infineon Technologies – Stuttgart/Ditzingen + Ettlingen",
+   "star": false,
+   "title": "Senior Project Manager for DCDC Modules (f/m/div)",
+   "url": "https://jobs.infineon.com/careers?domain=infineon.com&location=Stuttgart%2C%20Germany&sort_by=timestamp"
+  },
+  {
+   "at": "2026-12-07T09:54:24+00:00",
+   "kind": "new",
+   "site": "Mercedes-Benz – Stuttgart area",
+   "star": true,
+   "title": "Werkstudent*in im Supplier Performance Engineering Mercedes-Benz Plant Sindelfingen, Sindelfingen Start from: 01.02.2027",
+   "url": "https://jobs.mercedes-benz.com/enUS/werkstudentin-im-supplier-performance-engineering-250087-mer0004a62"
+  },
+  {
+   "at": "2026-12-07T09:54:24+00:00",
+   "kind": "new",
+   "site": "ZF Friedrichshafen – Germany (newest first)",
+   "star": false,
+   "title": "Mitarbeiter Wareneingang & Lagerbuchungen (m/w/d)",
+   "url": "https://jobs.zf.com/job/Diepholz-Mitarbeiter-Wareneingang-&-Lagerbuchungen-%28mwd%29-NI-49356/1463771133"
+  },
+  {
+   "at": "2026-12-07T09:55:31+00:00",
+   "kind": "new",
+   "site": "Bosch – Leinfelden - Echterdingen",
+   "star": false,
+   "title": "IT Functional Consultant PIM (m/d/f), EG16",
+   "url": "https://jobs.bosch.com/en/job/REF301152A-it-functional-consultant-pim-m-d-f-eg16"
   }
  ],
  "last_missing_parts": [],
- "last_run": "2026-12-07T09:43:06+00:00",
+ "last_run": "2026-12-07T09:59:16+00:00",
  "last_skipped": 0,
  "last_summary_for": "2026-12-06",
- "runs": 45,
+ "runs": 46,
  "tg_offset": 297408924
 }
