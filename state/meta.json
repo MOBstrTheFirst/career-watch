@@ -1,5 +1,5 @@
 {
- "alerts": 5,
+ "alerts": 9,
  "commands_set": true,
  "events": [
   {
@@ -33,12 +33,60 @@
    "star": false,
    "title": "Save Clinical IT Service Manager (m/w/d) KIS/HIS & PACS & Interoperability",
    "url": "https://careers.siemens-healthineers.com/global/en/search-results?qstate=Bavaria"
+  },
+  {
+   "at": "2026-12-07T07:54:29+00:00",
+   "kind": "new",
+   "site": "Knorr-Bremse – Germany (newest first)",
+   "star": false,
+   "title": "Teamleiter Trainingsakademie (m/w/d)",
+   "url": "https://careers.knorr-bremse.com/job/Berlin-Teamleiter-Trainingsakademie-%28mwd%29-12681/1463721633"
+  },
+  {
+   "at": "2026-12-07T07:55:08+00:00",
+   "kind": "new",
+   "site": "Infineon Technologies – Munich/Neubiberg (+Augsburg, 80 km radius)",
+   "star": true,
+   "title": "Internship / Working Student - RISC-V Virtualization & Bootflow (f/m/div) München HRC1913700",
+   "url": "https://jobs.infineon.com/careers/job/563808972457080?domain=infineon.com"
+  },
+  {
+   "at": "2026-12-07T07:55:08+00:00",
+   "kind": "possible",
+   "site": "Siemens Healthineers – Bavaria",
+   "star": false,
+   "title": "Data Scientist",
+   "url": "https://careers.siemens-healthineers.com/global/en/search-results?qstate=Bavaria"
+  },
+  {
+   "at": "2026-12-07T07:55:08+00:00",
+   "kind": "possible",
+   "site": "Siemens Healthineers – Bavaria",
+   "star": false,
+   "title": "Save Data Scientist",
+   "url": "https://careers.siemens-healthineers.com/global/en/search-results?qstate=Bavaria"
+  },
+  {
+   "at": "2026-12-07T07:56:11+00:00",
+   "kind": "new",
+   "site": "Diehl – region sites",
+   "star": false,
+   "title": "Diehl Defence Schichtleiter (m/w/d) 07.12.2026 Produktion Röthenbach a.d. Pegnitz",
+   "url": "https://new.diehl.com/career/de/jobs-bewerbung/stellenboerse/vacancies/schichtleiter-m-w-d"
+  },
+  {
+   "at": "2026-12-07T07:56:11+00:00",
+   "kind": "new",
+   "site": "Diehl – region sites",
+   "star": false,
+   "title": "Diehl Defence Stellvertretender Schichtleiter (m/w/d) 07.12.2026 Produktion Röthenbach a.d. Pegnitz",
+   "url": "https://new.diehl.com/career/de/jobs-bewerbung/stellenboerse/vacancies/stellvertretender-schichtleiter-m-w-d"
   }
  ],
  "last_missing_parts": [],
- "last_run": "2026-12-07T07:43:44+00:00",
+ "last_run": "2026-12-07T07:58:18+00:00",
  "last_skipped": 0,
  "last_summary_for": "2026-12-06",
- "runs": 37,
+ "runs": 38,
  "tg_offset": 297408924
 }
