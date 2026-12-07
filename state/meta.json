@@ -1,5 +1,5 @@
 {
- "alerts": 13,
+ "alerts": 14,
  "commands_set": true,
  "events": [
   {
@@ -121,12 +121,20 @@
    "star": false,
    "title": "Diehl Defence Projektmanager (m/w/d) Schwerpunkt Entwicklungs- / Verlagerungsprojekte und Serienaufträge 07.12.2026 Management/Strategie/Beratung Dunn",
    "url": "https://new.diehl.com/career/de/jobs-bewerbung/stellenboerse/vacancies/projektmanager-m-w-d-schwerpunkt-entwicklungs-verlagerungsprojekte-und-serienauftraege"
+  },
+  {
+   "at": "2026-12-07T08:53:36+00:00",
+   "kind": "new",
+   "site": "Mercedes-Benz – Stuttgart area",
+   "star": true,
+   "title": "Intern Internationalization Digital Extras (Mandatory Internship) Mercedes-Benz AG, Stuttgart Start from: immediately",
+   "url": "https://jobs.mercedes-benz.com/enUS/intern-internationalization-digital-extras-mandatory-internship-250065-mer0004baa"
   }
  ],
  "last_missing_parts": [],
- "last_run": "2026-12-07T08:41:53+00:00",
+ "last_run": "2026-12-07T08:56:59+00:00",
  "last_skipped": 0,
  "last_summary_for": "2026-12-06",
- "runs": 41,
+ "runs": 42,
  "tg_offset": 297408924
 }
