@@ -1,5 +1,5 @@
 {
- "alerts": 77,
+ "alerts": 80,
  "commands_set": true,
  "events": [
   {
@@ -841,12 +841,36 @@
    "star": false,
    "title": "International career opportunities",
    "url": "https://jobs.ericsson.com/careers?location=Germany&sort_by=timestamp"
+  },
+  {
+   "at": "2026-12-07T16:18:25+00:00",
+   "kind": "new",
+   "site": "Rohde & Schwarz",
+   "star": true,
+   "title": "Software Security Specialist - Software Defined Radio (m/w/d)",
+   "url": "https://www.rohde-schwarz.com/de/karriere/stellenangebote/software-security-specialist-software-defined-radio-m-w-d_251563-1730561.html"
+  },
+  {
+   "at": "2026-12-07T16:18:25+00:00",
+   "kind": "new",
+   "site": "Siemens Energy",
+   "star": false,
+   "title": "Product Validation Engineer (f/m/d) Gas Turbine",
+   "url": "https://jobs.omterra.com/en_US/jobs/FolderDetail/Product-Validation-Engineer-f-m-d-Gas-Turbine/308797"
+  },
+  {
+   "at": "2026-12-07T16:10:00+00:00",
+   "kind": "new",
+   "site": "Fraunhofer (central portal) – Stuttgart",
+   "star": true,
+   "title": "Studien-/Abschlussarbeit - Mit KI bessere Gebote für den Regelenergiemarkt entwickeln",
+   "url": "https://jobs.fraunhofer.de/job/Stuttgart-Studien-Abschlussarbeit-Mit-KI-bessere-Gebote-f%C3%BCr-den-Regelenergiemarkt-entwickeln-70569/1463950533"
   }
  ],
  "last_missing_parts": [],
- "last_run": "2026-12-07T16:01:55+00:00",
+ "last_run": "2026-12-07T16:18:51+00:00",
  "last_skipped": 0,
  "last_summary_for": "2026-12-06",
- "runs": 71,
+ "runs": 72,
  "tg_offset": 297408924
 }
