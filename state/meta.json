@@ -1,5 +1,5 @@
 {
- "alerts": 60,
+ "alerts": 63,
  "commands_set": true,
  "events": [
   {
@@ -625,12 +625,44 @@
    "star": true,
    "title": "Internship - Global Demand & Supply Balancing TIRES - REF101003U Job ID: REF101003U",
    "url": "https://jobs.continental.com/en/detail-page/job-detail/REF101003U-p-7351624b9330614a64108b7041365494/internship-global-demand-supply-balancing-tires-ref101003u?tx_conjobs_filter%5Bfilter%5D%5Blocation%5D=%7B%22title%22%3A%22Germany%22%2C%22type%22%3A%22country%22%2C%22countryCode%22%3A%22de%22%7D"
+  },
+  {
+   "at": "2026-12-07T14:27:25+00:00",
+   "kind": "new",
+   "site": "Bosch – Stuttgart - Feuerbach",
+   "star": false,
+   "title": "Experte Außenhandel & SAP GTS (Gehalt: ~88.000 EUR p.a.*, w/m/div.)",
+   "url": "https://jobs.bosch.com/en/job/REF271388H-experte-aussenhandel-sap-gts-gehalt-88-000-eur-p-a-w-m-div"
+  },
+  {
+   "at": "2026-12-07T14:24:06+00:00",
+   "kind": "new",
+   "site": "Bosch – Reutlingen - Kusterdingen",
+   "star": true,
+   "title": "Praktikum im Bereich industrielle Bildverarbeitung, Datenanalyse und KI",
+   "url": "https://jobs.bosch.com/en/job/REF302667Z-praktikum-im-bereich-industrielle-bildverarbeitung-datenanalyse-und-ki"
+  },
+  {
+   "at": "2026-12-07T14:25:56+00:00",
+   "kind": "possible",
+   "site": "Siemens Healthineers – Bavaria",
+   "star": false,
+   "title": "Healthcare IT Integration Engineer (PACS / DICOM / HL7) (m/w/d)",
+   "url": "https://careers.siemens-healthineers.com/global/en/search-results?qstate=Bavaria"
+  },
+  {
+   "at": "2026-12-07T14:25:56+00:00",
+   "kind": "possible",
+   "site": "Siemens Healthineers – Bavaria",
+   "star": false,
+   "title": "Save Healthcare IT Integration Engineer (PACS / DICOM / HL7) (m/w/d)",
+   "url": "https://careers.siemens-healthineers.com/global/en/search-results?qstate=Bavaria"
   }
  ],
  "last_missing_parts": [],
- "last_run": "2026-12-07T14:11:31+00:00",
+ "last_run": "2026-12-07T14:27:54+00:00",
  "last_skipped": 0,
  "last_summary_for": "2026-12-06",
- "runs": 64,
+ "runs": 65,
  "tg_offset": 297408924
 }
