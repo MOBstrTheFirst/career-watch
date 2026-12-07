@@ -1,5 +1,5 @@
 {
- "alerts": 45,
+ "alerts": 46,
  "commands_set": true,
  "events": [
   {
@@ -497,12 +497,20 @@
    "star": false,
    "title": "Validation/Verification Engineer",
    "url": "https://careers.synopsys.com/location/bavaria-jobs/44408/2921044-2951839/3"
+  },
+  {
+   "at": "2026-12-07T12:39:03+00:00",
+   "kind": "new",
+   "site": "Mercedes-Benz – Stuttgart area",
+   "star": true,
+   "title": "Praktikant*in Green Production (Pflicht-Praktikum) Mercedes-Benz Plant Untertürkheim, Stuttgart Start from: 01.03.2027",
+   "url": "https://jobs.mercedes-benz.com/enUS/praktikantin-green-production-pflicht-praktikum-250135-mer0004bhe"
   }
  ],
  "last_missing_parts": [],
- "last_run": "2026-12-07T12:27:06+00:00",
+ "last_run": "2026-12-07T12:41:40+00:00",
  "last_skipped": 0,
  "last_summary_for": "2026-12-06",
- "runs": 57,
+ "runs": 58,
  "tg_offset": 297408924
 }
