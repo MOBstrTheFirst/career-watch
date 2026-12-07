@@ -1,5 +1,5 @@
 {
- "alerts": 83,
+ "alerts": 85,
  "commands_set": true,
  "events": [
   {
@@ -897,12 +897,28 @@
    "star": false,
    "title": "ASIC Digital Design, Architect Munich, Germany + 1 additional location Category: Engineering Posted: 12.06.2026 Job ID: 19938",
    "url": "https://careers.synopsys.com/job/munich/asic-digital-design-architect/44408/104303309488"
+  },
+  {
+   "at": "2026-12-07T17:28:04+00:00",
+   "kind": "new",
+   "site": "Bosch – Reutlingen - Kusterdingen",
+   "star": true,
+   "title": "Praktikum Organisationsentwicklung Bosch eBike Systems",
+   "url": "https://jobs.bosch.com/en/job/REF302675R-praktikum-organisationsentwicklung-bosch-ebike-systems"
+  },
+  {
+   "at": "2026-12-07T17:26:53+00:00",
+   "kind": "new",
+   "site": "Bosch – München - Mitte",
+   "star": true,
+   "title": "Werkstudent in Digitalization Field Service (w/m/div.)",
+   "url": "https://jobs.bosch.com/en/job/REF302679S-werkstudent-in-digitalization-field-service-w-m-div"
   }
  ],
  "last_missing_parts": [],
- "last_run": "2026-12-07T17:12:52+00:00",
+ "last_run": "2026-12-07T17:28:37+00:00",
  "last_skipped": 0,
  "last_summary_for": "2026-12-06",
- "runs": 76,
+ "runs": 77,
  "tg_offset": 297408924
 }
