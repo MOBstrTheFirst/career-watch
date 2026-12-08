@@ -1,5 +1,5 @@
 {
- "alerts": 92,
+ "alerts": 93,
  "commands_set": true,
  "events": [
   {
@@ -841,14 +841,60 @@
    "star": false,
    "title": "B.Eng. Mechatronik (m/w/d) - Stammbereich Produktentwicklung ab 01.09.2027 in Hannover",
    "url": "https://jobs.zf.com/job/Hannover-B_Eng_-Mechatronik-%28mwd%29-Stammbereich-Produktentwicklung-ab-01_09_2027-in-Hannover-NI-30453/1464382933"
+  },
+  {
+   "at": "2026-12-08T17:16:24+00:00",
+   "kind": "new",
+   "site": "Bosch – Lohr am Main",
+   "star": true,
+   "title": "Praktikum im Bereich Werkslogistik Informationsfluss - remote möglich",
+   "url": "https://jobs.bosch.com/en/job/REF302755O-praktikum-im-bereich-werkslogistik-informationsfluss-remote-moeglich"
+  },
+  {
+   "at": "2026-12-08T17:16:24+00:00",
+   "kind": "new",
+   "site": "Bosch – Lohr am Main",
+   "star": false,
+   "title": "PreMaster Programm - Gap Year - Gestaltung interaktiver Service Prozesse",
+   "url": "https://jobs.bosch.com/en/job/REF302576Z-premaster-programm-gap-year-gestaltung-interaktiver-service-prozesse"
+  },
+  {
+   "at": "2026-12-08T17:16:24+00:00",
+   "kind": "new",
+   "site": "Bosch – Lohr am Main",
+   "star": false,
+   "title": "PreMaster Programm - Gap Year - Fertigungsplanung zentrale Teilefertigung mit dem Schwerpunkt Digitalisierung",
+   "url": "https://jobs.bosch.com/en/job/REF174115L-premaster-programm-gap-year-fertigungsplanung-zentrale-teilefertigung-mit-dem-schwerpunkt-digitalisierung"
+  },
+  {
+   "at": "2026-12-08T17:16:24+00:00",
+   "kind": "new",
+   "site": "Bosch – Lohr am Main",
+   "star": false,
+   "title": "PreMaster Programm - Gap Year - Bosch Production System und Industrial Engineering mit dem Fokus Digitalisierung",
+   "url": "https://jobs.bosch.com/en/job/REF253590U-premaster-programm-gap-year-bosch-production-system-und-industrial-engineering-mit-dem-fokus-digitalisierung"
+  },
+  {
+   "at": "2026-12-08T17:16:24+00:00",
+   "kind": "new",
+   "site": "Bosch – Lohr am Main",
+   "star": false,
+   "title": "PreMaster Programm - Gap Year - Werkzeugtechnologie und Fertigungsoptimierung",
+   "url": "https://jobs.bosch.com/en/job/REF302240T-premaster-programm-gap-year-werkzeugtechnologie-und-fertigungsoptimierung"
+  },
+  {
+   "at": "2026-12-08T17:16:24+00:00",
+   "kind": "new",
+   "site": "Bosch – Lohr am Main",
+   "star": false,
+   "title": "PreMaster Programm - Gap Year - Firmware-Entwicklung ctrlX AUTOMATION mit KI",
+   "url": "https://jobs.bosch.com/en/job/REF278336O-premaster-programm-gap-year-firmware-entwicklung-ctrlx-automation-mit-ki"
   }
  ],
- "last_missing_parts": [
-  1
- ],
- "last_run": "2026-12-08T17:06:43+00:00",
+ "last_missing_parts": [],
+ "last_run": "2026-12-08T17:16:39+00:00",
  "last_skipped": 0,
  "last_summary_for": "2026-12-07",
- "runs": 75,
+ "runs": 76,
  "tg_offset": 297408924
 }
