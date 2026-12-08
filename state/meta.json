@@ -1,5 +1,5 @@
 {
- "alerts": 20,
+ "alerts": 24,
  "commands_set": true,
  "events": [
   {
@@ -193,12 +193,44 @@
    "star": false,
    "title": "Abschlussarbei: LLM-gestützte semantische Validierung / Generierung digitaler Zwillinge",
    "url": "https://jobs.fraunhofer.de/job/Karlsruhe-Abschlussarbei-LLM-gest%C3%BCtzte-semantische-Validierung-Generierung-digitaler-Zwillinge-76131/1463808833"
+  },
+  {
+   "at": "2026-12-08T08:26:07+00:00",
+   "kind": "new",
+   "site": "Bosch – Lohr am Main",
+   "star": false,
+   "title": "PreMaster - GapYear - Firmware-Entwicklung ctrlX AUTOMATION mit KI",
+   "url": "https://jobs.bosch.com/en/job/REF278336O-premaster-gapyear-firmware-entwicklung-ctrlx-automation-mit-ki"
+  },
+  {
+   "at": "2026-12-08T08:24:33+00:00",
+   "kind": "new",
+   "site": "Mercedes-Benz – Stuttgart area",
+   "star": true,
+   "title": "Praktikant*in Arbeitspolitik & Betriebsratsbeziehungen (Pflicht-Praktikum) Mercedes-Benz Group AG Headquarters, Stuttgart Start from: 01.04.2027",
+   "url": "https://jobs.mercedes-benz.com/enUS/praktikantin-arbeitspolitik-and-betriebsratsbeziehungen-pflicht-praktikum-250415-mer0004biq"
+  },
+  {
+   "at": "2026-12-08T08:25:48+00:00",
+   "kind": "new",
+   "site": "Schaeffler – Germany (newest first)",
+   "star": false,
+   "title": "Machine Operator (d/m/w)",
+   "url": "https://jobs.schaeffler.com/job/Schweinfurt-Machine-Operator-%28dmw%29-97421/1282748001"
+  },
+  {
+   "at": "2026-12-08T08:25:40+00:00",
+   "kind": "new",
+   "site": "Bosch – Wernau",
+   "star": true,
+   "title": "Praktikum in Data Analytics und Automation",
+   "url": "https://jobs.bosch.com/en/job/REF302708U-praktikum-in-data-analytics-und-automation"
   }
  ],
  "last_missing_parts": [],
- "last_run": "2026-12-08T08:17:46+00:00",
+ "last_run": "2026-12-08T08:26:35+00:00",
  "last_skipped": 0,
  "last_summary_for": "2026-12-07",
- "runs": 39,
+ "runs": 40,
  "tg_offset": 297408924
 }
