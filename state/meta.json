@@ -1,5 +1,5 @@
 {
- "alerts": 52,
+ "alerts": 55,
  "commands_set": true,
  "events": [
   {
@@ -465,12 +465,44 @@
    "star": true,
    "title": "Pflichtpraktikum - Embedded Linux Entwicklung - ADAS Testsysteme Job ID: REF82924A",
    "url": "https://jobs.aumovio.com/en/detail-page/job-detail/REF82924A-p-7adb4d888d6c2ab6c1f321f2a8278efa/pflichtpraktikum-embedded-linux-entwicklung-adas-testsysteme?tx_conjobs_filter%5Bfilter%5D%5Blocation%5D=%7B%22title%22%3A%22Germany%22%2C%22type%22%3A%22country%22%2C%22countryCode%22%3A%22de%22%7D&tx_conjobs_filter%5BitemsPerPage%5D=100"
+  },
+  {
+   "at": "2026-12-08T11:24:03+00:00",
+   "kind": "new",
+   "site": "Fraunhofer (central portal) – München",
+   "star": false,
+   "title": "Research Scientist / PostDoc (all genders) - Antibody Display",
+   "url": "https://jobs.fraunhofer.de/job/M%C3%BCnchen-Research-Scientist-PostDoc-%28all-genders%29-Antibody-Display-80799/1464209033"
+  },
+  {
+   "at": "2026-12-08T11:24:46+00:00",
+   "kind": "possible",
+   "site": "Siemens Healthineers – Bavaria",
+   "star": false,
+   "title": "Field Service Engineer",
+   "url": "https://careers.siemens-healthineers.com/global/en/search-results?qstate=Bavaria"
+  },
+  {
+   "at": "2026-12-08T11:24:46+00:00",
+   "kind": "possible",
+   "site": "Siemens Healthineers – Bavaria",
+   "star": false,
+   "title": "Save Field Service Engineer",
+   "url": "https://careers.siemens-healthineers.com/global/en/search-results?qstate=Bavaria"
+  },
+  {
+   "at": "2026-12-08T11:26:02+00:00",
+   "kind": "new",
+   "site": "Bosch – Wernau",
+   "star": true,
+   "title": "Praktikum in der automatisierten Erprobung von Wärmepumpen-Steuergeräten",
+   "url": "https://jobs.bosch.com/en/job/REF302717A-praktikum-in-der-automatisierten-erprobung-von-waermepumpen-steuergeraeten"
   }
  ],
  "last_missing_parts": [],
- "last_run": "2026-12-08T11:12:33+00:00",
+ "last_run": "2026-12-08T11:26:18+00:00",
  "last_skipped": 0,
  "last_summary_for": "2026-12-07",
- "runs": 52,
+ "runs": 53,
  "tg_offset": 297408924
 }
