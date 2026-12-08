@@ -1,5 +1,5 @@
 {
- "alerts": 7,
+ "alerts": 8,
  "commands_set": true,
  "events": [
   {
@@ -73,12 +73,20 @@
    "star": true,
    "title": "Studentische Hilfskraft (m/w/d) - Innovative Technologien im Gesundheitswesen",
    "url": "https://jobs.fraunhofer.de/job/Stuttgart-Studentische-Hilfskraft-%28mwd%29-Innovative-Technologien-im-Gesundheitswesen-70569/1463954533"
+  },
+  {
+   "at": "2026-12-08T07:09:34+00:00",
+   "kind": "new",
+   "site": "Mercedes-Benz – Stuttgart area",
+   "star": true,
+   "title": "Praktikant*in Planning & Reporting (Pflicht-Praktikum) Mercedes-Benz Plant Untertürkheim, Stuttgart Start from: 01.03.2027",
+   "url": "https://jobs.mercedes-benz.com/enUS/praktikantin-planning-and-reporting-pflicht-praktikum-250348-mer0004aoc"
   }
  ],
  "last_missing_parts": [],
- "last_run": "2026-12-08T06:57:04+00:00",
+ "last_run": "2026-12-08T07:11:33+00:00",
  "last_skipped": 0,
  "last_summary_for": "2026-12-07",
- "runs": 33,
+ "runs": 34,
  "tg_offset": 297408924
 }
