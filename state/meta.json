@@ -1,5 +1,5 @@
 {
- "alerts": 28,
+ "alerts": 35,
  "commands_set": true,
  "events": [
   {
@@ -257,12 +257,60 @@
    "star": false,
    "title": "Fachspezialist für Automatisierungstechnik (m/w/d) Job ID: REF99542Y",
    "url": "https://jobs.continental.com/en/detail-page/job-detail/REF99542Y-p-3839d1b4be96d2035727e02d4c6b2458/fachspezialist-fuer-automatisierungstechnik-m-w-d-?tx_conjobs_filter%5Bfilter%5D%5Blocation%5D=%7B%22title%22%3A%22Germany%22%2C%22type%22%3A%22country%22%2C%22countryCode%22%3A%22de%22%7D"
+  },
+  {
+   "at": "2026-12-08T09:28:55+00:00",
+   "kind": "new",
+   "site": "Siemens Energy",
+   "star": true,
+   "title": "Werkstudent (w/m/d) SAP S/4HANA Transformation – Data, AI & Automation",
+   "url": "https://jobs.omterra.com/en_US/jobs/FolderDetail/Werkstudent-w-m-d-SAP-S-4HANA-Transformation-Data-AI-Automation/307918"
+  },
+  {
+   "at": "2026-12-08T09:25:08+00:00",
+   "kind": "new",
+   "site": "Mercedes-Benz – Stuttgart area",
+   "star": true,
+   "title": "Praktikant*in Produktionsplanung eATS2.0 (Pflicht-Praktikum) Mercedes-Benz Plant Untertürkheim, Stuttgart Start from: 01.02.2027",
+   "url": "https://jobs.mercedes-benz.com/enUS/praktikantin-produktionsplanung-eats20-pflicht-praktikum-250448-mer0004bix"
+  },
+  {
+   "at": "2026-12-08T09:25:39+00:00",
+   "kind": "new",
+   "site": "Fraunhofer (central portal) – Stuttgart",
+   "star": false,
+   "title": "Wissenschaftliche*r Mitarbeiter*in KI für kontaktintensive Manipulation mit Promotionsmöglichkeit",
+   "url": "https://jobs.fraunhofer.de/job/Stuttgart-Wissenschaftlicher-Mitarbeiterin-KI-f%C3%BCr-kontaktintensive-Manipulation-mit-Promotionsm%C3%B6glichkeit-70569/1464156833"
+  },
+  {
+   "at": "2026-12-08T09:25:39+00:00",
+   "kind": "possible",
+   "site": "Siemens Healthineers – Bavaria",
+   "star": true,
+   "title": "ITH Junior Quality Manager*in (m/w/d) - Healthcare IT",
+   "url": "https://careers.siemens-healthineers.com/global/en/search-results?qstate=Bavaria"
+  },
+  {
+   "at": "2026-12-08T09:25:39+00:00",
+   "kind": "possible",
+   "site": "Siemens Healthineers – Bavaria",
+   "star": true,
+   "title": "Save ITH Junior Quality Manager*in (m/w/d) - Healthcare IT",
+   "url": "https://careers.siemens-healthineers.com/global/en/search-results?qstate=Bavaria"
+  },
+  {
+   "at": "2026-12-08T09:25:39+00:00",
+   "kind": "new",
+   "site": "Volkswagen Group – Audi",
+   "star": true,
+   "title": "Praktikum - Entwicklung HV-Batterie (w/m/d)",
+   "url": "https://careers.audi.com/index.html?jobId=CE6634AF2C021FE1BCC15660D69C5629"
   }
  ],
  "last_missing_parts": [],
- "last_run": "2026-12-08T09:17:09+00:00",
+ "last_run": "2026-12-08T09:29:08+00:00",
  "last_skipped": 0,
  "last_summary_for": "2026-12-07",
- "runs": 44,
+ "runs": 45,
  "tg_offset": 297408924
 }
