@@ -1,5 +1,5 @@
 {
- "alerts": 84,
+ "alerts": 85,
  "commands_set": true,
  "events": [
   {
@@ -777,14 +777,22 @@
    "star": true,
    "title": "Praktikum – Energiemanagement Job ID: REF82889J",
    "url": "https://jobs.aumovio.com/en/detail-page/job-detail/REF82889J-p-50698b06194a42e9944d2f8c72c2047e/praktikum---energiemanagement?tx_conjobs_filter%5Bfilter%5D%5Blocation%5D=%7B%22title%22%3A%22Germany%22%2C%22type%22%3A%22country%22%2C%22countryCode%22%3A%22de%22%7D&tx_conjobs_filter%5BitemsPerPage%5D=100"
+  },
+  {
+   "at": "2026-12-08T15:25:22+00:00",
+   "kind": "new",
+   "site": "Schaeffler – Germany (newest first)",
+   "star": false,
+   "title": "Machine Operator (d/m/w)",
+   "url": "https://jobs.schaeffler.com/job/Schweinfurt-Machine-Operator-%28dmw%29-97421/1448844733"
   }
  ],
  "last_missing_parts": [
-  3
+  2
  ],
- "last_run": "2026-12-08T15:21:41+00:00",
+ "last_run": "2026-12-08T15:36:29+00:00",
  "last_skipped": 0,
  "last_summary_for": "2026-12-07",
- "runs": 68,
+ "runs": 69,
  "tg_offset": 297408924
 }
