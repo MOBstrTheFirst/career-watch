@@ -1,5 +1,5 @@
 {
- "alerts": 1,
+ "alerts": 2,
  "commands_set": true,
  "events": [
   {
@@ -17,12 +17,28 @@
    "star": true,
    "title": "Werkstudent Unmanned Systems Engineering (w/m/d)",
    "url": "https://jobs.hensoldt.net/job/F%C3%BCrstenfeldbruck-Werkstudent-Unmanned-Systems-Engineering-%28wmd%29-82256/1379024255"
+  },
+  {
+   "at": "2026-12-08T01:09:26+00:00",
+   "kind": "new",
+   "site": "Mercedes-Benz – Stuttgart area",
+   "star": true,
+   "title": "Praktikant*in Software-Projektmanagement, Datenanalyse & Automatisierung im elektrifizierten Antriebsstrang Mercedes-Benz Plant Sindelfingen, Sindelfi",
+   "url": "https://jobs.mercedes-benz.com/enUS/praktikantin-software-projektmanagement-datenanalyse-and-automatisierung-im-elektrifizierten-antriebsstrang-250171-mer0004bdh"
+  },
+  {
+   "at": "2026-12-08T01:09:26+00:00",
+   "kind": "new",
+   "site": "Mercedes-Benz – Stuttgart area",
+   "star": true,
+   "title": "Intern in Strategy & Management Support for AI Transformation Global Quality Mercedes-Benz Plant Sindelfingen, Sindelfingen Start from: 01.02.2027",
+   "url": "https://jobs.mercedes-benz.com/enUS/intern-in-strategy-and-management-support-for-ai-transformation-global-quality-250168-mer0004aey"
   }
  ],
  "last_missing_parts": [],
- "last_run": "2026-12-08T01:03:48+00:00",
+ "last_run": "2026-12-08T01:11:27+00:00",
  "last_skipped": 0,
  "last_summary_for": "2026-12-07",
- "runs": 9,
+ "runs": 10,
  "tg_offset": 297408924
 }
