@@ -1,5 +1,5 @@
 {
- "alerts": 75,
+ "alerts": 79,
  "commands_set": true,
  "events": [
   {
@@ -705,12 +705,36 @@
    "star": true,
    "title": "Praktikum Executive Communications AUDI AG",
    "url": "https://careers.audi.com/index.html?jobId=8EE9983996021FE1BCE1E3A1B3DE1397"
+  },
+  {
+   "at": "2026-12-08T14:24:19+00:00",
+   "kind": "new",
+   "site": "Bosch – Blaichach",
+   "star": true,
+   "title": "Pflichtpraktikum in der Fertigungsplanung und -optimierung",
+   "url": "https://jobs.bosch.com/en/job/REF302748O-pflichtpraktikum-in-der-fertigungsplanung-und-optimierung"
+  },
+  {
+   "at": "2026-12-08T14:24:19+00:00",
+   "kind": "new",
+   "site": "Bosch – Renningen",
+   "star": true,
+   "title": "Masterarbeit Kopplung der FEM und der Peridynamik zur Korrosionssimulation in Python",
+   "url": "https://jobs.bosch.com/en/job/REF302753P-masterarbeit-kopplung-der-fem-und-der-peridynamik-zur-korrosionssimulation-in-python"
+  },
+  {
+   "at": "2026-12-08T14:25:14+00:00",
+   "kind": "new",
+   "site": "Bosch – Schweinfurt",
+   "star": false,
+   "title": "Versandmitarbeiter im Warenausgang (w/m/div.) - befristet",
+   "url": "https://jobs.bosch.com/en/job/REF302721M-versandmitarbeiter-im-warenausgang-w-m-div-befristet"
   }
  ],
  "last_missing_parts": [],
- "last_run": "2026-12-08T14:12:03+00:00",
+ "last_run": "2026-12-08T14:30:44+00:00",
  "last_skipped": 0,
  "last_summary_for": "2026-12-07",
- "runs": 64,
+ "runs": 65,
  "tg_offset": 297408924
 }
