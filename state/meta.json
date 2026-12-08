@@ -1,5 +1,5 @@
 {
- "alerts": 102,
+ "alerts": 104,
  "commands_set": true,
  "events": [
   {
@@ -985,12 +985,20 @@
    "star": false,
    "title": "Project Engineering Management, Principal Engineer",
    "url": "https://careers.synopsys.com/location/bavaria-jobs/44408/2921044-2951839/3"
+  },
+  {
+   "at": "2026-12-08T20:58:23+00:00",
+   "kind": "new",
+   "site": "NVIDIA",
+   "star": false,
+   "title": "Global Account Leader, Automotive",
+   "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/Germany-Munich/Account-Leader--Automotive_JR2019700?locations=91336993fab910af6d6fc4f707bcc1f8"
   }
  ],
  "last_missing_parts": [],
- "last_run": "2026-12-08T20:56:17+00:00",
+ "last_run": "2026-12-08T21:00:29+00:00",
  "last_skipped": 0,
  "last_summary_for": "2026-12-07",
- "runs": 91,
+ "runs": 92,
  "tg_offset": 297408924
 }
