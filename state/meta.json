@@ -1,5 +1,5 @@
 {
- "alerts": 24,
+ "alerts": 25,
  "commands_set": true,
  "events": [
   {
@@ -225,12 +225,20 @@
    "star": true,
    "title": "Praktikum in Data Analytics und Automation",
    "url": "https://jobs.bosch.com/en/job/REF302708U-praktikum-in-data-analytics-und-automation"
+  },
+  {
+   "at": "2026-12-08T08:54:44+00:00",
+   "kind": "new",
+   "site": "Mercedes-Benz – Stuttgart area",
+   "star": true,
+   "title": "Praktikant*in Strategische Projektleitung VAN Electric-Architecture (Pflicht-Praktikum) Mercedes-Benz Plant Untertürkheim, Stuttgart Start from: 22.02",
+   "url": "https://jobs.mercedes-benz.com/enUS/praktikantin-strategische-projektleitung-van-electric-architecture-pflicht-praktikum-250441-mer0004bj9"
   }
  ],
  "last_missing_parts": [],
- "last_run": "2026-12-08T08:48:04+00:00",
+ "last_run": "2026-12-08T09:00:59+00:00",
  "last_skipped": 0,
  "last_summary_for": "2026-12-07",
- "runs": 42,
+ "runs": 43,
  "tg_offset": 297408924
 }
