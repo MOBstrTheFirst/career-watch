@@ -1,5 +1,5 @@
 {
- "alerts": 43,
+ "alerts": 47,
  "commands_set": true,
  "events": [
   {
@@ -361,12 +361,44 @@
    "star": true,
    "title": "Mitarbeiter Nachrichtentechnik / Informations- und Kommunikationstechnik (m/w/divers) - REF98596T Job ID: REF98596T",
    "url": "https://jobs.continental.com/en/detail-page/job-detail/REF98596T-p-7351624b9330614a64108b7041365494/mitarbeiter-nachrichtentechnik-informations-und-kommunikationstechnik-m-w-divers-ref98596t?tx_conjobs_filter%5Bfilter%5D%5Blocation%5D=%7B%22title%22%3A%22Germany%22%2C%22type%22%3A%22country%22%2C%22countryCode%22%3A%22de%22%7D"
+  },
+  {
+   "at": "2026-12-08T10:28:10+00:00",
+   "kind": "new",
+   "site": "Siemens Energy",
+   "star": false,
+   "title": "Coordinator (w/m/d) of Fact Finding Area bzw. Koordinator (w/m/d) Befundstraße",
+   "url": "https://jobs.omterra.com/en_US/jobs/FolderDetail/Coordinator-w-m-d-of-Fact-Finding-Area-bzw-Koordinator-w-m-d-Befundstra-e/303827"
+  },
+  {
+   "at": "2026-12-08T10:24:36+00:00",
+   "kind": "possible",
+   "site": "Mercedes-Benz – Stuttgart area",
+   "star": true,
+   "title": "Internship (230)",
+   "url": "https://jobs.mercedes-benz.com/enUS?enUS=&PositionLocation.Distance=%2250%22&PositionLocation=%221107850%22"
+  },
+  {
+   "at": "2026-12-08T10:25:17+00:00",
+   "kind": "new",
+   "site": "Fraunhofer (central portal) – Stuttgart",
+   "star": true,
+   "title": "Werde Teil unseres Teams: studentische Unterstützung im Bereich resiliente Organisationsgestaltung!",
+   "url": "https://jobs.fraunhofer.de/job/Stuttgart-Werde-Teil-unseres-Teams-studentische-Unterst%C3%BCtzung-im-Bereich-resiliente-Organisationsgestaltung%21-70569/1464181733"
+  },
+  {
+   "at": "2026-12-08T10:25:19+00:00",
+   "kind": "new",
+   "site": "Fraunhofer (central portal) – Straubing",
+   "star": false,
+   "title": "Wissenschaftler/in & Projektleitung (m/w/d) - Schwerpunkt Biotechnologie",
+   "url": "https://jobs.fraunhofer.de/job/Straubing-Wissenschaftlerin-&-Projektleitung-%28mwd%29-Schwerpunkt-Biotechnologie-94315/1464186533"
   }
  ],
  "last_missing_parts": [],
- "last_run": "2026-12-08T10:15:33+00:00",
+ "last_run": "2026-12-08T10:28:32+00:00",
  "last_skipped": 0,
  "last_summary_for": "2026-12-07",
- "runs": 48,
+ "runs": 49,
  "tg_offset": 297408924
 }
