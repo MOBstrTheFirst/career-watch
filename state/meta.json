@@ -1,5 +1,5 @@
 {
- "alerts": 55,
+ "alerts": 57,
  "commands_set": true,
  "events": [
   {
@@ -497,12 +497,28 @@
    "star": true,
    "title": "Praktikum in der automatisierten Erprobung von Wärmepumpen-Steuergeräten",
    "url": "https://jobs.bosch.com/en/job/REF302717A-praktikum-in-der-automatisierten-erprobung-von-waermepumpen-steuergeraeten"
+  },
+  {
+   "at": "2026-12-08T11:38:57+00:00",
+   "kind": "new",
+   "site": "Apple – Munich",
+   "star": false,
+   "title": "DevOps / Infrastructure Engineer — Firmware Validation (f/m/d)",
+   "url": "https://jobs.apple.com/en-us/details/200687419-1731/devops-infrastructure-engineer-firmware-validation-f-m-d?team=HRDWR"
+  },
+  {
+   "at": "2026-12-08T11:41:22+00:00",
+   "kind": "new",
+   "site": "Volkswagen Group – Audi",
+   "star": false,
+   "title": "Interne Promotion - KI-gestützte Lichtsysteme - befristet",
+   "url": "https://careers.audi.com/index.html?jobId=CE6634AF2C021FE1BCDF353D4F3F166F"
   }
  ],
  "last_missing_parts": [],
- "last_run": "2026-12-08T11:26:18+00:00",
+ "last_run": "2026-12-08T11:42:06+00:00",
  "last_skipped": 0,
  "last_summary_for": "2026-12-07",
- "runs": 53,
+ "runs": 54,
  "tg_offset": 297408924
 }
