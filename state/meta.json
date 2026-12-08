@@ -1,5 +1,5 @@
 {
- "alerts": 69,
+ "alerts": 75,
  "commands_set": true,
  "events": [
   {
@@ -649,12 +649,68 @@
    "star": false,
    "title": "Save Manufacturing Engineer",
    "url": "https://careers.siemens-healthineers.com/global/en/search-results?qstate=Bavaria"
+  },
+  {
+   "at": "2026-12-08T14:11:18+00:00",
+   "kind": "new",
+   "site": "Rohde & Schwarz",
+   "star": true,
+   "title": "Werkstudent Projektmanagement ATC (m/w/d)",
+   "url": "https://www.rohde-schwarz.com/de/karriere/stellenangebote/werkstudent-projektmanagement-atc-m-w-d_251563-1731465.html"
+  },
+  {
+   "at": "2026-12-08T14:11:18+00:00",
+   "kind": "new",
+   "site": "Rohde & Schwarz",
+   "star": false,
+   "title": "System Test Engineer Air Defense Communications (m/w/d)",
+   "url": "https://www.rohde-schwarz.com/de/karriere/stellenangebote/system-test-engineer-air-defense-communications-m-w-d_251563-1731464.html"
+  },
+  {
+   "at": "2026-12-08T14:11:18+00:00",
+   "kind": "new",
+   "site": "Cadence Design",
+   "star": false,
+   "title": "Lead Application Engineer",
+   "url": "https://cadence.wd1.myworkdayjobs.com/en-US/External_Careers/job/FELDKIRCHEN-Munich/Lead-Application-Engineer_R57238?locations=6418637d4d5010bf8a99e1c9d7646160"
+  },
+  {
+   "at": "2026-12-08T14:11:18+00:00",
+   "kind": "new",
+   "site": "Siemens Energy",
+   "star": true,
+   "title": "Working Student (f/m/d) - General Support for the Cybersecurity Team",
+   "url": "https://jobs.omterra.com/en_US/jobs/FolderDetail/Working-Student-f-m-d-General-Support-for-the-Cybersecurity-Team/308808"
+  },
+  {
+   "at": "2026-12-08T14:09:17+00:00",
+   "kind": "new",
+   "site": "Mercedes-Benz – Stuttgart area",
+   "star": true,
+   "title": "Praktikant*in Gesamtfahrzeugentwicklung mit Fokus China und Fahrzeugerprobung Mercedes-Benz Plant Sindelfingen, Sindelfingen Start from: 01.04.2027",
+   "url": "https://jobs.mercedes-benz.com/enUS/praktikantin-gesamtfahrzeugentwicklung-mit-fokus-china-und-fahrzeugerprobung-250471-mer0004b8c"
+  },
+  {
+   "at": "2026-12-08T14:09:17+00:00",
+   "kind": "new",
+   "site": "Mercedes-Benz – Stuttgart area",
+   "star": true,
+   "title": "Werkstudent*in Projektleitung Qualität Fahrzeuge für Änderungsjahre Mercedes-Benz Plant Sindelfingen, Sindelfingen Start from: 01.02.2027",
+   "url": "https://jobs.mercedes-benz.com/enUS/werkstudentin-projektleitung-qualitat-fahrzeuge-fur-anderungsjahre-250496-mer0004bfo"
+  },
+  {
+   "at": "2026-12-08T14:11:45+00:00",
+   "kind": "new",
+   "site": "Volkswagen Group – Audi",
+   "star": true,
+   "title": "Praktikum Executive Communications AUDI AG",
+   "url": "https://careers.audi.com/index.html?jobId=8EE9983996021FE1BCE1E3A1B3DE1397"
   }
  ],
  "last_missing_parts": [],
- "last_run": "2026-12-08T14:01:14+00:00",
+ "last_run": "2026-12-08T14:12:03+00:00",
  "last_skipped": 0,
  "last_summary_for": "2026-12-07",
- "runs": 63,
+ "runs": 64,
  "tg_offset": 297408924
 }
