@@ -1,5 +1,5 @@
 {
- "alerts": 2,
+ "alerts": 3,
  "commands_set": true,
  "events": [
   {
@@ -33,12 +33,28 @@
    "star": true,
    "title": "Intern in Strategy & Management Support for AI Transformation Global Quality Mercedes-Benz Plant Sindelfingen, Sindelfingen Start from: 01.02.2027",
    "url": "https://jobs.mercedes-benz.com/enUS/intern-in-strategy-and-management-support-for-ai-transformation-global-quality-250168-mer0004aey"
+  },
+  {
+   "at": "2026-12-08T02:25:00+00:00",
+   "kind": "possible",
+   "site": "Fraunhofer (central portal) – Stuttgart",
+   "star": true,
+   "title": "Studien-/Abschlussarbeit: Simulation und Optimierung wasserstoffbetriebener Prozesswärmeanlagen",
+   "url": "https://jobs.fraunhofer.de/search/?q=&locationsearch=Stuttgart&sortColumn=referencedate&sortDirection=desc"
+  },
+  {
+   "at": "2026-12-08T02:25:00+00:00",
+   "kind": "possible",
+   "site": "Fraunhofer (central portal) – Stuttgart",
+   "star": true,
+   "title": "Abschlussarbeit - Entwicklung einer Bewertungsmatrix für eine modulare On-Demand-Produktion",
+   "url": "https://jobs.fraunhofer.de/search/?q=&locationsearch=Stuttgart&sortColumn=referencedate&sortDirection=desc"
   }
  ],
  "last_missing_parts": [],
- "last_run": "2026-12-08T02:11:41+00:00",
+ "last_run": "2026-12-08T02:27:24+00:00",
  "last_skipped": 0,
  "last_summary_for": "2026-12-07",
- "runs": 14,
+ "runs": 15,
  "tg_offset": 297408924
 }
