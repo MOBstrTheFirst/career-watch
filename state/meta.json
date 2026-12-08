@@ -1,5 +1,5 @@
 {
- "alerts": 63,
+ "alerts": 68,
  "commands_set": true,
  "events": [
   {
@@ -601,12 +601,44 @@
    "star": true,
    "title": "Analog Electronics Design Engineer (m/f/d) High Voltage",
    "url": "https://amat.wd1.myworkdayjobs.com/External?State_Region_Province=bd89fff5ffa6440a9abeaf2c5c1dc37c"
+  },
+  {
+   "at": "2026-12-08T13:12:52+00:00",
+   "kind": "possible",
+   "site": "MTU Aero Engines",
+   "star": false,
+   "title": "Beteiligungscontroller Segment Performance Management (all genders)",
+   "url": "https://www.mtu.de/careers/online-job-market/s/all/all/all/all/"
+  },
+  {
+   "at": "2026-12-08T13:10:15+00:00",
+   "kind": "new",
+   "site": "Volkswagen Group – Porsche AG",
+   "star": true,
+   "title": "Praktikum (m/w/d) Elektronische Systeme & Leistungselektronik",
+   "url": "https://jobs.porsche.com/index.php?ac=jobad&id=22331"
+  },
+  {
+   "at": "2026-12-08T13:12:44+00:00",
+   "kind": "new",
+   "site": "Volkswagen Group – Audi",
+   "star": true,
+   "title": "Praktikum Geschäftsfeldstrategie Individualisierung – Digitale Geschäftsmodelle",
+   "url": "https://careers.audi.com/index.html?jobId=CE6634AF2C021FE1BCC41D7C57225621"
+  },
+  {
+   "at": "2026-12-08T13:11:13+00:00",
+   "kind": "possible",
+   "site": "Aumovio (ex-Continental automotive)",
+   "star": false,
+   "title": "(Senior) Consolidation Manager (m/f/d)",
+   "url": "https://jobs.aumovio.com/en/jobs/#/?location=%7B%22title%22:%22Germany%22,%22type%22:%22country%22,%22countryCode%22:%22de%22%7D&itemsPerPage=100"
   }
  ],
  "last_missing_parts": [],
- "last_run": "2026-12-08T12:56:41+00:00",
+ "last_run": "2026-12-08T13:13:25+00:00",
  "last_skipped": 0,
  "last_summary_for": "2026-12-07",
- "runs": 59,
+ "runs": 60,
  "tg_offset": 297408924
 }
