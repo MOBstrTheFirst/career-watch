@@ -1,5 +1,5 @@
 {
- "alerts": 93,
+ "alerts": 95,
  "commands_set": true,
  "events": [
   {
@@ -889,12 +889,28 @@
    "star": false,
    "title": "PreMaster Programm - Gap Year - Firmware-Entwicklung ctrlX AUTOMATION mit KI",
    "url": "https://jobs.bosch.com/en/job/REF278336O-premaster-programm-gap-year-firmware-entwicklung-ctrlx-automation-mit-ki"
+  },
+  {
+   "at": "2026-12-08T17:27:27+00:00",
+   "kind": "new",
+   "site": "Bosch – Renningen",
+   "star": true,
+   "title": "Masterarbeit im Bereich adaptiver Regelung von elektrischen Antrieben",
+   "url": "https://jobs.bosch.com/en/job/REF302754L-masterarbeit-im-bereich-adaptiver-regelung-von-elektrischen-antrieben"
+  },
+  {
+   "at": "2026-12-08T17:27:27+00:00",
+   "kind": "new",
+   "site": "Bosch – Stuttgart - Ost",
+   "star": true,
+   "title": "Werkstudent für den Bereich Personal (m/w/div.)",
+   "url": "https://jobs.bosch.com/en/job/REF302581C-werkstudent-fuer-den-bereich-personal-m-w-div"
   }
  ],
  "last_missing_parts": [],
- "last_run": "2026-12-08T17:16:39+00:00",
+ "last_run": "2026-12-08T17:29:24+00:00",
  "last_skipped": 0,
  "last_summary_for": "2026-12-07",
- "runs": 76,
+ "runs": 77,
  "tg_offset": 297408924
 }
