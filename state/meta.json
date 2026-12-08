@@ -1,5 +1,5 @@
 {
- "alerts": 91,
+ "alerts": 92,
  "commands_set": true,
  "events": [
   {
@@ -833,15 +833,22 @@
    "star": true,
    "title": "SerDes Analog Design & Correlation, Principal Engineer - 18617",
    "url": "https://careers.synopsys.com/location/bavaria-jobs/44408/2921044-2951839/3"
+  },
+  {
+   "at": "2026-12-08T17:00:32+00:00",
+   "kind": "new",
+   "site": "ZF Friedrichshafen – Germany (newest first)",
+   "star": false,
+   "title": "B.Eng. Mechatronik (m/w/d) - Stammbereich Produktentwicklung ab 01.09.2027 in Hannover",
+   "url": "https://jobs.zf.com/job/Hannover-B_Eng_-Mechatronik-%28mwd%29-Stammbereich-Produktentwicklung-ab-01_09_2027-in-Hannover-NI-30453/1464382933"
   }
  ],
  "last_missing_parts": [
-  1,
-  2
+  1
  ],
- "last_run": "2026-12-08T16:51:53+00:00",
+ "last_run": "2026-12-08T17:06:43+00:00",
  "last_skipped": 0,
  "last_summary_for": "2026-12-07",
- "runs": 74,
+ "runs": 75,
  "tg_offset": 297408924
 }
