@@ -1,5 +1,5 @@
 {
- "alerts": 68,
+ "alerts": 69,
  "commands_set": true,
  "events": [
   {
@@ -633,12 +633,28 @@
    "star": false,
    "title": "(Senior) Consolidation Manager (m/f/d)",
    "url": "https://jobs.aumovio.com/en/jobs/#/?location=%7B%22title%22:%22Germany%22,%22type%22:%22country%22,%22countryCode%22:%22de%22%7D&itemsPerPage=100"
+  },
+  {
+   "at": "2026-12-08T13:25:45+00:00",
+   "kind": "possible",
+   "site": "Siemens Healthineers – Bavaria",
+   "star": false,
+   "title": "Manufacturing Engineer",
+   "url": "https://careers.siemens-healthineers.com/global/en/search-results?qstate=Bavaria"
+  },
+  {
+   "at": "2026-12-08T13:25:45+00:00",
+   "kind": "possible",
+   "site": "Siemens Healthineers – Bavaria",
+   "star": false,
+   "title": "Save Manufacturing Engineer",
+   "url": "https://careers.siemens-healthineers.com/global/en/search-results?qstate=Bavaria"
   }
  ],
  "last_missing_parts": [],
- "last_run": "2026-12-08T13:13:25+00:00",
+ "last_run": "2026-12-08T13:28:54+00:00",
  "last_skipped": 0,
  "last_summary_for": "2026-12-07",
- "runs": 60,
+ "runs": 61,
  "tg_offset": 297408924
 }
