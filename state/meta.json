@@ -1,5 +1,5 @@
 {
- "alerts": 12,
+ "alerts": 14,
  "commands_set": true,
  "events": [
   {
@@ -97,12 +97,44 @@
    "star": false,
    "title": "Projektleitung (w/m/d) für digitale Transformation / Lean Management",
    "url": "https://jobs.omterra.com/en_US/jobs/FolderDetail/Projektleitung-w-m-d-f-r-digitale-Transformation-Lean-Management/306038"
+  },
+  {
+   "at": "2026-12-08T07:56:30+00:00",
+   "kind": "new",
+   "site": "Siemens Energy",
+   "star": false,
+   "title": "Offshore Wind Turbine Commissioning Specialist",
+   "url": "https://jobs.omterra.com/en_US/jobs/FolderDetail/Offshore-Wind-Turbine-Commissioning-Specialist/308036"
+  },
+  {
+   "at": "2026-12-08T07:54:11+00:00",
+   "kind": "new",
+   "site": "Mercedes-Benz – Stuttgart area",
+   "star": true,
+   "title": "Praktikant*in Batterieproduktion (Pflicht-Praktikum) Mercedes-Benz Plant Untertürkheim, Stuttgart Start from: 01.02.2027",
+   "url": "https://jobs.mercedes-benz.com/enUS/praktikantin-batterieproduktion-pflicht-praktikum-250379-mer0004bfv"
+  },
+  {
+   "at": "2026-12-08T07:54:11+00:00",
+   "kind": "new",
+   "site": "Mercedes-Benz – Stuttgart area",
+   "star": true,
+   "title": "Praktikant*in Leadership Development (Pflicht-Praktikum) Mercedes-Benz Group AG Headquarters, Stuttgart Start from: 01.04.2027",
+   "url": "https://jobs.mercedes-benz.com/enUS/praktikantin-leadership-development-pflicht-praktikum-250375-mer0004bia"
+  },
+  {
+   "at": "2026-12-08T07:54:11+00:00",
+   "kind": "new",
+   "site": "Mercedes-Benz – Stuttgart area",
+   "star": true,
+   "title": "Werkstudent*in Ladesystemintegration Mercedes-Benz Plant Sindelfingen, Sindelfingen Start from: 19.01.2027",
+   "url": "https://jobs.mercedes-benz.com/enUS/werkstudentin-ladesystemintegration-250395-mer0004bii"
   }
  ],
  "last_missing_parts": [],
- "last_run": "2026-12-08T07:41:40+00:00",
+ "last_run": "2026-12-08T07:57:08+00:00",
  "last_skipped": 0,
  "last_summary_for": "2026-12-07",
- "runs": 37,
+ "runs": 38,
  "tg_offset": 297408924
 }
