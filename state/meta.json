@@ -1,5 +1,5 @@
 {
- "alerts": 50,
+ "alerts": 52,
  "commands_set": true,
  "events": [
   {
@@ -417,12 +417,60 @@
    "star": false,
    "title": "IT Support Analyst (m/f/d) - Qualcomm Germany, Munich Munich, Germany IT Support Analyst Gepostete vor 11 Stunden",
    "url": "https://careers.qualcomm.com/careers/job/446722560219"
+  },
+  {
+   "at": "2026-12-08T11:12:12+00:00",
+   "kind": "possible",
+   "site": "Infineon Technologies – Munich/Neubiberg (+Augsburg, 80 km radius)",
+   "star": false,
+   "title": "Principal Engineer Standard Cell Libraries",
+   "url": "https://jobs.infineon.com/careers?domain=infineon.com&location=Neubiberg%2C%20Germany&sort_by=timestamp"
+  },
+  {
+   "at": "2026-12-08T11:12:12+00:00",
+   "kind": "possible",
+   "site": "Infineon Technologies – Munich/Neubiberg (+Augsburg, 80 km radius)",
+   "star": false,
+   "title": "4. Engineering Manager",
+   "url": "https://jobs.infineon.com/careers?domain=infineon.com&location=Neubiberg%2C%20Germany&sort_by=timestamp"
+  },
+  {
+   "at": "2026-12-08T11:12:12+00:00",
+   "kind": "possible",
+   "site": "Infineon Technologies – Munich/Neubiberg (+Augsburg, 80 km radius)",
+   "star": false,
+   "title": "Principal / Senior Staff Engineer Unit Process Development",
+   "url": "https://jobs.infineon.com/careers?domain=infineon.com&location=Neubiberg%2C%20Germany&sort_by=timestamp"
+  },
+  {
+   "at": "2026-12-08T11:12:12+00:00",
+   "kind": "possible",
+   "site": "Infineon Technologies – Munich/Neubiberg (+Augsburg, 80 km radius)",
+   "star": false,
+   "title": "Senior Principal Engineer - Digital Design",
+   "url": "https://jobs.infineon.com/careers?domain=infineon.com&location=Neubiberg%2C%20Germany&sort_by=timestamp"
+  },
+  {
+   "at": "2026-12-08T11:11:14+00:00",
+   "kind": "new",
+   "site": "Aumovio (ex-Continental automotive)",
+   "star": true,
+   "title": "Pflichtpraktikum - .NET Entwicklung - ADAS Testsysteme Job ID: REF82923S",
+   "url": "https://jobs.aumovio.com/en/detail-page/job-detail/REF82923S-p-7adb4d888d6c2ab6c1f321f2a8278efa/pflichtpraktikum-net-entwicklung-adas-testsysteme?tx_conjobs_filter%5Bfilter%5D%5Blocation%5D=%7B%22title%22%3A%22Germany%22%2C%22type%22%3A%22country%22%2C%22countryCode%22%3A%22de%22%7D&tx_conjobs_filter%5BitemsPerPage%5D=100"
+  },
+  {
+   "at": "2026-12-08T11:11:14+00:00",
+   "kind": "new",
+   "site": "Aumovio (ex-Continental automotive)",
+   "star": true,
+   "title": "Pflichtpraktikum - Embedded Linux Entwicklung - ADAS Testsysteme Job ID: REF82924A",
+   "url": "https://jobs.aumovio.com/en/detail-page/job-detail/REF82924A-p-7adb4d888d6c2ab6c1f321f2a8278efa/pflichtpraktikum-embedded-linux-entwicklung-adas-testsysteme?tx_conjobs_filter%5Bfilter%5D%5Blocation%5D=%7B%22title%22%3A%22Germany%22%2C%22type%22%3A%22country%22%2C%22countryCode%22%3A%22de%22%7D&tx_conjobs_filter%5BitemsPerPage%5D=100"
   }
  ],
  "last_missing_parts": [],
- "last_run": "2026-12-08T10:56:26+00:00",
+ "last_run": "2026-12-08T11:12:33+00:00",
  "last_skipped": 0,
  "last_summary_for": "2026-12-07",
- "runs": 51,
+ "runs": 52,
  "tg_offset": 297408924
 }
