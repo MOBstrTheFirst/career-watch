@@ -1,5 +1,5 @@
 {
- "alerts": 42,
+ "alerts": 43,
  "commands_set": true,
  "events": [
   {
@@ -353,12 +353,20 @@
    "star": true,
    "title": "Working Student - Test Automation & Test Systems (m/f/d)",
    "url": "https://jobs.volkswagen-group.com/cariad/job/M%C3%BCnchen-Working-Student-Test-Automation-&-Test-Systems-%28mfd%29-80807/1464176333"
+  },
+  {
+   "at": "2026-12-08T10:10:42+00:00",
+   "kind": "new",
+   "site": "Continental",
+   "star": true,
+   "title": "Mitarbeiter Nachrichtentechnik / Informations- und Kommunikationstechnik (m/w/divers) - REF98596T Job ID: REF98596T",
+   "url": "https://jobs.continental.com/en/detail-page/job-detail/REF98596T-p-7351624b9330614a64108b7041365494/mitarbeiter-nachrichtentechnik-informations-und-kommunikationstechnik-m-w-divers-ref98596t?tx_conjobs_filter%5Bfilter%5D%5Blocation%5D=%7B%22title%22%3A%22Germany%22%2C%22type%22%3A%22country%22%2C%22countryCode%22%3A%22de%22%7D"
   }
  ],
  "last_missing_parts": [],
- "last_run": "2026-12-08T09:57:25+00:00",
+ "last_run": "2026-12-08T10:15:33+00:00",
  "last_skipped": 0,
  "last_summary_for": "2026-12-07",
- "runs": 47,
+ "runs": 48,
  "tg_offset": 297408924
 }
