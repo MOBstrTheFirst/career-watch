@@ -1,5 +1,5 @@
 {
- "alerts": 53,
+ "alerts": 56,
  "commands_set": true,
  "events": [
   {
@@ -449,12 +449,36 @@
    "star": false,
    "title": "Job Disponent Transportlogistik - Export (m/w/d) Rheinmetall Technical Publications GmbH | Penzberg",
    "url": "https://www.rheinmetall.com/de/job/disponent_transportlogistik_export__m_w_d_/1205767"
+  },
+  {
+   "at": "2026-12-09T13:26:57+00:00",
+   "kind": "new",
+   "site": "Siemens Energy",
+   "star": true,
+   "title": "Werkstudent (w/m/d) Künstliche Intelligenz (KI) / Large Language Models (LLMs) für Penetrationstests",
+   "url": "https://jobs.omterra.com/en_US/jobs/FolderDetail/Werkstudent-w-m-d-K-nstliche-Intelligenz-KI-Large-Language-Models-LLMs-f-r-Penetrationstests/308900"
+  },
+  {
+   "at": "2026-12-09T13:23:55+00:00",
+   "kind": "possible",
+   "site": "Volkswagen Group – Porsche AG",
+   "star": false,
+   "title": "SAP TM Lead (all genders)",
+   "url": "https://jobs.porsche.com/index.php?ac=search_result&search_criterion_physical_location%5B%5D=215&search_criterion_physical_location%5B%5D=214&search_criterion_physical_location%5B%5D=38&search_criterion_physical_location%5B%5D=39&search_criterion_physical_location%5B%5D=211&search_criterion_physical_location%5B%5D=42&search_criterion_physical_location%5B%5D=240&search_criterion_physical_location%5B%5D=301&search_criterion_physical_location%5B%5D=201&search_criterion_physical_location%5B%5D=269&search_criterion_physical_location%5B%5D=196&search_criterion_physical_location%5B%5D=56&search_criterion_physical_location%5B%5D=150&search_criterion_physical_location%5B%5D=190&search_criterion_physical_location%5B%5D=59&search_criterion_physical_location%5B%5D=300&search_criterion_physical_location%5B%5D=15&search_criterion_physical_location%5B%5D=65&search_criterion_physical_location%5B%5D=184&search_criterion_physical_location%5B%5D=195&search_criterion_physical_location%5B%5D=180&search_criterion_physical_location%5B%5D=292&search_criterion_physical_location%5B%5D=73&search_criterion_physical_location%5B%5D=177&search_criterion_physical_location%5B%5D=14&search_criterion_physical_location%5B%5D=75&search_criterion_physical_location%5B%5D=376&search_criterion_physical_location%5B%5D=78&search_criterion_physical_location%5B%5D=171&search_criterion_physical_location%5B%5D=135&search_criterion_channel%5B%5D=12"
+  },
+  {
+   "at": "2026-12-09T13:26:01+00:00",
+   "kind": "possible",
+   "site": "Infineon Technologies – Regensburg",
+   "star": true,
+   "title": "Werkstudent – R&D Software Development & Agentic Workflows (w/m/div)",
+   "url": "https://jobs.infineon.com/careers?domain=infineon.com&location=Regensburg%2C%20Germany&sort_by=timestamp"
   }
  ],
  "last_missing_parts": [],
- "last_run": "2026-12-09T13:12:08+00:00",
+ "last_run": "2026-12-09T13:27:13+00:00",
  "last_skipped": 0,
  "last_summary_for": "2026-12-08",
- "runs": 59,
+ "runs": 60,
  "tg_offset": 297408924
 }
