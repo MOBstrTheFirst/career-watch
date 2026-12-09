@@ -1,5 +1,5 @@
 {
- "alerts": 46,
+ "alerts": 47,
  "commands_set": true,
  "events": [
   {
@@ -369,12 +369,20 @@
    "star": true,
    "title": "Werkstudent - Wafertest Entwicklung (w/m/div) Regensburg HRC1927271",
    "url": "https://jobs.infineon.com/careers/job/563808972534338?domain=infineon.com"
+  },
+  {
+   "at": "2026-12-09T12:25:18+00:00",
+   "kind": "new",
+   "site": "Texas Instruments",
+   "star": false,
+   "title": "Industrial Engineer m/f/d Locations Freising, Bayern, Germany Posting Date 12/09/2026",
+   "url": "https://careers.ti.com/en/sites/CX/job/25017343?location=Germany&mode=location&sortBy=POSTING_DATES_DESC"
   }
  ],
  "last_missing_parts": [],
- "last_run": "2026-12-09T12:11:52+00:00",
+ "last_run": "2026-12-09T12:26:13+00:00",
  "last_skipped": 0,
  "last_summary_for": "2026-12-08",
- "runs": 55,
+ "runs": 56,
  "tg_offset": 297408924
 }
