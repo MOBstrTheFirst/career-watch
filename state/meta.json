@@ -1,5 +1,5 @@
 {
- "alerts": 27,
+ "alerts": 28,
  "commands_set": true,
  "events": [
   {
@@ -185,12 +185,20 @@
    "star": true,
    "title": "Diehl Defence Abschlussarbeit im Bereich Ballistik & Konzeption 09.12.2026 Forschung/Entwicklung/Engineering Röthenbach a.d. Pegnitz",
    "url": "https://new.diehl.com/career/de/jobs-bewerbung/stellenboerse/vacancies/abschlussarbeit-im-bereich-ballistik-konzeption"
+  },
+  {
+   "at": "2026-12-09T09:56:17+00:00",
+   "kind": "new",
+   "site": "Infineon Technologies – Regensburg",
+   "star": true,
+   "title": "Werkstudent - Wafertest Entwicklung (w/m/div) Regensburg HRC1927185",
+   "url": "https://jobs.infineon.com/careers/job/563808972533734?domain=infineon.com"
   }
  ],
  "last_missing_parts": [],
- "last_run": "2026-12-09T09:41:56+00:00",
+ "last_run": "2026-12-09T09:57:07+00:00",
  "last_skipped": 0,
  "last_summary_for": "2026-12-08",
- "runs": 45,
+ "runs": 46,
  "tg_offset": 297408924
 }
