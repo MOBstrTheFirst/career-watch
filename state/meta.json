@@ -1,5 +1,5 @@
 {
- "alerts": 60,
+ "alerts": 70,
  "commands_set": true,
  "events": [
   {
@@ -505,12 +505,100 @@
    "star": false,
    "title": "Job Systemingenieur UAS (m/w/d) Rheinmetall Technical Publications GmbH | Penzberg",
    "url": "https://www.rheinmetall.com/de/job/systemingenieur_uas__m_w_d_/1245869"
+  },
+  {
+   "at": "2026-12-09T14:26:22+00:00",
+   "kind": "new",
+   "site": "Rohde & Schwarz",
+   "star": false,
+   "title": "Senior Software Architect Test Automation (m/w/d)",
+   "url": "https://www.rohde-schwarz.com/de/karriere/stellenangebote/senior-software-architect-test-automation-m-w-d_251563-1715083.html"
+  },
+  {
+   "at": "2026-12-09T14:26:22+00:00",
+   "kind": "new",
+   "site": "Bosch – Schwieberdingen",
+   "star": true,
+   "title": "Masterarbeit Modellbasierte Reglerauslegung und automatisierte Vorkalibrierung für DC-DC-Wandler",
+   "url": "https://jobs.bosch.com/en/job/REF302846Q-masterarbeit-modellbasierte-reglerauslegung-und-automatisierte-vorkalibrierung-fuer-dc-dc-wandler"
+  },
+  {
+   "at": "2026-12-09T14:26:22+00:00",
+   "kind": "new",
+   "site": "Bosch – Stuttgart - Feuerbach",
+   "star": false,
+   "title": "Nachwuchsprogramm im kaufmännischen Bereich (w/m/div.)",
+   "url": "https://jobs.bosch.com/en/job/REF172348A-nachwuchsprogramm-im-kaufmaennischen-bereich-w-m-div"
+  },
+  {
+   "at": "2026-12-09T14:25:09+00:00",
+   "kind": "new",
+   "site": "Bosch – Blaichach",
+   "star": true,
+   "title": "Praktikum im Sondermaschinenbau – Konstruktion und Entwicklung",
+   "url": "https://jobs.bosch.com/en/job/REF302857S-praktikum-im-sondermaschinenbau-konstruktion-und-entwicklung"
+  },
+  {
+   "at": "2026-12-09T14:25:09+00:00",
+   "kind": "new",
+   "site": "Bosch – Blaichach",
+   "star": true,
+   "title": "Praktikum in der Digitalisierung und Fertigungsplanung - Intralogistik",
+   "url": "https://jobs.bosch.com/en/job/REF302823J-praktikum-in-der-digitalisierung-und-fertigungsplanung-intralogistik"
+  },
+  {
+   "at": "2026-12-09T14:25:09+00:00",
+   "kind": "new",
+   "site": "Bosch – Reutlingen - Kusterdingen",
+   "star": false,
+   "title": "Küchenhelfer (Teilzeit, w/m/div.)",
+   "url": "https://jobs.bosch.com/en/job/REF302327X-kuechenhelfer-teilzeit-w-m-div"
+  },
+  {
+   "at": "2026-12-09T14:25:09+00:00",
+   "kind": "possible",
+   "site": "Mercedes-Benz – Stuttgart area",
+   "star": true,
+   "title": "Internship (323)",
+   "url": "https://jobs.mercedes-benz.com/enUS?enUS=&PositionLocation.Distance=%2250%22&PositionLocation=%221107850%22"
+  },
+  {
+   "at": "2026-12-09T14:25:24+00:00",
+   "kind": "new",
+   "site": "Bosch – Leinfelden - Echterdingen",
+   "star": true,
+   "title": "Praktikum in der Video- und Livestreamproduktion",
+   "url": "https://jobs.bosch.com/en/job/REF302847S-praktikum-in-der-video-und-livestreamproduktion"
+  },
+  {
+   "at": "2026-12-09T14:25:24+00:00",
+   "kind": "new",
+   "site": "Bosch – Schweinfurt",
+   "star": false,
+   "title": "Versandmitarbeiter (w/m/div.) - befristet",
+   "url": "https://jobs.bosch.com/en/job/REF302725K-versandmitarbeiter-w-m-div-befristet"
+  },
+  {
+   "at": "2026-12-09T14:25:24+00:00",
+   "kind": "new",
+   "site": "Infineon Technologies – Munich/Neubiberg (+Augsburg, 80 km radius)",
+   "star": false,
+   "title": "Senior Staff Engineer Electrostatic Discharge Solutions (f/m/div) München HRC1922556 Hybrid",
+   "url": "https://jobs.infineon.com/careers/job/563808972492325?domain=infineon.com"
+  },
+  {
+   "at": "2026-12-09T14:26:34+00:00",
+   "kind": "new",
+   "site": "Bosch – München – Neuperlach",
+   "star": false,
+   "title": "Enterprise Architect (w/m/div.)",
+   "url": "https://jobs.bosch.com/en/job/REF302548I-enterprise-architect-w-m-div"
   }
  ],
  "last_missing_parts": [],
- "last_run": "2026-12-09T14:11:35+00:00",
+ "last_run": "2026-12-09T14:26:57+00:00",
  "last_skipped": 0,
  "last_summary_for": "2026-12-08",
- "runs": 63,
+ "runs": 64,
  "tg_offset": 297408924
 }
