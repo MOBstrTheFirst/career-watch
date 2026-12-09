@@ -1,5 +1,5 @@
 {
- "alerts": 34,
+ "alerts": 35,
  "commands_set": true,
  "events": [
   {
@@ -257,12 +257,20 @@
    "star": true,
    "title": "Bachelor-/Masterarbeit: NextGen-Faserverbundwerkstoffe: Nachhaltiges Surfboard 1",
    "url": "https://jobs.fraunhofer.de/job/Karlsruhe-Bachelor-Masterarbeit-NextGen-Faserverbundwerkstoffe-Nachhaltiges-Surfboard-1-76131/1464602233"
+  },
+  {
+   "at": "2026-12-09T11:08:48+00:00",
+   "kind": "new",
+   "site": "Knorr-Bremse – Germany (newest first)",
+   "star": true,
+   "title": "Werkstudent (m/w/d) im Bereich Auftragszentrum",
+   "url": "https://careers.knorr-bremse.com/job/Aldersbach-Werkstudent-%28mwd%29-im-Bereich-Auftragszentrum-94501/1450691733"
   }
  ],
  "last_missing_parts": [],
- "last_run": "2026-12-09T10:56:56+00:00",
+ "last_run": "2026-12-09T11:11:42+00:00",
  "last_skipped": 0,
  "last_summary_for": "2026-12-08",
- "runs": 50,
+ "runs": 51,
  "tg_offset": 297408924
 }
