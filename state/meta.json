@@ -1,5 +1,5 @@
 {
- "alerts": 20,
+ "alerts": 22,
  "commands_set": true,
  "events": [
   {
@@ -97,12 +97,44 @@
    "star": false,
    "title": "Senior Consultant Compensation SAP HCM (d/m/w/x) Mercedes-Benz Office Campus Vaihingen, Stuttgart Start from: immediately",
    "url": "https://jobs.mercedes-benz.com/enUS/senior-consultant-compensation-sap-hcm-dmwx-250593-mer0004auh"
+  },
+  {
+   "at": "2026-12-09T08:25:30+00:00",
+   "kind": "possible",
+   "site": "Siemens Healthineers – Bavaria",
+   "star": true,
+   "title": "Masterarbeit - Erweiterung der Dynamik von Röntgendetektoren durch intelligentes Frame Summing",
+   "url": "https://careers.siemens-healthineers.com/global/en/search-results?qstate=Bavaria"
+  },
+  {
+   "at": "2026-12-09T08:25:30+00:00",
+   "kind": "possible",
+   "site": "Siemens Healthineers – Bavaria",
+   "star": true,
+   "title": "Save Masterarbeit - Erweiterung der Dynamik von Röntgendetektoren durch intelligentes Frame Summing",
+   "url": "https://careers.siemens-healthineers.com/global/en/search-results?qstate=Bavaria"
+  },
+  {
+   "at": "2026-12-09T08:25:30+00:00",
+   "kind": "possible",
+   "site": "Synopsys – Bavaria",
+   "star": false,
+   "title": "ASIC Digital Design , Staff Engineer",
+   "url": "https://careers.synopsys.com/location/bavaria-jobs/44408/2921044-2951839/3"
+  },
+  {
+   "at": "2026-12-09T08:25:30+00:00",
+   "kind": "possible",
+   "site": "Synopsys – Bavaria",
+   "star": false,
+   "title": "R&D Engineering, Principal Engineer",
+   "url": "https://careers.synopsys.com/location/bavaria-jobs/44408/2921044-2951839/3"
   }
  ],
  "last_missing_parts": [],
- "last_run": "2026-12-09T08:12:00+00:00",
+ "last_run": "2026-12-09T08:26:21+00:00",
  "last_skipped": 0,
  "last_summary_for": "2026-12-08",
- "runs": 39,
+ "runs": 40,
  "tg_offset": 297408924
 }
