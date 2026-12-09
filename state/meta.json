@@ -1,5 +1,5 @@
 {
- "alerts": 38,
+ "alerts": 39,
  "commands_set": true,
  "events": [
   {
@@ -289,12 +289,20 @@
    "star": true,
    "title": "Diehl Metering Pflichtpraktikant (m/w/d) Hardwareentwicklung - Sommersemester 2027 09.12.2026 Forschung/Entwicklung/Engineering Ansbach",
    "url": "https://new.diehl.com/career/de/jobs-bewerbung/stellenboerse/vacancies/pflichtpraktikant-m-w-d-hardwareentwicklung-sommersemester-2027"
+  },
+  {
+   "at": "2026-12-09T11:53:55+00:00",
+   "kind": "new",
+   "site": "Mercedes-Benz – Stuttgart area",
+   "star": true,
+   "title": "Praktikant*in Unfallforschung Mercedes-Benz Plant Sindelfingen, Sindelfingen Start from: 01.03.2027",
+   "url": "https://jobs.mercedes-benz.com/enUS/praktikantin-unfallforschung-250640-mer0004bjl"
   }
  ],
  "last_missing_parts": [],
- "last_run": "2026-12-09T11:42:20+00:00",
+ "last_run": "2026-12-09T11:57:07+00:00",
  "last_skipped": 0,
  "last_summary_for": "2026-12-08",
- "runs": 53,
+ "runs": 54,
  "tg_offset": 297408924
 }
