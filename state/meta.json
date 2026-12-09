@@ -1,5 +1,5 @@
 {
- "alerts": 5,
+ "alerts": 6,
  "commands_set": true,
  "events": [
   {
@@ -17,12 +17,20 @@
    "star": true,
    "title": "Praktikum – Digital Engagement (w/m/d)",
    "url": "https://careers.audi.com/desktop.html#/SEARCH/SIMPLE/"
+  },
+  {
+   "at": "2026-12-09T03:14:38+00:00",
+   "kind": "new",
+   "site": "Siemens Energy",
+   "star": false,
+   "title": "Supplier Quality Manager (f/m/d) Piping",
+   "url": "https://jobs.omterra.com/en_US/jobs/FolderDetail/Supplier-Quality-Manager-f-m-d-Piping/301994"
   }
  ],
  "last_missing_parts": [],
- "last_run": "2026-12-09T02:57:44+00:00",
+ "last_run": "2026-12-09T03:14:57+00:00",
  "last_skipped": 0,
  "last_summary_for": "2026-12-08",
- "runs": 16,
+ "runs": 17,
  "tg_offset": 297408924
 }
