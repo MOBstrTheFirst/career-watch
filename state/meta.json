@@ -1,5 +1,5 @@
 {
- "alerts": 58,
+ "alerts": 60,
  "commands_set": true,
  "events": [
   {
@@ -489,12 +489,28 @@
    "star": true,
    "title": "Masterand (m/w/d) KI-geschützte Optimierung eines Fahrzeugupdates",
    "url": "https://jobs.porsche.com/index.php?ac=jobad&id=22372"
+  },
+  {
+   "at": "2026-12-09T14:11:00+00:00",
+   "kind": "new",
+   "site": "Fraunhofer (central portal) – Augsburg",
+   "star": true,
+   "title": "Abschlussarbeit: Recycling von Hochdruck/ Wasserstoff Tanks aus carbonfaserverstärktem Kunststoff",
+   "url": "https://jobs.fraunhofer.de/job/Augsburg-Abschlussarbeit-Recycling-von-Hochdruck-Wasserstoff-Tanks-aus-carbonfaserverst%C3%A4rktem-Kunststoff-86159/1464708333"
+  },
+  {
+   "at": "2026-12-09T14:11:00+00:00",
+   "kind": "new",
+   "site": "Rheinmetall",
+   "star": false,
+   "title": "Job Systemingenieur UAS (m/w/d) Rheinmetall Technical Publications GmbH | Penzberg",
+   "url": "https://www.rheinmetall.com/de/job/systemingenieur_uas__m_w_d_/1245869"
   }
  ],
  "last_missing_parts": [],
- "last_run": "2026-12-09T13:57:07+00:00",
+ "last_run": "2026-12-09T14:11:35+00:00",
  "last_skipped": 0,
  "last_summary_for": "2026-12-08",
- "runs": 62,
+ "runs": 63,
  "tg_offset": 297408924
 }
