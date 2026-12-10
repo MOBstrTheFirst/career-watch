@@ -1,5 +1,5 @@
 {
- "alerts": 9,
+ "alerts": 10,
  "commands_set": true,
  "events": [
   {
@@ -161,12 +161,20 @@
    "star": false,
    "title": "Expert PLM & Engineering Transformation (AI-Driven Future Engineering) (d/m/w/x) Mercedes-Benz Plant Sindelfingen, Sindelfingen Start from: immediatel",
    "url": "https://jobs.mercedes-benz.com/enUS/expert-plm-and-engineering-transformation-ai-driven-future-engineering-dmwx-239687-mer000481x"
+  },
+  {
+   "at": "2026-12-10T07:39:19+00:00",
+   "kind": "new",
+   "site": "Mercedes-Benz – Stuttgart area",
+   "star": true,
+   "title": "Praktikant*in Fabrikplanung (Pflicht-Praktikum) Esslingen am Neckar, Emil-Kessler-Str. 4 Start from: 01.03.2027",
+   "url": "https://jobs.mercedes-benz.com/enUS/praktikantin-fabrikplanung-pflicht-praktikum-250789-mer0004a3c"
   }
  ],
  "last_missing_parts": [],
- "last_run": "2026-12-10T07:26:39+00:00",
+ "last_run": "2026-12-10T07:41:35+00:00",
  "last_skipped": 0,
  "last_summary_for": "2026-12-09",
- "runs": 34,
+ "runs": 35,
  "tg_offset": 297408924
 }
