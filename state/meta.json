@@ -1,5 +1,5 @@
 {
- "alerts": 45,
+ "alerts": 47,
  "commands_set": true,
  "events": [
   {
@@ -433,12 +433,20 @@
    "star": true,
    "title": "Praktikum: Anlagendigitalisierung und Industrial IoT - Produktionsanlagen vernetzen",
    "url": "https://jobs.fraunhofer.de/job/Augsburg-Praktikum-Anlagendigitalisierung-und-Industrial-IoT-Produktionsanlagen-vernetzen-86159/1465023333"
+  },
+  {
+   "at": "2026-12-10T11:12:52+00:00",
+   "kind": "new",
+   "site": "Siemens Energy",
+   "star": false,
+   "title": "Transfer Pricing Manager (f/m/d)",
+   "url": "https://jobs.omterra.com/en_US/jobs/FolderDetail/Transfer-Pricing-Manager-f-m-d/300509"
   }
  ],
  "last_missing_parts": [],
- "last_run": "2026-12-10T11:01:49+00:00",
+ "last_run": "2026-12-10T11:13:10+00:00",
  "last_skipped": 0,
  "last_summary_for": "2026-12-09",
- "runs": 50,
+ "runs": 51,
  "tg_offset": 297408924
 }
