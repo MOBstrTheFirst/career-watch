@@ -1,5 +1,5 @@
 {
- "alerts": 62,
+ "alerts": 65,
  "commands_set": true,
  "events": [
   {
@@ -537,12 +537,36 @@
    "star": true,
    "title": "Pflichtpraktikum in der Fertigungsplanung - ECA",
    "url": "https://jobs.bosch.com/en/?country=de&location=B%C3%BChl/B%C3%BChlertal"
+  },
+  {
+   "at": "2026-12-10T13:14:46+00:00",
+   "kind": "new",
+   "site": "KION Group (Linde MH, STILL...)",
+   "star": true,
+   "title": "Pflichtpraktikant (m/w/d) im Bereich Industrial Engineering - Prozessgestaltung und -analyse",
+   "url": "https://kiongroup.wd3.myworkdayjobs.com/en-US/KIONGroup/job/Aschaffenburg-Germany/Pflichtpraktikant--m-w-d--im-Bereich-Industrial-Engineering---Prozessgestaltung-und--analyse_JR-0100008?locations=224348e9dfee011db0bbe59e940182e7&locations=e1577d0fdc11013580d9a3c07909566c&locations=224348e9dfee015ba5cfc19f940152ea&locations=01fe8c1c6a010100ecddd87783e00000&locations=224348e9dfee015cbc9941a1940175ef&locations=4c70673cb74d1000f0dcefdb50260000&locations=81cf4c0f4eca1000b56e3231db9a0000&locations=224348e9dfee0107e5db42a194017aef&locations=da5cfc58f2291000f03a387065730000&locations=224348e9dfee01dd47cd26a09401a1eb&locations=17a15991ea181000f5c3aed3b7370000&locations=224348e9dfee019371513da1940166ef&locations=224348e9dfee01e995be7da1940142f0&locations=99bd71f907e9010153bd682109860000&locations=e6eb687a1b5101146dff69daf3017fb2&locations=224348e9dfee01ec86e9bd9f940143ea&locations=224348e9dfee01ef722a0da19401b7ee&locations=224348e9dfee018d585951a19401b1ef&locations=9fe8b5937de00100f92b3de241490000&locations=224348e9dfee019e1c4249a1940193ef&locations=fabccd591d1f01018e5eb200ce160000&locations=8213c698c36b015f0109b2f28a0173b3&locations=224348e9dfee016e8b8391a0940104ed&locations=224348e9dfee01fe58bee29e940178e7&locations=224348e9dfee01842cec4ba194019def&locations=fdd6d6f8882f01008b1d76b27e1b0000&locations=224348e9dfee017bfaf397a0940118ed"
+  },
+  {
+   "at": "2026-12-10T13:14:46+00:00",
+   "kind": "new",
+   "site": "Siemens Energy",
+   "star": false,
+   "title": "Head of Controls & Digitalization Germany (f/m/d)",
+   "url": "https://jobs.omterra.com/en_US/jobs/FolderDetail/Head-of-Controls-Digitalization-Germany-f-m-d/308965"
+  },
+  {
+   "at": "2026-12-10T13:11:54+00:00",
+   "kind": "possible",
+   "site": "Infineon Technologies – Regensburg",
+   "star": true,
+   "title": "Master’s Working Student in Analog Mixed Signal (f/m/div)",
+   "url": "https://jobs.infineon.com/careers?domain=infineon.com&location=Regensburg%2C%20Germany&sort_by=timestamp"
   }
  ],
  "last_missing_parts": [],
- "last_run": "2026-12-10T12:56:00+00:00",
+ "last_run": "2026-12-10T13:15:02+00:00",
  "last_skipped": 0,
  "last_summary_for": "2026-12-09",
- "runs": 58,
+ "runs": 59,
  "tg_offset": 297408924
 }
