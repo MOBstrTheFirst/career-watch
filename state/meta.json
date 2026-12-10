@@ -1,5 +1,5 @@
 {
- "alerts": 58,
+ "alerts": 62,
  "commands_set": true,
  "events": [
   {
@@ -505,12 +505,44 @@
    "star": false,
    "title": "Order and Dispatch Manager (w/m/d) Product Business Arrester & Components",
    "url": "https://jobs.omterra.com/en_US/jobs/FolderDetail/Order-and-Dispatch-Manager-w-m-d-Product-Business-Arrester-Components/297676"
+  },
+  {
+   "at": "2026-12-10T12:55:10+00:00",
+   "kind": "new",
+   "site": "Siemens Energy",
+   "star": false,
+   "title": "Head of Gas Services Germany Controls & Digitalization Germany (f/m/d)",
+   "url": "https://jobs.omterra.com/en_US/jobs/FolderDetail/Head-of-Gas-Services-Germany-Controls-Digitalization-Germany-f-m-d/308965"
+  },
+  {
+   "at": "2026-12-10T12:54:17+00:00",
+   "kind": "new",
+   "site": "Apple – Munich",
+   "star": false,
+   "title": "Senior macOS Engineer - Music Creation Apps",
+   "url": "https://jobs.apple.com/en-us/details/200695907-3241/senior-macos-engineer-music-creation-apps?team=SFTWR"
+  },
+  {
+   "at": "2026-12-10T12:54:17+00:00",
+   "kind": "new",
+   "site": "Volkswagen Group – Porsche AG",
+   "star": true,
+   "title": "Masterand (m/w/d) Robuste elektrische Antriebe für Raumfahrt",
+   "url": "https://jobs.porsche.com/index.php?ac=jobad&id=22373"
+  },
+  {
+   "at": "2026-12-10T12:55:39+00:00",
+   "kind": "possible",
+   "site": "Bosch – Bühl/Bühlertal",
+   "star": true,
+   "title": "Pflichtpraktikum in der Fertigungsplanung - ECA",
+   "url": "https://jobs.bosch.com/en/?country=de&location=B%C3%BChl/B%C3%BChlertal"
   }
  ],
  "last_missing_parts": [],
- "last_run": "2026-12-10T12:41:49+00:00",
+ "last_run": "2026-12-10T12:56:00+00:00",
  "last_skipped": 0,
  "last_summary_for": "2026-12-09",
- "runs": 57,
+ "runs": 58,
  "tg_offset": 297408924
 }
