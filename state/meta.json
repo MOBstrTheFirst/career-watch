@@ -1,5 +1,5 @@
 {
- "alerts": 84,
+ "alerts": 85,
  "commands_set": true,
  "events": [
   {
@@ -737,12 +737,20 @@
    "star": true,
    "title": "Masterand (m/w/d) Konzepterstellung zur automatisierten Bewegungsdatenerfassung von Fahrzeuginsassen für zukünftige Fahrzeugauslegung und -gestaltung",
    "url": "https://jobs.porsche.com/index.php?ac=jobad&id=22395"
+  },
+  {
+   "at": "2026-12-10T15:40:49+00:00",
+   "kind": "possible",
+   "site": "MTU Aero Engines",
+   "star": true,
+   "title": "Werkstudent, Qualitätsmanagement",
+   "url": "https://www.mtu.de/careers/online-job-market/s/all/all/all/all/"
   }
  ],
  "last_missing_parts": [],
- "last_run": "2026-12-10T15:26:47+00:00",
+ "last_run": "2026-12-10T15:41:04+00:00",
  "last_skipped": 0,
  "last_summary_for": "2026-12-09",
- "runs": 68,
+ "runs": 69,
  "tg_offset": 297408924
 }
