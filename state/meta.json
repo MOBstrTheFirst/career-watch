@@ -1,5 +1,5 @@
 {
- "alerts": 10,
+ "alerts": 11,
  "commands_set": true,
  "events": [
   {
@@ -169,12 +169,20 @@
    "star": true,
    "title": "Praktikant*in Fabrikplanung (Pflicht-Praktikum) Esslingen am Neckar, Emil-Kessler-Str. 4 Start from: 01.03.2027",
    "url": "https://jobs.mercedes-benz.com/enUS/praktikantin-fabrikplanung-pflicht-praktikum-250789-mer0004a3c"
+  },
+  {
+   "at": "2026-12-10T07:54:58+00:00",
+   "kind": "new",
+   "site": "Microchip Technology",
+   "star": false,
+   "title": "Senior Test Engineer 1",
+   "url": "https://wd5.myworkdaysite.com/de-DE/recruiting/microchiphr/External/job/Germany---Heilbronn-MCHP/Senior-Test-Engineer-1_R4952-26?locations=df8f2155125a013c9ccd35851001a729&locations=cbdaac00f38f01cf6bcc01b18535ba37&locations=cbdaac00f38f0153faa86cb185350a38&locations=cbdaac00f38f0179aafd07b18535bf37&locations=cbdaac00f38f0150518656b18535fb37&locations=be502edcef7701b90abc7ead966ecf1d"
   }
  ],
  "last_missing_parts": [],
- "last_run": "2026-12-10T07:41:35+00:00",
+ "last_run": "2026-12-10T07:56:58+00:00",
  "last_skipped": 0,
  "last_summary_for": "2026-12-09",
- "runs": 35,
+ "runs": 36,
  "tg_offset": 297408924
 }
