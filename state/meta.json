@@ -1,5 +1,5 @@
 {
- "alerts": 72,
+ "alerts": 79,
  "commands_set": true,
  "events": [
   {
@@ -641,12 +641,68 @@
    "star": false,
    "title": "Senior Staff Engineer S&OP Planning system and Optimization (f/m/div) München HRC1915173 Hybrid Hybrid",
    "url": "https://jobs.infineon.com/careers/job/563808972512908?domain=infineon.com"
+  },
+  {
+   "at": "2026-12-10T14:30:23+00:00",
+   "kind": "new",
+   "site": "Bosch – Stuttgart - Feuerbach",
+   "star": true,
+   "title": "Praktikum im Bereich Manufacturing IT / AI",
+   "url": "https://jobs.bosch.com/en/job/REF302596R-praktikum-im-bereich-manufacturing-it-ai"
+  },
+  {
+   "at": "2026-12-10T14:26:43+00:00",
+   "kind": "new",
+   "site": "Bosch – Reutlingen - Kusterdingen",
+   "star": true,
+   "title": "Pflichtpraktikum Künstliche Intelligenz bei Bosch eBike Systems",
+   "url": "https://jobs.bosch.com/en/job/REF302973U-pflichtpraktikum-kuenstliche-intelligenz-bei-bosch-ebike-systems"
+  },
+  {
+   "at": "2026-12-10T14:26:43+00:00",
+   "kind": "new",
+   "site": "Bosch – Reutlingen - Kusterdingen",
+   "star": false,
+   "title": "Entwicklungsingenieur TCAD Simulation – SiC Leistungshalbleiter (w/m/div.)",
+   "url": "https://jobs.bosch.com/en/job/REF300809E-entwicklungsingenieur-tcad-simulation-sic-leistungshalbleiter-w-m-div"
+  },
+  {
+   "at": "2026-12-10T14:25:34+00:00",
+   "kind": "new",
+   "site": "Bosch – Bamberg",
+   "star": true,
+   "title": "Praktikum - Projekt- & Prozessmanagement",
+   "url": "https://jobs.bosch.com/en/job/REF302968O-praktikum-projekt-prozessmanagement"
+  },
+  {
+   "at": "2026-12-10T14:25:34+00:00",
+   "kind": "new",
+   "site": "Bosch – Leinfelden - Echterdingen",
+   "star": false,
+   "title": "Experte Präferenzmanagement und AEO-Koordination bei der Robert Bosch Power Tools GmbH (m/f/div.)",
+   "url": "https://jobs.bosch.com/en/job/REF285876R-experte-praeferenzmanagement-und-aeo-koordination-bei-der-robert-bosch-power-tools-gmbh-m-f-div"
+  },
+  {
+   "at": "2026-12-10T14:25:34+00:00",
+   "kind": "new",
+   "site": "Bosch – Stuttgart - Weilimdorf",
+   "star": true,
+   "title": "Praktikum im Venture Capital Investment Management",
+   "url": "https://jobs.bosch.com/en/job/REF302987W-praktikum-im-venture-capital-investment-management"
+  },
+  {
+   "at": "2026-12-10T14:25:36+00:00",
+   "kind": "new",
+   "site": "Bosch – München - Mitte",
+   "star": true,
+   "title": "Werkstudent im Digitalization Field Service (w/m/div.)",
+   "url": "https://jobs.bosch.com/en/job/REF302679S-werkstudent-im-digitalization-field-service-w-m-div"
   }
  ],
  "last_missing_parts": [],
- "last_run": "2026-12-10T14:15:44+00:00",
+ "last_run": "2026-12-10T14:30:38+00:00",
  "last_skipped": 0,
  "last_summary_for": "2026-12-09",
- "runs": 63,
+ "runs": 64,
  "tg_offset": 297408924
 }
