@@ -1,11 +1,28 @@
 {
- "alerts": 0,
+ "alerts": 2,
  "commands_set": true,
- "events": [],
+ "events": [
+  {
+   "at": "2026-12-10T23:11:36+00:00",
+   "kind": "new",
+   "site": "Rohde & Schwarz",
+   "star": true,
+   "title": "Werkstudent im Bereich DC Power Supplies und Meter (m/w/d)",
+   "url": "https://www.rohde-schwarz.com/de/karriere/stellenangebote/werkstudent-im-bereich-dc-power-supplies-und-meter-m-w-d_251563-1727488.html"
+  },
+  {
+   "at": "2026-12-10T23:10:23+00:00",
+   "kind": "new",
+   "site": "Hensoldt",
+   "star": false,
+   "title": "Leistungselektronik Entwicklungsingenieur (m/w/d)",
+   "url": "https://jobs.hensoldt.net/job/Ulm-Leistungselektronik-Entwicklungsingenieur-%28mwd%29-89077/1379488655"
+  }
+ ],
  "last_missing_parts": [],
- "last_run": "2026-12-10T22:58:46+00:00",
+ "last_run": "2026-12-10T23:12:03+00:00",
  "last_skipped": 0,
  "last_summary_for": "2026-12-10",
- "runs": 0,
+ "runs": 1,
  "tg_offset": 297408924
 }
