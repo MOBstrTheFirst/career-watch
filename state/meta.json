@@ -1,5 +1,5 @@
 {
- "alerts": 35,
+ "alerts": 38,
  "commands_set": true,
  "events": [
   {
@@ -337,12 +337,44 @@
    "star": true,
    "title": "Working Student (f/m/d) - AI agent development",
    "url": "https://jobs.omterra.com/en_US/jobs/FolderDetail/Working-Student-f-m-d-AI-agent-development/305800"
+  },
+  {
+   "at": "2026-12-10T10:08:18+00:00",
+   "kind": "new",
+   "site": "Rohde & Schwarz",
+   "star": true,
+   "title": "Elektrotechniker Entwicklungssupport HF-Technik Peiler und Empfänger (m/w/d)",
+   "url": "https://www.rohde-schwarz.com/de/karriere/stellenangebote/elektrotechniker-entwicklungssupport-hf-technik-peiler-und-empfaenger-m-w-d_251563-1732801.html"
+  },
+  {
+   "at": "2026-12-10T10:08:18+00:00",
+   "kind": "new",
+   "site": "Rohde & Schwarz",
+   "star": true,
+   "title": "Werkstudent Hardwareentwicklung (m/w/d)",
+   "url": "https://www.rohde-schwarz.com/de/karriere/stellenangebote/werkstudent-hardwareentwicklung-m-w-d_251563-1732800.html"
+  },
+  {
+   "at": "2026-12-10T10:05:53+00:00",
+   "kind": "new",
+   "site": "Fraunhofer (central portal) – München",
+   "star": false,
+   "title": "Doktorand (all genders) im Bereich Protein Design & Phage Engineering",
+   "url": "https://jobs.fraunhofer.de/job/M%C3%BCnchen-Doktorand-%28all-genders%29-im-Bereich-Protein-Design-&-Phage-Engineering-80799/1464992233"
+  },
+  {
+   "at": "2026-12-10T10:08:01+00:00",
+   "kind": "new",
+   "site": "Rheinmetall",
+   "star": false,
+   "title": "Job Software Developer Ground Systems (m/w/d) Rheinmetall Technical Publications GmbH | Penzberg",
+   "url": "https://www.rheinmetall.com/de/job/software_developer_ground_systems__m_w_d_/1246325"
   }
  ],
  "last_missing_parts": [],
- "last_run": "2026-12-10T09:56:23+00:00",
+ "last_run": "2026-12-10T10:08:33+00:00",
  "last_skipped": 0,
  "last_summary_for": "2026-12-09",
- "runs": 45,
+ "runs": 46,
  "tg_offset": 297408924
 }
