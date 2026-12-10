@@ -1,5 +1,5 @@
 {
- "alerts": 12,
+ "alerts": 16,
  "commands_set": true,
  "events": [
   {
@@ -185,12 +185,60 @@
    "star": true,
    "title": "Praktikum - Technologie und Innovation: Adaptive Belichtungssteuerung für Fahrzeugkameras Job ID: REF82950E",
    "url": "https://jobs.aumovio.com/en/detail-page/job-detail/REF82950E-p-3536fb1009260044c204297880b3f5bc/praktikum-technologie-und-innovation-adaptive-belichtungssteuerung-fuer-fahrzeugkameras?tx_conjobs_filter%5Bfilter%5D%5Blocation%5D=%7B%22title%22%3A%22Germany%22%2C%22type%22%3A%22country%22%2C%22countryCode%22%3A%22de%22%7D&tx_conjobs_filter%5BitemsPerPage%5D=100"
+  },
+  {
+   "at": "2026-12-10T08:24:16+00:00",
+   "kind": "new",
+   "site": "Bosch – Blaichach",
+   "star": false,
+   "title": "PreMaster Programm - Digitalisierung und Künstliche Intelligenz im Qualitätsmanagement",
+   "url": "https://jobs.bosch.com/en/job/REF302859S-premaster-programm-digitalisierung-und-kuenstliche-intelligenz-im-qualitaetsmanagement"
+  },
+  {
+   "at": "2026-12-10T08:24:16+00:00",
+   "kind": "new",
+   "site": "Mercedes-Benz – Stuttgart area",
+   "star": true,
+   "title": "Praktikant*in Planung und Steuerung e-Drive Fahrzeuge und Komponenten Mercedes-Benz Plant Sindelfingen, Sindelfingen Start from: 01.02.2027",
+   "url": "https://jobs.mercedes-benz.com/enUS/praktikantin-planung-und-steuerung-e-drive-fahrzeuge-und-komponenten-250805-mer0004blp"
+  },
+  {
+   "at": "2026-12-10T08:25:38+00:00",
+   "kind": "possible",
+   "site": "Synopsys – Bavaria",
+   "star": true,
+   "title": "Technical Engineering Internship ( Physical Design/ P&R) - 20033",
+   "url": "https://careers.synopsys.com/location/bavaria-jobs/44408/2921044-2951839/3"
+  },
+  {
+   "at": "2026-12-10T08:25:38+00:00",
+   "kind": "possible",
+   "site": "Synopsys – Bavaria",
+   "star": false,
+   "title": "SOC Engineering, Principal Engineer (STA)",
+   "url": "https://careers.synopsys.com/location/bavaria-jobs/44408/2921044-2951839/3"
+  },
+  {
+   "at": "2026-12-10T08:25:38+00:00",
+   "kind": "possible",
+   "site": "Synopsys – Bavaria",
+   "star": false,
+   "title": "Staff IP Verification Engineer",
+   "url": "https://careers.synopsys.com/location/bavaria-jobs/44408/2921044-2951839/3"
+  },
+  {
+   "at": "2026-12-10T08:26:07+00:00",
+   "kind": "new",
+   "site": "Bosch – Gunzenhausen",
+   "star": false,
+   "title": "Ingenieur Automatisierung (w/m/div.)",
+   "url": "https://jobs.bosch.com/en/job/REF302105D-ingenieur-automatisierung-w-m-div"
   }
  ],
  "last_missing_parts": [],
- "last_run": "2026-12-10T08:11:52+00:00",
+ "last_run": "2026-12-10T08:26:46+00:00",
  "last_skipped": 0,
  "last_summary_for": "2026-12-09",
- "runs": 37,
+ "runs": 38,
  "tg_offset": 297408924
 }
