@@ -1,5 +1,5 @@
 {
- "alerts": 92,
+ "alerts": 94,
  "commands_set": true,
  "events": [
   {
@@ -809,12 +809,28 @@
    "star": false,
    "title": "Job Mitarbeiter Frachtenmanagement (m/w/d) MS Motorservice International GmbH | Neuenstadt",
    "url": "https://www.rheinmetall.com/de/job/mitarbeiter_frachtenmanagement__m_w_d_/1209922"
+  },
+  {
+   "at": "2026-12-10T17:30:35+00:00",
+   "kind": "new",
+   "site": "Bosch – Waiblingen - Alte Bundesstraße",
+   "star": true,
+   "title": "Pflichtpraktikum im Qualitätsmanagement",
+   "url": "https://jobs.bosch.com/en/job/REF303016F-pflichtpraktikum-im-qualitaetsmanagement"
+  },
+  {
+   "at": "2026-12-10T17:25:03+00:00",
+   "kind": "new",
+   "site": "Bosch – deutschlandweit",
+   "star": true,
+   "title": "Graduate Specialist Program (Trainee) – Fertigung mit Schwerpunkt Digitalisierung",
+   "url": "https://jobs.bosch.com/en/job/REF303002X-graduate-specialist-program-trainee-fertigung-mit-schwerpunkt-digitalisierung"
   }
  ],
  "last_missing_parts": [],
- "last_run": "2026-12-10T17:12:53+00:00",
+ "last_run": "2026-12-10T17:30:53+00:00",
  "last_skipped": 0,
  "last_summary_for": "2026-12-09",
- "runs": 75,
+ "runs": 76,
  "tg_offset": 297408924
 }
