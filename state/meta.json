@@ -1,5 +1,5 @@
 {
- "alerts": 79,
+ "alerts": 81,
  "commands_set": true,
  "events": [
   {
@@ -697,12 +697,28 @@
    "star": true,
    "title": "Werkstudent im Digitalization Field Service (w/m/div.)",
    "url": "https://jobs.bosch.com/en/job/REF302679S-werkstudent-im-digitalization-field-service-w-m-div"
+  },
+  {
+   "at": "2026-12-10T14:42:46+00:00",
+   "kind": "new",
+   "site": "Siemens Energy",
+   "star": false,
+   "title": "Rotordynamics / Bearing Technology Engineer (w/m/d)",
+   "url": "https://jobs.omterra.com/en_US/jobs/FolderDetail/Rotordynamics-Bearing-Technology-Engineer-w-m-d/308612"
+  },
+  {
+   "at": "2026-12-10T14:42:46+00:00",
+   "kind": "new",
+   "site": "Siemens Energy",
+   "star": false,
+   "title": "Senior Konstruktionsingenieur (w/m/d) - Fahrzeugtransformatoren",
+   "url": "https://jobs.omterra.com/en_US/jobs/FolderDetail/Senior-Konstruktionsingenieur-w-m-d-Fahrzeugtransformatoren/308699"
   }
  ],
  "last_missing_parts": [],
- "last_run": "2026-12-10T14:30:38+00:00",
+ "last_run": "2026-12-10T14:43:10+00:00",
  "last_skipped": 0,
  "last_summary_for": "2026-12-09",
- "runs": 64,
+ "runs": 65,
  "tg_offset": 297408924
 }
