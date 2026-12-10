@@ -1,11 +1,20 @@
 {
- "alerts": 0,
+ "alerts": 1,
  "commands_set": true,
- "events": [],
+ "events": [
+  {
+   "at": "2026-12-10T00:55:37+00:00",
+   "kind": "possible",
+   "site": "Synopsys – Bavaria",
+   "star": false,
+   "title": "Senior Staff Applications Engineer",
+   "url": "https://careers.synopsys.com/location/bavaria-jobs/44408/2921044-2951839/3"
+  }
+ ],
  "last_missing_parts": [],
- "last_run": "2026-12-10T00:42:01+00:00",
+ "last_run": "2026-12-10T00:56:59+00:00",
  "last_skipped": 0,
  "last_summary_for": "2026-12-09",
- "runs": 7,
+ "runs": 8,
  "tg_offset": 297408924
 }
