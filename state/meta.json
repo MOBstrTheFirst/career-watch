@@ -1,5 +1,5 @@
 {
- "alerts": 85,
+ "alerts": 86,
  "commands_set": true,
  "events": [
   {
@@ -745,12 +745,20 @@
    "star": true,
    "title": "Werkstudent, Qualitätsmanagement",
    "url": "https://www.mtu.de/careers/online-job-market/s/all/all/all/all/"
+  },
+  {
+   "at": "2026-12-10T15:55:01+00:00",
+   "kind": "new",
+   "site": "Apple – Munich",
+   "star": true,
+   "title": "RF System Validation Engineer (m/f/d)",
+   "url": "https://jobs.apple.com/en-us/details/200698183-1731/rf-system-validation-engineer-m-f-d?team=HRDWR"
   }
  ],
  "last_missing_parts": [],
- "last_run": "2026-12-10T15:41:04+00:00",
+ "last_run": "2026-12-10T15:57:22+00:00",
  "last_skipped": 0,
  "last_summary_for": "2026-12-09",
- "runs": 69,
+ "runs": 70,
  "tg_offset": 297408924
 }
