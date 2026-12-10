@@ -1,5 +1,5 @@
 {
- "alerts": 8,
+ "alerts": 9,
  "commands_set": true,
  "events": [
   {
@@ -145,12 +145,28 @@
    "star": false,
    "title": "Job Team Lead Airframes, Aerodynamics, Propulsion & Integration (m/w/d) Rheinmetall Technical Publications GmbH | Penzberg",
    "url": "https://www.rheinmetall.com/de/job/team_lead_airframes__aerodynamics__propulsion___integration__m_w_d_/1246295"
+  },
+  {
+   "at": "2026-12-10T07:24:07+00:00",
+   "kind": "new",
+   "site": "Mercedes-Benz – Stuttgart area",
+   "star": true,
+   "title": "Werkstudent*in Herstellbarkeit und Material Rohbaustruktur Mercedes-Benz Plant Sindelfingen, Sindelfingen Start from: 01.03.2027",
+   "url": "https://jobs.mercedes-benz.com/enUS/werkstudentin-herstellbarkeit-und-material-rohbaustruktur-250775-mer0004bmd"
+  },
+  {
+   "at": "2026-12-10T07:24:07+00:00",
+   "kind": "new",
+   "site": "Mercedes-Benz – Stuttgart area",
+   "star": false,
+   "title": "Expert PLM & Engineering Transformation (AI-Driven Future Engineering) (d/m/w/x) Mercedes-Benz Plant Sindelfingen, Sindelfingen Start from: immediatel",
+   "url": "https://jobs.mercedes-benz.com/enUS/expert-plm-and-engineering-transformation-ai-driven-future-engineering-dmwx-239687-mer000481x"
   }
  ],
  "last_missing_parts": [],
- "last_run": "2026-12-10T07:12:15+00:00",
+ "last_run": "2026-12-10T07:26:39+00:00",
  "last_skipped": 0,
  "last_summary_for": "2026-12-09",
- "runs": 33,
+ "runs": 34,
  "tg_offset": 297408924
 }
