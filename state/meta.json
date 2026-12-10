@@ -1,5 +1,5 @@
 {
- "alerts": 65,
+ "alerts": 66,
  "commands_set": true,
  "events": [
   {
@@ -561,12 +561,28 @@
    "star": true,
    "title": "Master’s Working Student in Analog Mixed Signal (f/m/div)",
    "url": "https://jobs.infineon.com/careers?domain=infineon.com&location=Regensburg%2C%20Germany&sort_by=timestamp"
+  },
+  {
+   "at": "2026-12-10T13:26:23+00:00",
+   "kind": "new",
+   "site": "Siemens Energy",
+   "star": true,
+   "title": "Junior Buyer (w/m/d)",
+   "url": "https://jobs.omterra.com/en_US/jobs/FolderDetail/Junior-Buyer-w-m-d/308022"
+  },
+  {
+   "at": "2026-12-10T13:26:23+00:00",
+   "kind": "new",
+   "site": "Siemens Energy",
+   "star": false,
+   "title": "Senior-Projektleiter (m/w/d) für Schutz- und Leittechnikprojekte in Hochspannungsschaltanlagen",
+   "url": "https://jobs.omterra.com/en_US/jobs/FolderDetail/Senior-Projektleiter-m-w-d-f-r-Schutz-und-Leittechnikprojekte-in-Hochspannungsschaltanlagen/308731"
   }
  ],
  "last_missing_parts": [],
- "last_run": "2026-12-10T13:15:02+00:00",
+ "last_run": "2026-12-10T13:26:39+00:00",
  "last_skipped": 0,
  "last_summary_for": "2026-12-09",
- "runs": 59,
+ "runs": 60,
  "tg_offset": 297408924
 }
