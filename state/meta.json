@@ -1,5 +1,5 @@
 {
- "alerts": 68,
+ "alerts": 69,
  "commands_set": true,
  "events": [
   {
@@ -593,12 +593,20 @@
    "star": true,
    "title": "Praktikum in Qualitätssicherung (d/m/w)",
    "url": "https://jobs.schaeffler.com/job/Kitzingen-Praktikum-in-Qualit%C3%A4tssicherung-%28dmw%29-97318/1465100433"
+  },
+  {
+   "at": "2026-12-10T13:54:56+00:00",
+   "kind": "new",
+   "site": "Alphabet (Google) – Munich",
+   "star": false,
+   "title": "Staff Software Engineer, Site Reliability Engineering",
+   "url": "https://www.google.com/about/careers/applications/jobs/results/jobs/results/142928240900481734-staff-software-engineer-site-reliability-engineering?location=Munich%2C+Germany&sort_by=date"
   }
  ],
  "last_missing_parts": [],
- "last_run": "2026-12-10T13:41:49+00:00",
- "last_skipped": 0,
+ "last_run": "2026-12-10T14:03:26+00:00",
+ "last_skipped": 1,
  "last_summary_for": "2026-12-09",
- "runs": 61,
+ "runs": 62,
  "tg_offset": 297408924
 }
