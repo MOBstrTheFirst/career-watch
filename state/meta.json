@@ -1,5 +1,5 @@
 {
- "alerts": 21,
+ "alerts": 24,
  "commands_set": true,
  "events": [
   {
@@ -305,12 +305,44 @@
    "star": false,
    "title": "Wissenschaftliche*r Mitarbeiter*in in der Gruppe Recycling Technologies",
    "url": "https://jobs.fraunhofer.de/job/Sulzbach-Rosenberg-Wissenschaftlicher-Mitarbeiterin-in-der-Gruppe-Recycling-Technologies-92237/1465368333"
+  },
+  {
+   "at": "2026-12-11T09:11:53+00:00",
+   "kind": "new",
+   "site": "Siemens Energy",
+   "star": false,
+   "title": "Load Planning Manager - Steam Turbine or Generator (f/m/d)",
+   "url": "https://jobs.omterra.com/en_US/jobs/FolderDetail/Load-Planning-Manager-Steam-Turbine-or-Generator-f-m-d/309147"
+  },
+  {
+   "at": "2026-12-11T09:11:53+00:00",
+   "kind": "new",
+   "site": "Siemens Energy",
+   "star": false,
+   "title": "Supplier Quality Engineer (w/m/d) für geschweißte Stahlkonstruktionen",
+   "url": "https://jobs.omterra.com/en_US/jobs/FolderDetail/Supplier-Quality-Engineer-w-m-d-f-r-geschwei-te-Stahlkonstruktionen/302032"
+  },
+  {
+   "at": "2026-12-11T09:09:57+00:00",
+   "kind": "new",
+   "site": "Volkswagen Group – Porsche AG",
+   "star": true,
+   "title": "Praktikum Werkswagenaufbereitung & Technik",
+   "url": "https://jobs.porsche.com/index.php?ac=jobad&id=22399"
+  },
+  {
+   "at": "2026-12-11T09:10:09+00:00",
+   "kind": "new",
+   "site": "Volkswagen Group – Audi",
+   "star": true,
+   "title": "Praktikum – Produktionsplanung und KI-Anwendungen in der Montage (w/m/d)",
+   "url": "https://careers.audi.com/index.html?jobId=CE6634AF2C021FE1BDA7D5FBD0DCD78C"
   }
  ],
  "last_missing_parts": [],
- "last_run": "2026-12-11T08:57:01+00:00",
+ "last_run": "2026-12-11T09:12:22+00:00",
  "last_skipped": 0,
  "last_summary_for": "2026-12-10",
- "runs": 41,
+ "runs": 42,
  "tg_offset": 297408924
 }
