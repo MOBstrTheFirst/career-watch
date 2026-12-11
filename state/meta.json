@@ -1,5 +1,5 @@
 {
- "alerts": 41,
+ "alerts": 47,
  "commands_set": true,
  "events": [
   {
@@ -801,12 +801,60 @@
    "star": false,
    "title": "Save Maintenance Engineer - Meldola, Italy (f/m/d)",
    "url": "https://careers.siemens-healthineers.com/global/en/search-results?qstate=Bavaria"
+  },
+  {
+   "at": "2026-12-11T11:25:03+00:00",
+   "kind": "new",
+   "site": "Bosch – Stuttgart - Feuerbach",
+   "star": true,
+   "title": "Internship in Web App Development for Cloud-Based Manufacturing Tools",
+   "url": "https://jobs.bosch.com/en/job/REF302243C-internship-in-web-app-development-for-cloud-based-manufacturing-tools"
+  },
+  {
+   "at": "2026-12-11T11:25:03+00:00",
+   "kind": "new",
+   "site": "Siemens Energy",
+   "star": false,
+   "title": "Teamassistenz (w/m/d)",
+   "url": "https://jobs.omterra.com/en_US/jobs/FolderDetail/Teamassistenz-w-m-d/307067"
+  },
+  {
+   "at": "2026-12-11T11:22:27+00:00",
+   "kind": "new",
+   "site": "Bosch – Blaichach",
+   "star": false,
+   "title": "Fertigungsprozessentwickler für Metal Injection Molding mit chemischem Schwerpunkt (w/m/div.)",
+   "url": "https://jobs.bosch.com/en/job/REF295439N-fertigungsprozessentwickler-fuer-metal-injection-molding-mit-chemischem-schwerpunkt-w-m-div"
+  },
+  {
+   "at": "2026-12-11T11:22:27+00:00",
+   "kind": "possible",
+   "site": "Volkswagen Group – Porsche AG",
+   "star": false,
+   "title": "Senior Consultant für SAP TM (f/m/d)",
+   "url": "https://jobs.porsche.com/index.php?ac=search_result&search_criterion_physical_location%5B%5D=215&search_criterion_physical_location%5B%5D=214&search_criterion_physical_location%5B%5D=38&search_criterion_physical_location%5B%5D=39&search_criterion_physical_location%5B%5D=211&search_criterion_physical_location%5B%5D=42&search_criterion_physical_location%5B%5D=240&search_criterion_physical_location%5B%5D=301&search_criterion_physical_location%5B%5D=201&search_criterion_physical_location%5B%5D=269&search_criterion_physical_location%5B%5D=196&search_criterion_physical_location%5B%5D=56&search_criterion_physical_location%5B%5D=150&search_criterion_physical_location%5B%5D=190&search_criterion_physical_location%5B%5D=59&search_criterion_physical_location%5B%5D=300&search_criterion_physical_location%5B%5D=15&search_criterion_physical_location%5B%5D=65&search_criterion_physical_location%5B%5D=184&search_criterion_physical_location%5B%5D=195&search_criterion_physical_location%5B%5D=180&search_criterion_physical_location%5B%5D=292&search_criterion_physical_location%5B%5D=73&search_criterion_physical_location%5B%5D=177&search_criterion_physical_location%5B%5D=14&search_criterion_physical_location%5B%5D=75&search_criterion_physical_location%5B%5D=376&search_criterion_physical_location%5B%5D=78&search_criterion_physical_location%5B%5D=171&search_criterion_physical_location%5B%5D=135&search_criterion_channel%5B%5D=12"
+  },
+  {
+   "at": "2026-12-11T11:23:37+00:00",
+   "kind": "new",
+   "site": "Bosch – Stuttgart - Weilimdorf",
+   "star": false,
+   "title": "AI Business Consultant & AI Solution Architect (SL1, w/m/div.)",
+   "url": "https://jobs.bosch.com/en/job/REF293882G-ai-business-consultant-ai-solution-architect-sl1-w-m-div"
+  },
+  {
+   "at": "2026-12-11T11:33:26+00:00",
+   "kind": "new",
+   "site": "Bosch – Bühl/Bühlertal",
+   "star": true,
+   "title": "Pflichtpraktikum Fertigungsausführung KI-Entwicklung",
+   "url": "https://jobs.bosch.com/en/job/REF303112M-pflichtpraktikum-fertigungsausfuehrung-ki-entwicklung"
   }
  ],
  "last_missing_parts": [],
- "last_run": "2026-12-11T11:20:19+00:00",
+ "last_run": "2026-12-11T11:33:47+00:00",
  "last_skipped": 0,
  "last_summary_for": "2026-12-10",
- "runs": 50,
+ "runs": 51,
  "tg_offset": 297408924
 }
