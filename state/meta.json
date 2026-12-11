@@ -1,5 +1,5 @@
 {
- "alerts": 78,
+ "alerts": 79,
  "commands_set": true,
  "events": [
   {
@@ -1193,12 +1193,20 @@
    "star": true,
    "title": "Working Student - Project Management and Content Strategy (f/m/div)",
    "url": "https://jobs.infineon.com/careers?domain=infineon.com&location=Regensburg%2C%20Germany&sort_by=timestamp"
+  },
+  {
+   "at": "2026-12-11T15:11:00+00:00",
+   "kind": "new",
+   "site": "Siemens Energy",
+   "star": false,
+   "title": "Head of Production Planning and Control (f/m/d)",
+   "url": "https://jobs.omterra.com/en_US/jobs/FolderDetail/Head-of-Production-Planning-and-Control-f-m-d/309072"
   }
  ],
  "last_missing_parts": [],
- "last_run": "2026-12-11T14:56:30+00:00",
+ "last_run": "2026-12-11T15:12:44+00:00",
  "last_skipped": 0,
  "last_summary_for": "2026-12-10",
- "runs": 66,
+ "runs": 67,
  "tg_offset": 297408924
 }
