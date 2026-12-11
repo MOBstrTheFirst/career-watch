@@ -1,5 +1,5 @@
 {
- "alerts": 25,
+ "alerts": 27,
  "commands_set": true,
  "events": [
   {
@@ -345,12 +345,28 @@
    "star": false,
    "title": "Job Mitarbeiter Werkfeuerwehr (m/w/d) Rheinmetall Nitrochemie Aschau GmbH | Aschau am Inn",
    "url": "https://www.rheinmetall.com/de/job/mitarbeiter_werkfeuerwehr__m_w_d_/1247636"
+  },
+  {
+   "at": "2026-12-11T09:41:25+00:00",
+   "kind": "possible",
+   "site": "MTU Aero Engines",
+   "star": true,
+   "title": "IT, Working Student",
+   "url": "https://www.mtu.de/careers/online-job-market/s/all/all/all/all/"
+  },
+  {
+   "at": "2026-12-11T09:39:52+00:00",
+   "kind": "new",
+   "site": "Infineon Technologies – Munich/Neubiberg (+Augsburg, 80 km radius)",
+   "star": true,
+   "title": "Masterarbeit - Digitale Echtzeit-Signalverarbeitung für Embedded Systems (w/m/div) München HRC1931701 Onsite",
+   "url": "https://jobs.infineon.com/careers/job/563808972544917?domain=infineon.com"
   }
  ],
  "last_missing_parts": [],
- "last_run": "2026-12-11T09:26:37+00:00",
+ "last_run": "2026-12-11T09:41:45+00:00",
  "last_skipped": 0,
  "last_summary_for": "2026-12-10",
- "runs": 43,
+ "runs": 44,
  "tg_offset": 297408924
 }
