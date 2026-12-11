@@ -1,5 +1,5 @@
 {
- "alerts": 91,
+ "alerts": 92,
  "commands_set": true,
  "events": [
   {
@@ -1505,12 +1505,20 @@
    "star": true,
    "title": "Praktikum in der Technologieentwicklung – Laserschweißen von Kunststoffen",
    "url": "https://jobs.bosch.com/en/job/REF303155Q-praktikum-in-der-technologieentwicklung-laserschweissen-von-kunststoffen"
+  },
+  {
+   "at": "2026-12-11T20:55:13+00:00",
+   "kind": "possible",
+   "site": "Synopsys – Bavaria",
+   "star": true,
+   "title": "Summer 2027: Agentic AI for Design & Verification Intern",
+   "url": "https://careers.synopsys.com/location/bavaria-jobs/44408/2921044-2951839/3"
   }
  ],
  "last_missing_parts": [],
- "last_run": "2026-12-11T20:40:55+00:00",
+ "last_run": "2026-12-11T20:57:39+00:00",
  "last_skipped": 0,
  "last_summary_for": "2026-12-10",
- "runs": 90,
+ "runs": 91,
  "tg_offset": 297408924
 }
