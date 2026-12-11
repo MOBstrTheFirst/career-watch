@@ -1,5 +1,5 @@
 {
- "alerts": 47,
+ "alerts": 50,
  "commands_set": true,
  "events": [
   {
@@ -849,12 +849,52 @@
    "star": true,
    "title": "Pflichtpraktikum Fertigungsausführung KI-Entwicklung",
    "url": "https://jobs.bosch.com/en/job/REF303112M-pflichtpraktikum-fertigungsausfuehrung-ki-entwicklung"
+  },
+  {
+   "at": "2026-12-11T11:35:39+00:00",
+   "kind": "new",
+   "site": "Volkswagen Group – Porsche AG",
+   "star": false,
+   "title": "Senior Consultant SAP QM (f/m/d)",
+   "url": "https://jobs.porsche.com/index.php?ac=jobad&id=11728"
+  },
+  {
+   "at": "2026-12-11T11:35:39+00:00",
+   "kind": "new",
+   "site": "Volkswagen Group – Porsche AG",
+   "star": false,
+   "title": "(Senior) Manager SAP TM (f/m/d)",
+   "url": "https://jobs.porsche.com/index.php?ac=jobad&id=13422"
+  },
+  {
+   "at": "2026-12-11T11:35:39+00:00",
+   "kind": "new",
+   "site": "Volkswagen Group – Porsche AG",
+   "star": false,
+   "title": "SAP EWM Solution Architect (all genders)",
+   "url": "https://jobs.porsche.com/index.php?ac=jobad&id=15178"
+  },
+  {
+   "at": "2026-12-11T11:36:45+00:00",
+   "kind": "new",
+   "site": "Qualcomm",
+   "star": false,
+   "title": "SAP Senior CO Consultant (m/f/d) - Qualcomm RF360 Munich Munich, Germany IT Engineering Gepostete vor 12 Stunden",
+   "url": "https://careers.qualcomm.com/careers/job/446722636427"
+  },
+  {
+   "at": "2026-12-11T11:36:45+00:00",
+   "kind": "new",
+   "site": "Volkswagen Group – Audi",
+   "star": true,
+   "title": "Praktikum - Simulation Antriebssystem bei Audi Sport (w/m/d)",
+   "url": "https://careers.audi.com/index.html?jobId=8EE99640D9021FE1B8CB01B72B718EFB"
   }
  ],
  "last_missing_parts": [],
- "last_run": "2026-12-11T11:33:47+00:00",
+ "last_run": "2026-12-11T11:38:45+00:00",
  "last_skipped": 0,
  "last_summary_for": "2026-12-10",
- "runs": 51,
+ "runs": 52,
  "tg_offset": 297408924
 }
