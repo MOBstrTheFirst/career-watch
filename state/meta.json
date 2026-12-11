@@ -1,5 +1,5 @@
 {
- "alerts": 4,
+ "alerts": 5,
  "commands_set": true,
  "events": [
   {
@@ -49,12 +49,44 @@
    "star": false,
    "title": "ATE Test Engineer, Sr Staff Engineer - 18756",
    "url": "https://careers.synopsys.com/location/bavaria-jobs/44408/2921044-2951839/3"
+  },
+  {
+   "at": "2026-12-11T01:10:04+00:00",
+   "kind": "new",
+   "site": "Mercedes-Benz – Stuttgart area",
+   "star": true,
+   "title": "Praktikant*in Qualitätsmanagement Digitale Dienste zu AI & Projektsteuerung Mercedes-Benz Plant Sindelfingen, Sindelfingen Start from: 21.01.2027",
+   "url": "https://jobs.mercedes-benz.com/enUS/praktikantin-qualitatsmanagement-digitale-dienste-zu-ai-and-projektsteuerung-250862-mer0004bmw"
+  },
+  {
+   "at": "2026-12-11T01:10:04+00:00",
+   "kind": "new",
+   "site": "Mercedes-Benz – Stuttgart area",
+   "star": true,
+   "title": "Werkstudent*in Programmplanung Mercedes-Benz Plant Sindelfingen, Sindelfingen Start from: 01.02.2027",
+   "url": "https://jobs.mercedes-benz.com/enUS/werkstudentin-programmplanung-250899-mer0004b8d"
+  },
+  {
+   "at": "2026-12-11T01:10:04+00:00",
+   "kind": "new",
+   "site": "Mercedes-Benz – Stuttgart area",
+   "star": true,
+   "title": "Praktikant*in Montageplanung Mercedes-Benz Plant Sindelfingen, Sindelfingen Start from: 01.03.2027",
+   "url": "https://jobs.mercedes-benz.com/enUS/praktikantin-montageplanung-250923-mer0004bkq"
+  },
+  {
+   "at": "2026-12-11T01:10:04+00:00",
+   "kind": "new",
+   "site": "Mercedes-Benz – Stuttgart area",
+   "star": true,
+   "title": "Werkstudent*in Toolentwicklung Mercedes-Benz Plant Sindelfingen, Sindelfingen Start from: 21.01.2027",
+   "url": "https://jobs.mercedes-benz.com/enUS/werkstudentin-toolentwicklung-250914-mer0004b1d"
   }
  ],
  "last_missing_parts": [],
- "last_run": "2026-12-11T00:56:48+00:00",
+ "last_run": "2026-12-11T01:11:57+00:00",
  "last_skipped": 0,
  "last_summary_for": "2026-12-10",
- "runs": 8,
+ "runs": 9,
  "tg_offset": 297408924
 }
