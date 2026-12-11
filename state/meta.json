@@ -1,5 +1,5 @@
 {
- "alerts": 87,
+ "alerts": 88,
  "commands_set": true,
  "events": [
   {
@@ -1433,12 +1433,20 @@
    "star": true,
    "title": "Working Student - Thermal Warpage Measurements and Converters (f/m/div)",
    "url": "https://jobs.infineon.com/careers?domain=infineon.com&location=Regensburg%2C%20Germany&sort_by=timestamp"
+  },
+  {
+   "at": "2026-12-11T16:10:00+00:00",
+   "kind": "new",
+   "site": "Volkswagen Group – Audi",
+   "star": true,
+   "title": "Abschlussarbeit – Integration 3D- & Planungsdaten mit OpenUSD in NVIDIA Omniverse",
+   "url": "https://careers.audi.com/index.html?jobId=CE6634AF2C021FE1BDAF0DC0BC6357B1"
   }
  ],
  "last_missing_parts": [],
- "last_run": "2026-12-11T15:58:12+00:00",
+ "last_run": "2026-12-11T16:12:29+00:00",
  "last_skipped": 0,
  "last_summary_for": "2026-12-10",
- "runs": 70,
+ "runs": 71,
  "tg_offset": 297408924
 }
