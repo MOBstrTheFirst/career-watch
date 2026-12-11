@@ -1,5 +1,5 @@
 {
- "alerts": 29,
+ "alerts": 33,
  "commands_set": true,
  "events": [
   {
@@ -377,12 +377,68 @@
    "star": true,
    "title": "Werkstudent - Post-Silicon-Validierung (w/m/div) München HRC1931902 Hybrid Hybrid",
    "url": "https://jobs.infineon.com/careers/job/563808972545109?domain=infineon.com"
+  },
+  {
+   "at": "2026-12-11T10:10:30+00:00",
+   "kind": "new",
+   "site": "Rohde & Schwarz",
+   "star": true,
+   "title": "Werkstudent Projektmanagement & Transformation (m/w/d)",
+   "url": "https://www.rohde-schwarz.com/de/karriere/stellenangebote/werkstudent-projektmanagement-transformation-m-w-d_251563-1733312.html"
+  },
+  {
+   "at": "2026-12-11T10:10:30+00:00",
+   "kind": "new",
+   "site": "Rohde & Schwarz",
+   "star": false,
+   "title": "Teamkoordinator im Bereich SMD automatische Bestückung (m/w/d)",
+   "url": "https://www.rohde-schwarz.com/de/karriere/stellenangebote/teamkoordinator-im-bereich-smd-automatische-bestueckung-m-w-d_251563-1733314.html"
+  },
+  {
+   "at": "2026-12-11T10:10:30+00:00",
+   "kind": "new",
+   "site": "Rohde & Schwarz",
+   "star": false,
+   "title": "Qual. Fachkraft Wareneingangsqualität (m/w/d)",
+   "url": "https://www.rohde-schwarz.com/de/karriere/stellenangebote/qual-fachkraft-wareneingangsqualitaet-m-w-d_251563-1733313.html"
+  },
+  {
+   "at": "2026-12-11T10:10:30+00:00",
+   "kind": "possible",
+   "site": "Siemens Healthineers – 'Bayern' label",
+   "star": false,
+   "title": "Quality Control Technician - Colleretto Giacosa, Italy (f/m/d)",
+   "url": "https://careers.siemens-healthineers.com/global/en/search-results?qstate=Bayern"
+  },
+  {
+   "at": "2026-12-11T10:10:30+00:00",
+   "kind": "possible",
+   "site": "Siemens Healthineers – 'Bayern' label",
+   "star": false,
+   "title": "Save Quality Control Technician - Colleretto Giacosa, Italy (f/m/d)",
+   "url": "https://careers.siemens-healthineers.com/global/en/search-results?qstate=Bayern"
+  },
+  {
+   "at": "2026-12-11T10:10:30+00:00",
+   "kind": "possible",
+   "site": "MTU Aero Engines",
+   "star": true,
+   "title": "Abschlussarbeit, Entwicklung und Technologie",
+   "url": "https://www.mtu.de/careers/online-job-market/s/all/all/all/all/"
+  },
+  {
+   "at": "2026-12-11T10:09:32+00:00",
+   "kind": "new",
+   "site": "Mercedes-Benz – Stuttgart area",
+   "star": false,
+   "title": "IT Workday Consultant HCM Core (d/m/w/x) Mercedes-Benz Office Campus Vaihingen, Stuttgart Start from: immediately",
+   "url": "https://jobs.mercedes-benz.com/enUS/it-workday-consultant-hcm-core-dmwx-251131-mer0004axi"
   }
  ],
  "last_missing_parts": [],
- "last_run": "2026-12-11T09:56:23+00:00",
+ "last_run": "2026-12-11T10:10:48+00:00",
  "last_skipped": 0,
  "last_summary_for": "2026-12-10",
- "runs": 45,
+ "runs": 46,
  "tg_offset": 297408924
 }
