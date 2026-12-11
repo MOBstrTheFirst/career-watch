@@ -1,5 +1,5 @@
 {
- "alerts": 72,
+ "alerts": 74,
  "commands_set": true,
  "events": [
   {
@@ -1113,12 +1113,52 @@
    "star": true,
    "title": "Pflichtpraktikum Prozessentwicklung für elektrische Antriebe",
    "url": "https://jobs.bosch.com/en/job/REF303139J-pflichtpraktikum-prozessentwicklung-fuer-elektrische-antriebe"
+  },
+  {
+   "at": "2026-12-11T14:42:07+00:00",
+   "kind": "new",
+   "site": "Siemens Energy",
+   "star": false,
+   "title": "Produktionsplanner (w/m/d)",
+   "url": "https://jobs.omterra.com/en_US/jobs/FolderDetail/Produktionsplanner-w-m-d/308888"
+  },
+  {
+   "at": "2026-12-11T14:40:17+00:00",
+   "kind": "new",
+   "site": "BMW Group",
+   "star": true,
+   "title": "Praktikant Full-Stack-Softwareentwicklung und Künstliche Intelligenz (w/m/x)",
+   "url": "https://www.bmwgroup.jobs/de/de/jobfinder/job-description.203010.html"
+  },
+  {
+   "at": "2026-12-11T14:40:17+00:00",
+   "kind": "new",
+   "site": "BMW Group",
+   "star": true,
+   "title": "Praktikant Produktstrategie BMW INDIVIDUAL Manufaktur (w/m/x)",
+   "url": "https://www.bmwgroup.jobs/de/de/jobfinder/job-description.202516.html"
+  },
+  {
+   "at": "2026-12-11T14:40:17+00:00",
+   "kind": "new",
+   "site": "BMW Group",
+   "star": true,
+   "title": "Werkstudent Fahrzeugtypzulassung und KI-gestützte Prozessoptimierung (w/m/x)",
+   "url": "https://www.bmwgroup.jobs/de/de/jobfinder/job-description.197989.html"
+  },
+  {
+   "at": "2026-12-11T14:40:17+00:00",
+   "kind": "new",
+   "site": "BMW Group",
+   "star": true,
+   "title": "Praktikant Prüfstandengineering und Fahrzeugtypprüfung (w/m/x)",
+   "url": "https://www.bmwgroup.jobs/de/de/jobfinder/job-description.186984.html"
   }
  ],
  "last_missing_parts": [],
- "last_run": "2026-12-11T14:27:21+00:00",
+ "last_run": "2026-12-11T14:42:27+00:00",
  "last_skipped": 0,
  "last_summary_for": "2026-12-10",
- "runs": 64,
+ "runs": 65,
  "tg_offset": 297408924
 }
