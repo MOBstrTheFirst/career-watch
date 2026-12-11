@@ -1,5 +1,5 @@
 {
- "alerts": 24,
+ "alerts": 25,
  "commands_set": true,
  "events": [
   {
@@ -337,12 +337,20 @@
    "star": true,
    "title": "Praktikum – Produktionsplanung und KI-Anwendungen in der Montage (w/m/d)",
    "url": "https://careers.audi.com/index.html?jobId=CE6634AF2C021FE1BDA7D5FBD0DCD78C"
+  },
+  {
+   "at": "2026-12-11T09:26:00+00:00",
+   "kind": "new",
+   "site": "Rheinmetall",
+   "star": false,
+   "title": "Job Mitarbeiter Werkfeuerwehr (m/w/d) Rheinmetall Nitrochemie Aschau GmbH | Aschau am Inn",
+   "url": "https://www.rheinmetall.com/de/job/mitarbeiter_werkfeuerwehr__m_w_d_/1247636"
   }
  ],
  "last_missing_parts": [],
- "last_run": "2026-12-11T09:12:22+00:00",
+ "last_run": "2026-12-11T09:26:37+00:00",
  "last_skipped": 0,
  "last_summary_for": "2026-12-10",
- "runs": 42,
+ "runs": 43,
  "tg_offset": 297408924
 }
