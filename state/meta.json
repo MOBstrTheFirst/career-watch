@@ -1,5 +1,5 @@
 {
- "alerts": 6,
+ "alerts": 7,
  "commands_set": true,
  "events": [
   {
@@ -121,12 +121,60 @@
    "star": false,
    "title": "IGB - Interfacial Engineering and Biotechnology",
    "url": "https://jobs.fraunhofer.de/search/?q=&locationsearch=Stuttgart&sortColumn=referencedate&sortDirection=desc"
+  },
+  {
+   "at": "2026-12-11T04:55:42+00:00",
+   "kind": "possible",
+   "site": "Infineon Technologies – Regensburg",
+   "star": false,
+   "title": "Senior Engineer Software Development (w/m/div)",
+   "url": "https://jobs.infineon.com/careers?domain=infineon.com&location=Regensburg%2C%20Germany&sort_by=timestamp"
+  },
+  {
+   "at": "2026-12-11T04:55:42+00:00",
+   "kind": "possible",
+   "site": "Infineon Technologies – Regensburg",
+   "star": false,
+   "title": "Senior Software Engineer (Angular + Java) (f/m/div)",
+   "url": "https://jobs.infineon.com/careers?domain=infineon.com&location=Regensburg%2C%20Germany&sort_by=timestamp"
+  },
+  {
+   "at": "2026-12-11T04:55:42+00:00",
+   "kind": "possible",
+   "site": "Infineon Technologies – Regensburg",
+   "star": false,
+   "title": "Senior Software Engineer (Angular + NestJS) (f/m/div)",
+   "url": "https://jobs.infineon.com/careers?domain=infineon.com&location=Regensburg%2C%20Germany&sort_by=timestamp"
+  },
+  {
+   "at": "2026-12-11T04:55:42+00:00",
+   "kind": "possible",
+   "site": "Infineon Technologies – Regensburg",
+   "star": false,
+   "title": "Senior Software Engineer/ Application Developer (f/m/div)",
+   "url": "https://jobs.infineon.com/careers?domain=infineon.com&location=Regensburg%2C%20Germany&sort_by=timestamp"
+  },
+  {
+   "at": "2026-12-11T04:55:42+00:00",
+   "kind": "possible",
+   "site": "Infineon Technologies – Regensburg",
+   "star": false,
+   "title": "Senior Staff Software Engineer – Automotive Motor Control Tools (f/m/div)",
+   "url": "https://jobs.infineon.com/careers?domain=infineon.com&location=Regensburg%2C%20Germany&sort_by=timestamp"
+  },
+  {
+   "at": "2026-12-11T04:55:42+00:00",
+   "kind": "possible",
+   "site": "Infineon Technologies – Regensburg",
+   "star": false,
+   "title": "Senior Staff Engineer Robotic Software Developer (f/m/div)",
+   "url": "https://jobs.infineon.com/careers?domain=infineon.com&location=Regensburg%2C%20Germany&sort_by=timestamp"
   }
  ],
  "last_missing_parts": [],
- "last_run": "2026-12-11T04:42:09+00:00",
+ "last_run": "2026-12-11T04:56:13+00:00",
  "last_skipped": 0,
  "last_summary_for": "2026-12-10",
- "runs": 24,
+ "runs": 25,
  "tg_offset": 297408924
 }
