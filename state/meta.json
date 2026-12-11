@@ -1,5 +1,5 @@
 {
- "alerts": 12,
+ "alerts": 13,
  "commands_set": true,
  "events": [
   {
@@ -217,12 +217,28 @@
    "star": true,
    "title": "Praktikant*in Strategie, Transformation & Agiler Zusammenarbeit (Pflicht-Praktikum) Mercedes-Benz AG, Stuttgart Start from: 01.03.2027",
    "url": "https://jobs.mercedes-benz.com/enUS/praktikantin-strategie-transformation-and-agiler-zusammenarbeit-pflicht-praktikum-251035-mer0004bka"
+  },
+  {
+   "at": "2026-12-11T07:25:34+00:00",
+   "kind": "new",
+   "site": "Mercedes-Benz – Stuttgart area",
+   "star": true,
+   "title": "Intern Digital Transformation & Agentic AI – MO360 AI Automation Space Mercedes-Benz Plant Sindelfingen, Sindelfingen Start from: 01.02.2027",
+   "url": "https://jobs.mercedes-benz.com/enUS/intern-digital-transformation-and-agentic-ai-mo360-ai-automation-space-251047-mer0004bol"
+  },
+  {
+   "at": "2026-12-11T07:25:34+00:00",
+   "kind": "new",
+   "site": "Mercedes-Benz – Stuttgart area",
+   "star": true,
+   "title": "Praktikant*in Gesamtfahrzeugversuch Large Cars Mercedes-Benz Plant Sindelfingen, Sindelfingen Start from: 15.02.2027",
+   "url": "https://jobs.mercedes-benz.com/enUS/praktikantin-gesamtfahrzeugversuch-large-cars-251055-mer0004bn8"
   }
  ],
  "last_missing_parts": [],
- "last_run": "2026-12-11T07:12:01+00:00",
+ "last_run": "2026-12-11T07:28:02+00:00",
  "last_skipped": 0,
  "last_summary_for": "2026-12-10",
- "runs": 34,
+ "runs": 35,
  "tg_offset": 297408924
 }
