@@ -1,5 +1,5 @@
 {
- "alerts": 8,
+ "alerts": 10,
  "commands_set": true,
  "events": [
   {
@@ -177,12 +177,36 @@
    "star": false,
    "title": "Scrum Master / Component-Owner - HMI Component Switches (f/m/d) Berufserfahrene Forschung und Entwicklung München TRATON R&D Germany GmbH",
    "url": "https://jobs.man.eu/job/Scrum-Master-Component-Owner-HMI-Component-Switches-%28fmd%29/4864-de_DE"
+  },
+  {
+   "at": "2026-12-11T06:40:27+00:00",
+   "kind": "new",
+   "site": "Mercedes-Benz – Stuttgart area",
+   "star": true,
+   "title": "Student*in für Abschlussarbeit / Bachelorarbeit Gesamtfahrzeugintegration Triebstrang VAN Mercedes-Benz Plant Untertürkheim, Stuttgart Start from: 01.",
+   "url": "https://jobs.mercedes-benz.com/enUS/studentin-fur-abschlussarbeit-bachelorarbeit-gesamtfahrzeugintegration-triebstrang-van-251013-mer0004bm5"
+  },
+  {
+   "at": "2026-12-11T06:40:27+00:00",
+   "kind": "new",
+   "site": "Mercedes-Benz – Stuttgart area",
+   "star": true,
+   "title": "Student*in für Masterarbeit zur anforderungsbasierten Testautomatisierung mit LLM für ADAS-Systeme Mercedes-Benz Plant Sindelfingen, Sindelfingen Star",
+   "url": "https://jobs.mercedes-benz.com/enUS/studentin-fur-masterarbeit-zur-anforderungsbasierten-testautomatisierung-mit-llm-fur-adas-systeme-251024-mer0004bn2"
+  },
+  {
+   "at": "2026-12-11T06:40:55+00:00",
+   "kind": "new",
+   "site": "Diehl – region sites",
+   "star": false,
+   "title": "Diehl Defence Systemmanager (m/w/d) Netzwerk -260155 NW 11.12.2026 Informationstechnologie Nonnweiler, Röthenbach a.d. Pegnitz",
+   "url": "https://new.diehl.com/career/de/jobs-bewerbung/stellenboerse/vacancies/systemmanager-m-w-d-netzwerk-260155-nw"
   }
  ],
  "last_missing_parts": [],
- "last_run": "2026-12-11T06:27:48+00:00",
+ "last_run": "2026-12-11T06:44:36+00:00",
  "last_skipped": 0,
  "last_summary_for": "2026-12-10",
- "runs": 31,
+ "runs": 32,
  "tg_offset": 297408924
 }
