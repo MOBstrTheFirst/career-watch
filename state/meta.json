@@ -1,5 +1,5 @@
 {
- "alerts": 3,
+ "alerts": 4,
  "commands_set": true,
  "events": [
   {
@@ -25,12 +25,36 @@
    "star": true,
    "title": "Qualitätsspezialist Endfertigung Avionik (m/w/d)",
    "url": "https://www.rohde-schwarz.com/de/karriere/stellenangebote/karriere-stellenangebote_251573.html?term&filter%5BrsCountry%5D%5B%5D=Deutschland&filter%5BrsCity%5D%5B%5D=Memmingen&filter%5BrsCity%5D%5B%5D=M%C3%BCnchen&filter%5BrsCity%5D%5B%5D=Stuttgart&filter%5BrsCity%5D%5B%5D=Teisnach"
+  },
+  {
+   "at": "2026-12-11T00:54:55+00:00",
+   "kind": "possible",
+   "site": "Synopsys – Bavaria",
+   "star": true,
+   "title": "Summer 2027: R&D Software Engineering (GPU) Internship",
+   "url": "https://careers.synopsys.com/location/bavaria-jobs/44408/2921044-2951839/3"
+  },
+  {
+   "at": "2026-12-11T00:54:55+00:00",
+   "kind": "possible",
+   "site": "Synopsys – Bavaria",
+   "star": false,
+   "title": "Forward Deployed Engineer, Architect",
+   "url": "https://careers.synopsys.com/location/bavaria-jobs/44408/2921044-2951839/3"
+  },
+  {
+   "at": "2026-12-11T00:54:55+00:00",
+   "kind": "possible",
+   "site": "Synopsys – Bavaria",
+   "star": false,
+   "title": "ATE Test Engineer, Sr Staff Engineer - 18756",
+   "url": "https://careers.synopsys.com/location/bavaria-jobs/44408/2921044-2951839/3"
   }
  ],
  "last_missing_parts": [],
- "last_run": "2026-12-11T00:41:31+00:00",
+ "last_run": "2026-12-11T00:56:48+00:00",
  "last_skipped": 0,
  "last_summary_for": "2026-12-10",
- "runs": 7,
+ "runs": 8,
  "tg_offset": 297408924
 }
