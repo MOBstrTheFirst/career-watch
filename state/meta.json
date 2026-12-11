@@ -1,5 +1,5 @@
 {
- "alerts": 50,
+ "alerts": 55,
  "commands_set": true,
  "events": [
   {
@@ -889,12 +889,60 @@
    "star": true,
    "title": "Praktikum - Simulation Antriebssystem bei Audi Sport (w/m/d)",
    "url": "https://careers.audi.com/index.html?jobId=8EE99640D9021FE1B8CB01B72B718EFB"
+  },
+  {
+   "at": "2026-12-11T12:11:54+00:00",
+   "kind": "new",
+   "site": "Rohde & Schwarz",
+   "star": false,
+   "title": "Commercial Manager / Kaufmännischer Mitarbeiter Order Management (m/w/d) 1",
+   "url": "https://www.rohde-schwarz.com/de/karriere/stellenangebote/commercial-manager-kaufmaennischer-mitarbeiter-order-management-m-w-d-1_251563-1733376.html"
+  },
+  {
+   "at": "2026-12-11T12:11:54+00:00",
+   "kind": "new",
+   "site": "Siemens Energy",
+   "star": false,
+   "title": "Technische Projektleitung (w/m/d) Elektro- und Leittechnikprojekte",
+   "url": "https://jobs.omterra.com/en_US/jobs/FolderDetail/Technische-Projektleitung-w-m-d-Elektro-und-Leittechnikprojekte/306596"
+  },
+  {
+   "at": "2026-12-11T12:11:54+00:00",
+   "kind": "new",
+   "site": "Siemens Energy",
+   "star": false,
+   "title": "Vice President TI Strategy & Innovation (f/m/d)",
+   "url": "https://jobs.omterra.com/en_US/jobs/FolderDetail/Vice-President-TI-Strategy-Innovation-f-m-d/309220"
+  },
+  {
+   "at": "2026-12-11T12:09:41+00:00",
+   "kind": "possible",
+   "site": "Mercedes-Benz – Stuttgart area",
+   "star": true,
+   "title": "Internship (243)",
+   "url": "https://jobs.mercedes-benz.com/enUS?enUS=&PositionLocation.Distance=%2250%22&PositionLocation=%221107850%22"
+  },
+  {
+   "at": "2026-12-11T12:11:13+00:00",
+   "kind": "new",
+   "site": "Aumovio (ex-Continental automotive)",
+   "star": false,
+   "title": "(Senior) Manager – Tax International (m/f/d) Job ID: REF11397F",
+   "url": "https://jobs.aumovio.com/en/detail-page/job-detail/REF11397F-p-c0cac80f20123d6903cbcaecb92c0e48/-senior-manager---tax-international-m-f-d-?tx_conjobs_filter%5Bfilter%5D%5Blocation%5D=%7B%22title%22%3A%22Germany%22%2C%22type%22%3A%22country%22%2C%22countryCode%22%3A%22de%22%7D&tx_conjobs_filter%5BitemsPerPage%5D=100"
+  },
+  {
+   "at": "2026-12-11T12:11:13+00:00",
+   "kind": "new",
+   "site": "Continental",
+   "star": true,
+   "title": "Praktikum - Robotik, Simulation & Intelligente Automatisierung - REF100837H Job ID: REF100837H",
+   "url": "https://jobs.continental.com/en/detail-page/job-detail/REF100837H-p-7351624b9330614a64108b7041365494/praktikum-robotik-simulation-intelligente-automatisierung-ref100837h?tx_conjobs_filter%5Bfilter%5D%5Blocation%5D=%7B%22title%22%3A%22Germany%22%2C%22type%22%3A%22country%22%2C%22countryCode%22%3A%22de%22%7D"
   }
  ],
  "last_missing_parts": [],
- "last_run": "2026-12-11T11:58:30+00:00",
+ "last_run": "2026-12-11T12:12:10+00:00",
  "last_skipped": 0,
  "last_summary_for": "2026-12-10",
- "runs": 54,
+ "runs": 55,
  "tg_offset": 297408924
 }
