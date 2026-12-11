@@ -1,5 +1,5 @@
 {
- "alerts": 13,
+ "alerts": 14,
  "commands_set": true,
  "events": [
   {
@@ -233,12 +233,28 @@
    "star": true,
    "title": "Praktikant*in Gesamtfahrzeugversuch Large Cars Mercedes-Benz Plant Sindelfingen, Sindelfingen Start from: 15.02.2027",
    "url": "https://jobs.mercedes-benz.com/enUS/praktikantin-gesamtfahrzeugversuch-large-cars-251055-mer0004bn8"
+  },
+  {
+   "at": "2026-12-11T07:39:42+00:00",
+   "kind": "new",
+   "site": "Mercedes-Benz – Stuttgart area",
+   "star": true,
+   "title": "Werkstudent*in Serienentwicklung Elektromotorsystems Mercedes-Benz Plant Sindelfingen, Sindelfingen Start from: 01.02.2027",
+   "url": "https://jobs.mercedes-benz.com/enUS/werkstudentin-serienentwicklung-elektromotorsystems-251077-mer0004bmz"
+  },
+  {
+   "at": "2026-12-11T07:39:42+00:00",
+   "kind": "new",
+   "site": "Mercedes-Benz – Stuttgart area",
+   "star": false,
+   "title": "Ferienjob im Bereich Gastronomie des Werkes Sindelfingen 2027 Sindelfingen, Benz Str Tor 7 Start from: 22.03.2027",
+   "url": "https://jobs.mercedes-benz.com/enUS/ferienjob-im-bereich-gastronomie-des-werkes-sindelfingen-2027-251068-mer0004bmt"
   }
  ],
  "last_missing_parts": [],
- "last_run": "2026-12-11T07:28:02+00:00",
+ "last_run": "2026-12-11T07:42:21+00:00",
  "last_skipped": 0,
  "last_summary_for": "2026-12-10",
- "runs": 35,
+ "runs": 36,
  "tg_offset": 297408924
 }
