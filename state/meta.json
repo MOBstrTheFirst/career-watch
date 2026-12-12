@@ -1,5 +1,5 @@
 {
- "alerts": 3,
+ "alerts": 4,
  "commands_set": true,
  "events": [
   {
@@ -41,12 +41,20 @@
    "star": true,
    "title": "Werkstudent (m/w/d) im Bereich Produktion der Zahnrad- und Wellenfertigung (SoSe 2027)",
    "url": "https://careers.agcocorp.com/job/Marktoberdorf-Werkstudent-%28mwd%29-im-Bereich-Produktion-der-Zahnrad-und-Wellenfertigung-%28SoSe-2027%29/1437165500"
+  },
+  {
+   "at": "2026-12-12T05:10:44+00:00",
+   "kind": "text",
+   "site": "Rheinmetall",
+   "star": false,
+   "title": "2 new text line(s), e.g. Seite 8 von 62 Ergebnissen",
+   "url": "https://www.rheinmetall.com/de/karriere/aktuelle-stellenangebote?9dc11c304b4c06c2f71c48cc6574e7e5term=&9dc11c304b4c06c2f71c48cc6574e7e5filter=%257B%2522cities%2522%253A%255B%2522Aschau%2520am%2520Inn%2522%252C%2522M%25C3%25BCnchen%2522%252C%2522Neckarsulm%2522%252C%2522Neuenstadt%2522%252C%2522Oberndorf%2522%252C%2522Penzberg%2522%252C%2522Schneizlreuth%2522%252C%2522Tamm%2522%255D%257D"
   }
  ],
  "last_missing_parts": [],
- "last_run": "2026-12-12T04:57:20+00:00",
+ "last_run": "2026-12-12T05:11:52+00:00",
  "last_skipped": 0,
  "last_summary_for": "2026-12-11",
- "runs": 24,
+ "runs": 25,
  "tg_offset": 297408924
 }
