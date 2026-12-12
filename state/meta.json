@@ -1,5 +1,5 @@
 {
- "alerts": 1,
+ "alerts": 2,
  "commands_set": true,
  "events": [
   {
@@ -25,12 +25,20 @@
    "star": false,
    "title": "Technisches Produktdatenmanagement (d/m/w/x) Mercedes-Benz Customer Solutions GmbH, Stuttgart Start from: 01.04.2027",
    "url": "https://jobs.mercedes-benz.com/enUS/technisches-produktdatenmanagement-dmwx-251180-mer0004bh7"
+  },
+  {
+   "at": "2026-12-12T02:25:09+00:00",
+   "kind": "possible",
+   "site": "Fraunhofer (central portal) – Stuttgart",
+   "star": true,
+   "title": "Studentische Hilfskraft mit Abschlussarbeit im Bereich Modellierung von Biogasprozessen",
+   "url": "https://jobs.fraunhofer.de/search/?q=&locationsearch=Stuttgart&sortColumn=referencedate&sortDirection=desc"
   }
  ],
  "last_missing_parts": [],
- "last_run": "2026-12-12T02:12:29+00:00",
+ "last_run": "2026-12-12T02:26:42+00:00",
  "last_skipped": 0,
  "last_summary_for": "2026-12-11",
- "runs": 13,
+ "runs": 14,
  "tg_offset": 297408924
 }
