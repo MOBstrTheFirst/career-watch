@@ -1,5 +1,5 @@
 {
- "alerts": 7,
+ "alerts": 8,
  "commands_set": true,
  "events": [
   {
@@ -65,12 +65,20 @@
    "star": false,
    "title": "Digitalization Enabler (f/m/d)",
    "url": "https://jobs.omterra.com/en_US/jobs/FolderDetail/Digitalization-Enabler-f-m-d/308592"
+  },
+  {
+   "at": "2026-12-13T15:25:13+00:00",
+   "kind": "possible",
+   "site": "Infineon Technologies – Munich/Neubiberg (+Augsburg, 80 km radius)",
+   "star": false,
+   "title": "4. Student",
+   "url": "https://jobs.infineon.com/careers?domain=infineon.com&location=Neubiberg%2C%20Germany&sort_by=timestamp"
   }
  ],
  "last_missing_parts": [],
- "last_run": "2026-12-13T15:13:01+00:00",
+ "last_run": "2026-12-13T15:27:09+00:00",
  "last_skipped": 0,
  "last_summary_for": "2026-12-12",
- "runs": 68,
+ "runs": 69,
  "tg_offset": 297408924
 }
