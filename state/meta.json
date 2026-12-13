@@ -1,11 +1,28 @@
 {
- "alerts": 1,
+ "alerts": 3,
  "commands_set": true,
- "events": [],
+ "events": [
+  {
+   "at": "2026-12-13T01:09:43+00:00",
+   "kind": "new",
+   "site": "Mercedes-Benz – Stuttgart area",
+   "star": true,
+   "title": "Praktikant*in Netzwerk Kooperationssteuerung Mercedes-Benz Plant Sindelfingen, Sindelfingen Start from: 01.03.2027",
+   "url": "https://jobs.mercedes-benz.com/enUS/praktikantin-netzwerk-kooperationssteuerung-251230-mer0004boy"
+  },
+  {
+   "at": "2026-12-13T01:09:43+00:00",
+   "kind": "new",
+   "site": "Mercedes-Benz – Stuttgart area",
+   "star": true,
+   "title": "Werkstudent*in Project Lead Development e-Drive VAN.EA Mercedes-Benz Plant Sindelfingen, Sindelfingen Start from: 22.01.2027",
+   "url": "https://jobs.mercedes-benz.com/enUS/werkstudentin-project-lead-development-e-drive-vanea-251251-mer0004bpe"
+  }
+ ],
  "last_missing_parts": [],
- "last_run": "2026-12-13T00:56:48+00:00",
+ "last_run": "2026-12-13T01:12:26+00:00",
  "last_skipped": 0,
  "last_summary_for": "2026-12-12",
- "runs": 8,
+ "runs": 9,
  "tg_offset": 297408924
 }
