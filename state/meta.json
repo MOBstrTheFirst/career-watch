@@ -1,5 +1,5 @@
 {
- "alerts": 42,
+ "alerts": 43,
  "commands_set": true,
  "events": [
   {
@@ -409,12 +409,36 @@
    "star": true,
    "title": "Praktikant (m/w/d) Machine Learning für Hardware-in-the-Loop-Systeme (SoSe 2027)",
    "url": "https://careers.agcocorp.com/job/Marktoberdorf-Praktikant-%28mwd%29-Machine-Learning-f%C3%BCr-Hardware-in-the-Loop-Systeme-%28SoSe-2027%29/1458249800"
+  },
+  {
+   "at": "2026-12-14T12:24:45+00:00",
+   "kind": "possible",
+   "site": "Synopsys – Bavaria",
+   "star": true,
+   "title": "Analog Design Senior Staff Engineer",
+   "url": "https://careers.synopsys.com/location/bavaria-jobs/44408/2921044-2951839/3"
+  },
+  {
+   "at": "2026-12-14T12:24:45+00:00",
+   "kind": "possible",
+   "site": "Synopsys – Bavaria",
+   "star": true,
+   "title": "Analog Sr Design Engineer",
+   "url": "https://careers.synopsys.com/location/bavaria-jobs/44408/2921044-2951839/3"
+  },
+  {
+   "at": "2026-12-14T12:24:45+00:00",
+   "kind": "possible",
+   "site": "Synopsys – Bavaria",
+   "star": false,
+   "title": "Staff Applications Engineer, HAV Solutions",
+   "url": "https://careers.synopsys.com/location/bavaria-jobs/44408/2921044-2951839/3"
   }
  ],
  "last_missing_parts": [],
- "last_run": "2026-12-14T12:11:47+00:00",
+ "last_run": "2026-12-14T12:28:33+00:00",
  "last_skipped": 0,
  "last_summary_for": "2026-12-13",
- "runs": 55,
+ "runs": 56,
  "tg_offset": 297408924
 }
