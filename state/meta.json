@@ -1,5 +1,5 @@
 {
- "alerts": 4,
+ "alerts": 5,
  "commands_set": true,
  "events": [
   {
@@ -57,12 +57,20 @@
    "star": true,
    "title": "Praktikant*in Strategische Projektleitung & Produktsteuerung VAN (Pflicht- oder Kombipraktikum)",
    "url": "https://jobs.mercedes-benz.com/enUS?enUS=&PositionLocation.Distance=%2250%22&PositionLocation=%221107850%22"
+  },
+  {
+   "at": "2026-12-14T07:24:41+00:00",
+   "kind": "new",
+   "site": "Mercedes-Benz – Stuttgart area",
+   "star": true,
+   "title": "Werkstudent*in Änderungs- und Gremienmanagement innerhalb der strategischen Projektleitung Mercedes-Benz Plant Sindelfingen, Sindelfingen Start from:",
+   "url": "https://jobs.mercedes-benz.com/enUS/werkstudentin-anderungs-und-gremienmanagement-innerhalb-der-strategischen-projektleitung-251372-mer0004ard"
   }
  ],
  "last_missing_parts": [],
- "last_run": "2026-12-14T07:13:08+00:00",
+ "last_run": "2026-12-14T07:26:31+00:00",
  "last_skipped": 0,
  "last_summary_for": "2026-12-13",
- "runs": 34,
+ "runs": 35,
  "tg_offset": 297408924
 }
