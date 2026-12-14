@@ -1,5 +1,5 @@
 {
- "alerts": 81,
+ "alerts": 82,
  "commands_set": true,
  "events": [
   {
@@ -841,12 +841,20 @@
    "star": false,
    "title": "Fertigungsplaner mit Schwerpunkt Automatisierung (m/w/d) - REF100463U Job ID: REF100463U",
    "url": "https://jobs.continental.com/en/detail-page/job-detail/REF100463U-p-7351624b9330614a64108b7041365494/fertigungsplaner-mit-schwerpunkt-automatisierung-m-w-d-ref100463u?tx_conjobs_filter%5Bfilter%5D%5Blocation%5D=%7B%22title%22%3A%22Germany%22%2C%22type%22%3A%22country%22%2C%22countryCode%22%3A%22de%22%7D"
+  },
+  {
+   "at": "2026-12-14T17:26:36+00:00",
+   "kind": "new",
+   "site": "Bosch – Stuttgart - Feuerbach",
+   "star": true,
+   "title": "Praktikum Full Stack Entwicklung für Laserprototyp mit C#, XAML & Python",
+   "url": "https://jobs.bosch.com/en/job/REF303246Y-praktikum-full-stack-entwicklung-fuer-laserprototyp-mit-c-xaml-python"
   }
  ],
  "last_missing_parts": [],
- "last_run": "2026-12-14T17:12:38+00:00",
+ "last_run": "2026-12-14T17:32:52+00:00",
  "last_skipped": 0,
  "last_summary_for": "2026-12-13",
- "runs": 75,
+ "runs": 76,
  "tg_offset": 297408924
 }
