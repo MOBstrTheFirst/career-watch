@@ -1,5 +1,5 @@
 {
- "alerts": 76,
+ "alerts": 77,
  "commands_set": true,
  "events": [
   {
@@ -793,12 +793,20 @@
    "star": true,
    "title": "Schulpraktikum: Industriemechanik / Mechatronik",
    "url": "https://jobs.fraunhofer.de/job/Sulzbach-Rosenberg-Schulpraktikum-Industriemechanik-Mechatronik-92237/1465752433"
+  },
+  {
+   "at": "2026-12-14T15:58:03+00:00",
+   "kind": "new",
+   "site": "Deutsche Telekom – Bamberg",
+   "star": false,
+   "title": "SAP Payment Factory Experte (m/w/d/x) Produktentwicklung Bamberg, Berlin, Bonn, Darmstadt, Hamburg, Leipzig, München, Münster, Saarbrücken Berufserfah",
+   "url": "https://careers.telekom.com/de/jobs/sap-payment-factory-experte-m-f-d-x-738754"
   }
  ],
  "last_missing_parts": [],
- "last_run": "2026-12-14T15:41:31+00:00",
+ "last_run": "2026-12-14T15:58:37+00:00",
  "last_skipped": 0,
  "last_summary_for": "2026-12-13",
- "runs": 69,
+ "runs": 70,
  "tg_offset": 297408924
 }
