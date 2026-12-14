@@ -1,5 +1,5 @@
 {
- "alerts": 1,
+ "alerts": 2,
  "commands_set": true,
  "events": [
   {
@@ -17,14 +17,28 @@
    "star": false,
    "title": "Expert Mission Success Drohnenabwehr (w/m/d)",
    "url": "https://jobs.hensoldt.net/job/Hamburg-Expert-Mission-Success-Drohnenabwehr-%28wmd%29-22335/1379950455"
+  },
+  {
+   "at": "2026-12-14T01:09:15+00:00",
+   "kind": "new",
+   "site": "Mercedes-Benz – Stuttgart area",
+   "star": true,
+   "title": "Werkstudent*in Fahrsimulator-Kundenstudien zum MB.DRIVE PILOT und MB.DRIVE ASSIST Mercedes-Benz Plant Sindelfingen, Sindelfingen Start from: 01.02.202",
+   "url": "https://jobs.mercedes-benz.com/enUS/werkstudentin-fahrsimulator-kundenstudien-zum-mbdrive-pilot-und-mbdrive-assist-251237-mer0004bop"
+  },
+  {
+   "at": "2026-12-14T01:09:15+00:00",
+   "kind": "new",
+   "site": "Mercedes-Benz – Stuttgart area",
+   "star": true,
+   "title": "Werkstudent*in Model-based Systems Engineering Mercedes-Benz Plant Sindelfingen, Sindelfingen Start from: 01.03.2027",
+   "url": "https://jobs.mercedes-benz.com/enUS/werkstudentin-model-based-systems-engineering-251267-mer0004bpk"
   }
  ],
- "last_missing_parts": [
-  2
- ],
- "last_run": "2026-12-14T00:56:48+00:00",
+ "last_missing_parts": [],
+ "last_run": "2026-12-14T01:12:15+00:00",
  "last_skipped": 0,
  "last_summary_for": "2026-12-13",
- "runs": 8,
+ "runs": 9,
  "tg_offset": 297408924
 }
