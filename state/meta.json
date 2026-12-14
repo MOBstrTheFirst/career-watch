@@ -1,5 +1,5 @@
 {
- "alerts": 40,
+ "alerts": 42,
  "commands_set": true,
  "events": [
   {
@@ -393,12 +393,28 @@
    "star": true,
    "title": "Praktikum Modellierung und Simulation von Wärmepumpensystemen",
    "url": "https://jobs.bosch.com/en/job/REF303219X-praktikum-modellierung-und-simulation-von-waermepumpensystemen"
+  },
+  {
+   "at": "2026-12-14T11:56:04+00:00",
+   "kind": "new",
+   "site": "Analog Devices",
+   "star": false,
+   "title": "Staff Engineer Software Products Applications",
+   "url": "https://analogdevices.wd1.myworkdayjobs.com/en-US/External/job/Germany-Munich-Otl-Aicher-Strasse/Staff-Engineer-Software-Products-Applications_R269825?locations=633b03df4f5d1000e7e5c5dff3800000&locations=c057160fc3ff10010d4a00c83f920000&locations=d2ea4eaa412f1001551c71e338ea0000"
+  },
+  {
+   "at": "2026-12-14T11:55:52+00:00",
+   "kind": "new",
+   "site": "AGCO (Fendt) – Marktoberdorf",
+   "star": true,
+   "title": "Praktikant (m/w/d) Machine Learning für Hardware-in-the-Loop-Systeme (SoSe 2027)",
+   "url": "https://careers.agcocorp.com/job/Marktoberdorf-Praktikant-%28mwd%29-Machine-Learning-f%C3%BCr-Hardware-in-the-Loop-Systeme-%28SoSe-2027%29/1458249800"
   }
  ],
  "last_missing_parts": [],
- "last_run": "2026-12-14T11:41:32+00:00",
+ "last_run": "2026-12-14T11:56:23+00:00",
  "last_skipped": 0,
  "last_summary_for": "2026-12-13",
- "runs": 53,
+ "runs": 54,
  "tg_offset": 297408924
 }
