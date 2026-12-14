@@ -1,5 +1,5 @@
 {
- "alerts": 29,
+ "alerts": 31,
  "commands_set": true,
  "events": [
   {
@@ -305,12 +305,36 @@
    "star": false,
    "title": "Job Senior Projektleiter Kundenprojekte (m/w/d) Rheinmetall Technical Publications GmbH | Penzberg",
    "url": "https://www.rheinmetall.com/de/job/senior_projektleiter_kundenprojekte__m_w_d_/1248074"
+  },
+  {
+   "at": "2026-12-14T10:25:14+00:00",
+   "kind": "new",
+   "site": "Siemens AG – Germany",
+   "star": true,
+   "title": "Pflichtpraktikum im Bereich System Test - ab März 2027 Lauf a.d.Pegnitz , Bayern , Germany • Job ID: 532366 • Internal Services Share Email WeChat Wha",
+   "url": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/532366"
+  },
+  {
+   "at": "2026-12-14T10:25:14+00:00",
+   "kind": "new",
+   "site": "Siemens AG – Germany",
+   "star": true,
+   "title": "Werkstudent (w/m/d) Knowledge Management & AI Munich , Bayern , Germany • Job ID: 532013 • Internal Services Share Email WeChat WhatsApp X Facebook Li",
+   "url": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/532013"
+  },
+  {
+   "at": "2026-12-14T10:25:14+00:00",
+   "kind": "new",
+   "site": "Siemens AG – Germany",
+   "star": true,
+   "title": "Pflichtpraktikum: Projektabwicklung in der Automobilindustrie für Mercedes-Benz Fuerth , Bayern , Germany • Job ID: 532060 • Internal Services Share E",
+   "url": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/532060"
   }
  ],
  "last_missing_parts": [],
- "last_run": "2026-12-14T10:12:30+00:00",
+ "last_run": "2026-12-14T10:27:20+00:00",
  "last_skipped": 0,
  "last_summary_for": "2026-12-13",
- "runs": 47,
+ "runs": 48,
  "tg_offset": 297408924
 }
