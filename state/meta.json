@@ -1,5 +1,5 @@
 {
- "alerts": 35,
+ "alerts": 40,
  "commands_set": true,
  "events": [
   {
@@ -353,12 +353,52 @@
    "star": true,
    "title": "Praktikant*in Digital Experience - Digital Customer Interaction (Pflicht-Praktikum) Mercedes-Benz Plant Untertürkheim, Stuttgart Start from: 01.03.202",
    "url": "https://jobs.mercedes-benz.com/enUS/praktikantin-digital-experience-digital-customer-interaction-pflicht-praktikum-251437-mer0004bnl"
+  },
+  {
+   "at": "2026-12-14T11:26:27+00:00",
+   "kind": "possible",
+   "site": "Bosch – Stuttgart - Feuerbach",
+   "star": true,
+   "title": "Praktikum im Bereich Enterprise Data & AI im Sondermaschinenbau",
+   "url": "https://jobs.bosch.com/en/?country=de&location=Stuttgart%20-%20Feuerbach"
+  },
+  {
+   "at": "2026-12-14T11:24:19+00:00",
+   "kind": "new",
+   "site": "Bosch – Reutlingen - Kusterdingen",
+   "star": true,
+   "title": "Internship MEMS Sensor Characterization and Testing",
+   "url": "https://jobs.bosch.com/en/job/REF303208S-internship-mems-sensor-characterization-and-testing"
+  },
+  {
+   "at": "2026-12-14T11:25:11+00:00",
+   "kind": "new",
+   "site": "Bosch – Bamberg",
+   "star": false,
+   "title": "Werksgesundheitspfleger (Teilzeit,w/m/div.)",
+   "url": "https://jobs.bosch.com/en/job/REF301692B-werksgesundheitspfleger-teilzeit-w-m-div"
+  },
+  {
+   "at": "2026-12-14T11:25:11+00:00",
+   "kind": "new",
+   "site": "Alphabet (Google) – Munich",
+   "star": false,
+   "title": "Data and AI Regional Execution Lead",
+   "url": "https://www.google.com/about/careers/applications/jobs/results/jobs/results/89377575041671878-data-and-ai-regional-execution-lead?location=Munich%2C+Germany&sort_by=date"
+  },
+  {
+   "at": "2026-12-14T11:26:47+00:00",
+   "kind": "new",
+   "site": "Bosch – Wernau",
+   "star": true,
+   "title": "Praktikum Modellierung und Simulation von Wärmepumpensystemen",
+   "url": "https://jobs.bosch.com/en/job/REF303219X-praktikum-modellierung-und-simulation-von-waermepumpensystemen"
   }
  ],
  "last_missing_parts": [],
- "last_run": "2026-12-14T11:12:48+00:00",
+ "last_run": "2026-12-14T11:27:01+00:00",
  "last_skipped": 0,
  "last_summary_for": "2026-12-13",
- "runs": 51,
+ "runs": 52,
  "tg_offset": 297408924
 }
