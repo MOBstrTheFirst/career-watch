@@ -1,5 +1,5 @@
 {
- "alerts": 78,
+ "alerts": 79,
  "commands_set": true,
  "events": [
   {
@@ -809,12 +809,28 @@
    "star": false,
    "title": "Job Senior Specialist (m/f/d) - Production Planning (SAP PP) Rheinmetall IT Solutions GmbH | Düsseldorf, Neckarsulm, Bremen, Unterlüß, Kassel, Kiel",
    "url": "https://www.rheinmetall.com/de/job/senior_specialist__m_f_d__production_planning__sap_pp_/1221101"
+  },
+  {
+   "at": "2026-12-14T16:26:25+00:00",
+   "kind": "new",
+   "site": "Rohde & Schwarz",
+   "star": true,
+   "title": "DSP Engineer - AI-RAN Solutions (m/w/d)",
+   "url": "https://www.rohde-schwarz.com/de/karriere/stellenangebote/dsp-engineer-ai-ran-solutions-m-w-d_251563-1734402.html"
+  },
+  {
+   "at": "2026-12-14T16:26:25+00:00",
+   "kind": "new",
+   "site": "Rohde & Schwarz",
+   "star": false,
+   "title": "Lean Spezialist (m/w/d)",
+   "url": "https://www.rohde-schwarz.com/de/karriere/stellenangebote/lean-spezialist-m-w-d_251563-1734403.html"
   }
  ],
  "last_missing_parts": [],
- "last_run": "2026-12-14T16:11:22+00:00",
+ "last_run": "2026-12-14T16:26:39+00:00",
  "last_skipped": 0,
  "last_summary_for": "2026-12-13",
- "runs": 71,
+ "runs": 72,
  "tg_offset": 297408924
 }
