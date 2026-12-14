@@ -1,5 +1,5 @@
 {
- "alerts": 82,
+ "alerts": 83,
  "commands_set": true,
  "events": [
   {
@@ -849,12 +849,20 @@
    "star": true,
    "title": "Praktikum Full Stack Entwicklung für Laserprototyp mit C#, XAML & Python",
    "url": "https://jobs.bosch.com/en/job/REF303246Y-praktikum-full-stack-entwicklung-fuer-laserprototyp-mit-c-xaml-python"
+  },
+  {
+   "at": "2026-12-14T17:55:48+00:00",
+   "kind": "possible",
+   "site": "IBM – Germany",
+   "star": false,
+   "title": "Senior Software Engineer II - FlinkSQL",
+   "url": "https://www.ibm.com/careers/search?field_keyword_05[0]=Germany&sort=dcdate_desc"
   }
  ],
  "last_missing_parts": [],
- "last_run": "2026-12-14T17:43:49+00:00",
+ "last_run": "2026-12-14T17:56:20+00:00",
  "last_skipped": 0,
  "last_summary_for": "2026-12-13",
- "runs": 77,
+ "runs": 78,
  "tg_offset": 297408924
 }
