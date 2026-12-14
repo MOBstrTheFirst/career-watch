@@ -1,5 +1,5 @@
 {
- "alerts": 31,
+ "alerts": 32,
  "commands_set": true,
  "events": [
   {
@@ -329,12 +329,20 @@
    "star": true,
    "title": "Pflichtpraktikum: Projektabwicklung in der Automobilindustrie für Mercedes-Benz Fuerth , Bayern , Germany • Job ID: 532060 • Internal Services Share E",
    "url": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/532060"
+  },
+  {
+   "at": "2026-12-14T10:39:04+00:00",
+   "kind": "new",
+   "site": "BMW Group",
+   "star": true,
+   "title": "Praktikant Fuhrparkmanagement und Fahrzeugerprobung BMW M (w/m/x)",
+   "url": "https://www.bmwgroup.jobs/de/de/jobfinder/job-description.201529.html"
   }
  ],
  "last_missing_parts": [],
- "last_run": "2026-12-14T10:27:20+00:00",
+ "last_run": "2026-12-14T10:42:08+00:00",
  "last_skipped": 0,
  "last_summary_for": "2026-12-13",
- "runs": 48,
+ "runs": 49,
  "tg_offset": 297408924
 }
