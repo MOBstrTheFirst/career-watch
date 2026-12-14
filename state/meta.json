@@ -1,5 +1,5 @@
 {
- "alerts": 1,
+ "alerts": 2,
  "commands_set": true,
  "events": [
   {
@@ -9,12 +9,20 @@
    "star": true,
    "title": "Master Thesis - Telecommunications / Anti-Jamming Techniques for IFF Receivers (w/m/d)",
    "url": "https://jobs.hensoldt.net/job/Taufkirchen-Master-Thesis-Telecommunications-Anti-Jamming-Techniques-for-IFF-Receivers-%28wmd%29-82024/1379901955"
+  },
+  {
+   "at": "2026-12-14T23:39:12+00:00",
+   "kind": "new",
+   "site": "Mercedes-Benz – Stuttgart area",
+   "star": true,
+   "title": "Praktikant*in Managementstab (Pflicht-Praktikum) Mercedes-Benz Plant Untertürkheim, Stuttgart Start from: 01.02.2027",
+   "url": "https://jobs.mercedes-benz.com/enUS/praktikantin-managementstab-pflicht-praktikum-251465-mer0004b7t"
   }
  ],
  "last_missing_parts": [],
- "last_run": "2026-12-14T23:30:48+00:00",
+ "last_run": "2026-12-14T23:42:00+00:00",
  "last_skipped": 0,
  "last_summary_for": "2026-12-14",
- "runs": 3,
+ "runs": 4,
  "tg_offset": 297408924
 }
