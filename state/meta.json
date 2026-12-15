@@ -1,5 +1,5 @@
 {
- "alerts": 8,
+ "alerts": 10,
  "commands_set": true,
  "events": [
   {
@@ -41,12 +41,36 @@
    "star": true,
    "title": "4. Werkstudent",
    "url": "https://jobs.infineon.com/careers?domain=infineon.com&location=Regensburg%2C%20Germany&sort_by=timestamp"
+  },
+  {
+   "at": "2026-12-15T07:25:55+00:00",
+   "kind": "new",
+   "site": "Infineon Technologies – Munich/Neubiberg (+Augsburg, 80 km radius)",
+   "star": true,
+   "title": "Trainee Portfolio Management Digital & AI Transformation (f/m/div) - International Graduate Program München HRC1929778 Hybrid Hybrid",
+   "url": "https://jobs.infineon.com/careers/job/563808972543744?domain=infineon.com"
+  },
+  {
+   "at": "2026-12-15T07:25:30+00:00",
+   "kind": "new",
+   "site": "Rheinmetall",
+   "star": true,
+   "title": "Job Team Lead Electrical Engineering & HF (m/w/d) Rheinmetall Technical Publications GmbH | Penzberg",
+   "url": "https://www.rheinmetall.com/de/job/team_lead_electrical_engineering___hf__m_w_d_/1248359"
+  },
+  {
+   "at": "2026-12-15T07:25:30+00:00",
+   "kind": "new",
+   "site": "Rheinmetall",
+   "star": false,
+   "title": "Job Team Lead Airframes, Aerodynamics, Propulsion & Integration (m/w/d) Rheinmetall Technical Publications GmbH | Penzberg",
+   "url": "https://www.rheinmetall.com/de/job/team_lead_airframes__aerodynamics__propulsion___integration__m_w_d_/1248356"
   }
  ],
  "last_missing_parts": [],
- "last_run": "2026-12-15T07:12:52+00:00",
+ "last_run": "2026-12-15T07:26:26+00:00",
  "last_skipped": 0,
  "last_summary_for": "2026-12-14",
- "runs": 34,
+ "runs": 35,
  "tg_offset": 297408924
 }
