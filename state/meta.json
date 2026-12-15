@@ -1,5 +1,5 @@
 {
- "alerts": 81,
+ "alerts": 84,
  "commands_set": true,
  "events": [
   {
@@ -961,12 +961,28 @@
    "star": false,
    "title": "Verpackungsplaner (m/w/d) Job ID: REF82168Z",
    "url": "https://jobs.aumovio.com/en/detail-page/job-detail/REF82168Z-p-3cdae6c979ba52c5ae3aef6959c6fd2b/verpackungsplaner-m-w-d-?tx_conjobs_filter%5Bfilter%5D%5Blocation%5D=%7B%22title%22%3A%22Germany%22%2C%22type%22%3A%22country%22%2C%22countryCode%22%3A%22de%22%7D&tx_conjobs_filter%5BitemsPerPage%5D=100"
+  },
+  {
+   "at": "2026-12-15T15:27:07+00:00",
+   "kind": "new",
+   "site": "Siemens AG – Germany",
+   "star": true,
+   "title": "Working Student (f/m/d) Seller Success Management Multiple Locations • Job ID: 532088 • Internal Services Share Email WeChat WhatsApp X Facebook Linke",
+   "url": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/532088"
+  },
+  {
+   "at": "2026-12-15T15:26:21+00:00",
+   "kind": "new",
+   "site": "Diehl – region sites",
+   "star": false,
+   "title": "Diehl Defence ITSM-Experte / ITSM System Administrator (m/w/d) 15.12.2026 Informationstechnologie Laupheim, Nonnweiler, Röthenbach a.d. Pegnitz, Überl",
+   "url": "https://new.diehl.com/career/de/jobs-bewerbung/stellenboerse/vacancies/itsm-experte-itsm-system-administrator-m-w-d"
   }
  ],
  "last_missing_parts": [],
- "last_run": "2026-12-15T15:11:38+00:00",
+ "last_run": "2026-12-15T15:28:11+00:00",
  "last_skipped": 0,
  "last_summary_for": "2026-12-14",
- "runs": 66,
+ "runs": 67,
  "tg_offset": 297408924
 }
