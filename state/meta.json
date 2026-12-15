@@ -1,5 +1,5 @@
 {
- "alerts": 40,
+ "alerts": 43,
  "commands_set": true,
  "events": [
   {
@@ -497,12 +497,36 @@
    "star": true,
    "title": "Werkstudent – Datenanalyse und Visualisierung im Bereich External Wafer Manufacturing (w/m/d)",
    "url": "https://jobs.infineon.com/careers?domain=infineon.com&location=Regensburg%2C%20Germany&sort_by=timestamp"
+  },
+  {
+   "at": "2026-12-15T11:11:36+00:00",
+   "kind": "possible",
+   "site": "MTU Aero Engines",
+   "star": true,
+   "title": "Werkstudent, Produktionsentwicklung & Support",
+   "url": "https://www.mtu.de/careers/online-job-market/s/all/all/all/all/"
+  },
+  {
+   "at": "2026-12-15T11:08:55+00:00",
+   "kind": "new",
+   "site": "Mercedes-Benz – Stuttgart area",
+   "star": true,
+   "title": "Werkstudent*in LV-Bordnetzbatterien Mercedes-Benz Plant Sindelfingen, Sindelfingen Start from: 26.01.2027",
+   "url": "https://jobs.mercedes-benz.com/enUS/werkstudentin-lv-bordnetzbatterien-244819-mer0004a1n"
+  },
+  {
+   "at": "2026-12-15T11:10:41+00:00",
+   "kind": "new",
+   "site": "Rheinmetall",
+   "star": false,
+   "title": "Job System Specialist DOXIS (m/w/d) Rheinmetall IT Solutions GmbH | Düsseldorf, Neckarsulm, Bremen, Unterlüß, Kassel, Kiel",
+   "url": "https://www.rheinmetall.com/de/job/system_specialist_doxis__m_w_d_/1248386"
   }
  ],
  "last_missing_parts": [],
- "last_run": "2026-12-15T10:55:58+00:00",
+ "last_run": "2026-12-15T11:12:01+00:00",
  "last_skipped": 0,
  "last_summary_for": "2026-12-14",
- "runs": 49,
+ "runs": 50,
  "tg_offset": 297408924
 }
