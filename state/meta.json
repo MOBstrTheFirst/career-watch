@@ -1,5 +1,5 @@
 {
- "alerts": 31,
+ "alerts": 32,
  "commands_set": true,
  "events": [
   {
@@ -297,12 +297,28 @@
    "star": true,
    "title": "Praktikant*in Projektleitung Entwicklung Antriebsysteme - Verbrennungsmotoren (V8/V12) Mercedes-Benz Plant Sindelfingen, Sindelfingen Start from: 01.0",
    "url": "https://jobs.mercedes-benz.com/enUS/praktikantin-projektleitung-entwicklung-antriebsysteme-verbrennungsmotoren-v8v12-251622-mer0004aks"
+  },
+  {
+   "at": "2026-12-15T09:38:39+00:00",
+   "kind": "new",
+   "site": "Mercedes-Benz – Stuttgart area",
+   "star": true,
+   "title": "Praktikant*in Gesamtfahrzeugversuch für elektrische Antriebssysteme und Hochvoltladen Mercedes-Benz Plant Sindelfingen, Sindelfingen Start from: 01.02",
+   "url": "https://jobs.mercedes-benz.com/enUS/praktikantin-gesamtfahrzeugversuch-fur-elektrische-antriebssysteme-und-hochvoltladen-251627-mer0004but"
+  },
+  {
+   "at": "2026-12-15T09:38:39+00:00",
+   "kind": "new",
+   "site": "Mercedes-Benz – Stuttgart area",
+   "star": true,
+   "title": "Praktikant*in Digitalisierung Produktion Mercedes-Benz Plant Sindelfingen, Sindelfingen Start from: 01.02.2027",
+   "url": "https://jobs.mercedes-benz.com/enUS/praktikantin-digitalisierung-produktion-251632-mer0004bo8"
   }
  ],
  "last_missing_parts": [],
- "last_run": "2026-12-15T09:26:25+00:00",
+ "last_run": "2026-12-15T09:42:15+00:00",
  "last_skipped": 0,
  "last_summary_for": "2026-12-14",
- "runs": 43,
+ "runs": 44,
  "tg_offset": 297408924
 }
