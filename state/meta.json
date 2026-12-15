@@ -1,5 +1,5 @@
 {
- "alerts": 84,
+ "alerts": 86,
  "commands_set": true,
  "events": [
   {
@@ -977,12 +977,20 @@
    "star": false,
    "title": "Diehl Defence ITSM-Experte / ITSM System Administrator (m/w/d) 15.12.2026 Informationstechnologie Laupheim, Nonnweiler, Röthenbach a.d. Pegnitz, Überl",
    "url": "https://new.diehl.com/career/de/jobs-bewerbung/stellenboerse/vacancies/itsm-experte-itsm-system-administrator-m-w-d"
+  },
+  {
+   "at": "2026-12-15T16:01:32+00:00",
+   "kind": "new",
+   "site": "Rheinmetall",
+   "star": false,
+   "title": "Job Service Performance Engineer (m/f/d) – Space-Based ISR System Rheinmetall ICEYE Space Solutions GmbH | München",
+   "url": "https://www.rheinmetall.com/de/job/service_performance_engineer__m_f_d__space_based_isr_system/1248422"
   }
  ],
  "last_missing_parts": [],
- "last_run": "2026-12-15T15:57:10+00:00",
+ "last_run": "2026-12-15T16:02:00+00:00",
  "last_skipped": 0,
  "last_summary_for": "2026-12-14",
- "runs": 69,
+ "runs": 70,
  "tg_offset": 297408924
 }
