@@ -1,5 +1,5 @@
 {
- "alerts": 52,
+ "alerts": 53,
  "commands_set": true,
  "events": [
   {
@@ -601,12 +601,36 @@
    "star": false,
    "title": "Test Operator Industriegasturbine (all genders)",
    "url": "https://www.mtu.de/careers/online-job-market/s/all/all/all/all/"
+  },
+  {
+   "at": "2026-12-15T12:25:30+00:00",
+   "kind": "possible",
+   "site": "Synopsys – Bavaria",
+   "star": true,
+   "title": "Summer 2027: Applications Engineering Intern – Emulation & HAV",
+   "url": "https://careers.synopsys.com/location/bavaria-jobs/44408/2921044-2951839/3"
+  },
+  {
+   "at": "2026-12-15T12:25:30+00:00",
+   "kind": "possible",
+   "site": "Synopsys – Bavaria",
+   "star": true,
+   "title": "Senior R&D Engineer, Synthesis and Methodology",
+   "url": "https://careers.synopsys.com/location/bavaria-jobs/44408/2921044-2951839/3"
+  },
+  {
+   "at": "2026-12-15T12:25:30+00:00",
+   "kind": "possible",
+   "site": "Synopsys – Bavaria",
+   "star": false,
+   "title": "Sr Staff Package Design Engineer",
+   "url": "https://careers.synopsys.com/location/bavaria-jobs/44408/2921044-2951839/3"
   }
  ],
  "last_missing_parts": [],
- "last_run": "2026-12-15T12:12:43+00:00",
+ "last_run": "2026-12-15T12:28:44+00:00",
  "last_skipped": 0,
  "last_summary_for": "2026-12-14",
- "runs": 54,
+ "runs": 55,
  "tg_offset": 297408924
 }
