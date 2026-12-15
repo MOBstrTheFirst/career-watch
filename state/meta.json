@@ -1,5 +1,5 @@
 {
- "alerts": 86,
+ "alerts": 88,
  "commands_set": true,
  "events": [
   {
@@ -985,14 +985,28 @@
    "star": false,
    "title": "Job Service Performance Engineer (m/f/d) – Space-Based ISR System Rheinmetall ICEYE Space Solutions GmbH | München",
    "url": "https://www.rheinmetall.com/de/job/service_performance_engineer__m_f_d__space_based_isr_system/1248422"
+  },
+  {
+   "at": "2026-12-15T16:26:27+00:00",
+   "kind": "new",
+   "site": "Airbus",
+   "star": false,
+   "title": "Projektleiter Baumanagement (m/w/d) im Bereich Buildings & Construction (m/f/d)",
+   "url": "https://ag.wd3.myworkdayjobs.com/en-US/Airbus/job/Manching/Projektleiter-Baumanagement--m-w-d--im-Bereich-Buildings---Construction--m-f-d-_JR10448828-1?locations=f5811cef9cb501a49eac0a694c0a8244&locations=f5811cef9cb50199bf69196b4c0a674b&locations=f5811cef9cb501505ee2ac6a4c0aff49&locations=f5811cef9cb501bcba58c3684c0a8d43&locations=f786aa96657a1001e06190b71dde0000&locations=f5811cef9cb501d432ccf76a4c0afe4a&locations=a442aaae2e5a010538f8c1fafa00d0d3&locations=652aa3192b9b01014a5aa382f8ee0000&locations=63e8d90102591000fec0eb50638c0000&locations=0b4030fb55f51000ed48d807e5080000&locations=f5811cef9cb50118ca5ff56a4c0af44a&locations=f5811cef9cb501008f6f2e6a4c0a6548&locations=ab26c34a6a180194e9bc2f2ff70067a4&locations=f5811cef9cb501b327399e684c0a0143&locations=f5811cef9cb5014ae49dbd6a4c0a404a&locations=f5811cef9cb50190df20956a4c0aa549"
+  },
+  {
+   "at": "2026-12-15T16:25:33+00:00",
+   "kind": "new",
+   "site": "Microchip Technology",
+   "star": false,
+   "title": "Technical Staff Engineer -Applications",
+   "url": "https://wd5.myworkdaysite.com/de-DE/recruiting/microchiphr/External/job/Germany---Heilbronn-MCHP/Technical-Staff-Engineer--Applications_R5345-26?locations=df8f2155125a013c9ccd35851001a729&locations=cbdaac00f38f01cf6bcc01b18535ba37&locations=cbdaac00f38f0153faa86cb185350a38&locations=cbdaac00f38f0179aafd07b18535bf37&locations=cbdaac00f38f0150518656b18535fb37&locations=be502edcef7701b90abc7ead966ecf1d"
   }
  ],
- "last_missing_parts": [
-  2
- ],
- "last_run": "2026-12-15T16:11:54+00:00",
+ "last_missing_parts": [],
+ "last_run": "2026-12-15T16:29:36+00:00",
  "last_skipped": 0,
  "last_summary_for": "2026-12-14",
- "runs": 71,
+ "runs": 72,
  "tg_offset": 297408924
 }
