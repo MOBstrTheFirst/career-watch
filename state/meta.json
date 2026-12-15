@@ -1,5 +1,5 @@
 {
- "alerts": 98,
+ "alerts": 100,
  "commands_set": true,
  "events": [
   {
@@ -1097,12 +1097,20 @@
    "star": false,
    "title": "Staff Applications Engineer - Timing & Signoff",
    "url": "https://careers.synopsys.com/location/bavaria-jobs/44408/2921044-2951839/3"
+  },
+  {
+   "at": "2026-12-15T21:53:44+00:00",
+   "kind": "new",
+   "site": "NVIDIA",
+   "star": false,
+   "title": "Senior Software Engineer - AV Components",
+   "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/Germany-Munich/Senior-Software-Engineer---AV-Components_JR2026191?locations=91336993fab910af6d6fc4f707bcc1f8"
   }
  ],
  "last_missing_parts": [],
- "last_run": "2026-12-15T21:42:33+00:00",
+ "last_run": "2026-12-15T21:56:52+00:00",
  "last_skipped": 0,
  "last_summary_for": "2026-12-14",
- "runs": 94,
+ "runs": 95,
  "tg_offset": 297408924
 }
