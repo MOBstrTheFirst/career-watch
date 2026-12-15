@@ -1,5 +1,5 @@
 {
- "alerts": 96,
+ "alerts": 97,
  "commands_set": true,
  "events": [
   {
@@ -1065,12 +1065,44 @@
    "star": false,
    "title": "Software Engineering Global IBMer Relocation for Tanvi Bhardwaj Professional Ehningen, DE",
    "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=147610"
+  },
+  {
+   "at": "2026-12-15T20:54:49+00:00",
+   "kind": "possible",
+   "site": "Synopsys – Bavaria",
+   "star": true,
+   "title": "Mechanical Solver Testing Summer 2027 Internship",
+   "url": "https://careers.synopsys.com/location/bavaria-jobs/44408/2921044-2951839/3"
+  },
+  {
+   "at": "2026-12-15T20:54:49+00:00",
+   "kind": "possible",
+   "site": "Synopsys – Bavaria",
+   "star": true,
+   "title": "Senior Staff Applications Engineer, Electromagnetics",
+   "url": "https://careers.synopsys.com/location/bavaria-jobs/44408/2921044-2951839/3"
+  },
+  {
+   "at": "2026-12-15T20:54:49+00:00",
+   "kind": "possible",
+   "site": "Synopsys – Bavaria",
+   "star": true,
+   "title": "Sr Applications Engineer - Analog and Custom Design",
+   "url": "https://careers.synopsys.com/location/bavaria-jobs/44408/2921044-2951839/3"
+  },
+  {
+   "at": "2026-12-15T20:54:49+00:00",
+   "kind": "possible",
+   "site": "Synopsys – Bavaria",
+   "star": false,
+   "title": "Staff Applications Engineer - Timing & Signoff",
+   "url": "https://careers.synopsys.com/location/bavaria-jobs/44408/2921044-2951839/3"
   }
  ],
  "last_missing_parts": [],
- "last_run": "2026-12-15T20:41:53+00:00",
+ "last_run": "2026-12-15T20:58:05+00:00",
  "last_skipped": 0,
  "last_summary_for": "2026-12-14",
- "runs": 90,
+ "runs": 91,
  "tg_offset": 297408924
 }
