@@ -1,5 +1,5 @@
 {
- "alerts": 43,
+ "alerts": 48,
  "commands_set": true,
  "events": [
   {
@@ -521,12 +521,60 @@
    "star": false,
    "title": "Job System Specialist DOXIS (m/w/d) Rheinmetall IT Solutions GmbH | Düsseldorf, Neckarsulm, Bremen, Unterlüß, Kassel, Kiel",
    "url": "https://www.rheinmetall.com/de/job/system_specialist_doxis__m_w_d_/1248386"
+  },
+  {
+   "at": "2026-12-15T11:26:27+00:00",
+   "kind": "new",
+   "site": "Bosch – Schwäbisch Gmünd",
+   "star": true,
+   "title": "Praktikum Hydraulic Power Steering - Wind-Down",
+   "url": "https://jobs.bosch.com/en/job/REF287296P-praktikum-hydraulic-power-steering-wind-down"
+  },
+  {
+   "at": "2026-12-15T11:23:45+00:00",
+   "kind": "new",
+   "site": "Bosch – Reutlingen - Kusterdingen",
+   "star": false,
+   "title": "Küchenhilfe (Teilzeit, w/m/div.)",
+   "url": "https://jobs.bosch.com/en/job/REF302327X-kuechenhilfe-teilzeit-w-m-div"
+  },
+  {
+   "at": "2026-12-15T11:23:45+00:00",
+   "kind": "new",
+   "site": "ZF Friedrichshafen – Germany (newest first)",
+   "star": false,
+   "title": "Vehicle Function Integration Engineer (w/m/d)",
+   "url": "https://jobs.zf.com/job/Koblenz-Vehicle-Function-Integration-Engineer-%28wmd%29-RP-56070/1465896833"
+  },
+  {
+   "at": "2026-12-15T11:25:38+00:00",
+   "kind": "new",
+   "site": "Alphabet (Google) – Munich",
+   "star": false,
+   "title": "Software Engineer III, Site Reliability Engineering",
+   "url": "https://www.google.com/about/careers/applications/jobs/results/jobs/results/141554418301444806-software-engineer-iii-site-reliability-engineering?location=Munich%2C+Germany&sort_by=date"
+  },
+  {
+   "at": "2026-12-15T11:25:35+00:00",
+   "kind": "new",
+   "site": "Diehl – region sites",
+   "star": false,
+   "title": "Diehl Aviation Engineer (m/w/d) Materials & Processes 15.12.2026 Forschung/Entwicklung/Engineering Laupheim",
+   "url": "https://new.diehl.com/career/de/jobs-bewerbung/stellenboerse/vacancies/engineer-m-w-d-materials-processes"
+  },
+  {
+   "at": "2026-12-15T11:25:35+00:00",
+   "kind": "new",
+   "site": "Diehl – region sites",
+   "star": false,
+   "title": "Diehl Aviation Versuchsfachkraft (m/w/d) 15.12.2026 Forschung/Entwicklung/Engineering Laupheim",
+   "url": "https://new.diehl.com/career/de/jobs-bewerbung/stellenboerse/vacancies/versuchsfachkraft-m-w-d"
   }
  ],
  "last_missing_parts": [],
- "last_run": "2026-12-15T11:12:01+00:00",
+ "last_run": "2026-12-15T11:26:40+00:00",
  "last_skipped": 0,
  "last_summary_for": "2026-12-14",
- "runs": 50,
+ "runs": 51,
  "tg_offset": 297408924
 }
