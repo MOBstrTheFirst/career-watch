@@ -1,5 +1,5 @@
 {
- "alerts": 56,
+ "alerts": 58,
  "commands_set": true,
  "events": [
   {
@@ -649,12 +649,28 @@
    "star": true,
    "title": "Bachelor-/Masterarbeit: Additive Fertigung von Multimaterialbauteilen für Raumfahrtanwendungen",
    "url": "https://jobs.fraunhofer.de/job/Augsburg-Bachelor-Masterarbeit-Additive-Fertigung-von-Multimaterialbauteilen-f%C3%BCr-Raumfahrtanwendungen-86159/1466329033"
+  },
+  {
+   "at": "2026-12-15T12:55:25+00:00",
+   "kind": "possible",
+   "site": "Bosch – Abstatt bei Stuttgart",
+   "star": true,
+   "title": "Pflichtpraktikum im Bereich Agile Softwareentwicklung, Automatisierung & KI",
+   "url": "https://jobs.bosch.com/en/?country=de&location=Abstatt%20bei%20Stuttgart"
+  },
+  {
+   "at": "2026-12-15T12:56:24+00:00",
+   "kind": "new",
+   "site": "Diehl – region sites",
+   "star": false,
+   "title": "Diehl Defence Business Continuity Manager (m/w/d) 15.12.2026 Sicherheit Nonnweiler, Röthenbach a.d. Pegnitz, Überlingen am Bodensee, Lübben",
+   "url": "https://new.diehl.com/career/de/jobs-bewerbung/stellenboerse/vacancies/business-continuity-manager-m-w-d"
   }
  ],
  "last_missing_parts": [],
- "last_run": "2026-12-15T12:42:22+00:00",
+ "last_run": "2026-12-15T12:57:12+00:00",
  "last_skipped": 0,
  "last_summary_for": "2026-12-14",
- "runs": 56,
+ "runs": 57,
  "tg_offset": 297408924
 }
