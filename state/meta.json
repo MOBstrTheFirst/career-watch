@@ -1,5 +1,5 @@
 {
- "alerts": 58,
+ "alerts": 59,
  "commands_set": true,
  "events": [
   {
@@ -665,12 +665,20 @@
    "star": false,
    "title": "Diehl Defence Business Continuity Manager (m/w/d) 15.12.2026 Sicherheit Nonnweiler, Röthenbach a.d. Pegnitz, Überlingen am Bodensee, Lübben",
    "url": "https://new.diehl.com/career/de/jobs-bewerbung/stellenboerse/vacancies/business-continuity-manager-m-w-d"
+  },
+  {
+   "at": "2026-12-15T13:09:58+00:00",
+   "kind": "new",
+   "site": "Mercedes-Benz – Stuttgart area",
+   "star": true,
+   "title": "Praktikant*in Data Analytics & Engineering Fahrzeugdaten Mercedes-Benz Plant Sindelfingen, Sindelfingen Start from: 26.01.2027",
+   "url": "https://jobs.mercedes-benz.com/enUS/praktikantin-data-analytics-and-engineering-fahrzeugdaten-251680-mer0004bsd"
   }
  ],
  "last_missing_parts": [],
- "last_run": "2026-12-15T12:57:12+00:00",
+ "last_run": "2026-12-15T13:13:14+00:00",
  "last_skipped": 0,
  "last_summary_for": "2026-12-14",
- "runs": 57,
+ "runs": 58,
  "tg_offset": 297408924
 }
