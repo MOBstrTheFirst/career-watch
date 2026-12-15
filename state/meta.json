@@ -1,5 +1,5 @@
 {
- "alerts": 59,
+ "alerts": 60,
  "commands_set": true,
  "events": [
   {
@@ -673,12 +673,28 @@
    "star": true,
    "title": "Praktikant*in Data Analytics & Engineering Fahrzeugdaten Mercedes-Benz Plant Sindelfingen, Sindelfingen Start from: 26.01.2027",
    "url": "https://jobs.mercedes-benz.com/enUS/praktikantin-data-analytics-and-engineering-fahrzeugdaten-251680-mer0004bsd"
+  },
+  {
+   "at": "2026-12-15T13:25:24+00:00",
+   "kind": "new",
+   "site": "ZF Friedrichshafen – Germany (newest first)",
+   "star": false,
+   "title": "Teamleiter Produktion (m/w/d)",
+   "url": "https://jobs.zf.com/job/Diepholz-Teamleiter-Produktion-%28mwd%29-NI/1466350933"
+  },
+  {
+   "at": "2026-12-15T13:25:24+00:00",
+   "kind": "new",
+   "site": "ZF Friedrichshafen – Germany (newest first)",
+   "star": false,
+   "title": "Teamleiter Produktion (m/w/d)",
+   "url": "https://jobs.zf.com/job/Diepholz-Teamleiter-Produktion-%28mwd%29-NI/1466351033"
   }
  ],
  "last_missing_parts": [],
- "last_run": "2026-12-15T13:13:14+00:00",
+ "last_run": "2026-12-15T13:26:51+00:00",
  "last_skipped": 0,
  "last_summary_for": "2026-12-14",
- "runs": 58,
+ "runs": 59,
  "tg_offset": 297408924
 }
