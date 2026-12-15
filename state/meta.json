@@ -1,5 +1,5 @@
 {
- "alerts": 10,
+ "alerts": 11,
  "commands_set": true,
  "events": [
   {
@@ -65,12 +65,20 @@
    "star": false,
    "title": "Job Team Lead Airframes, Aerodynamics, Propulsion & Integration (m/w/d) Rheinmetall Technical Publications GmbH | Penzberg",
    "url": "https://www.rheinmetall.com/de/job/team_lead_airframes__aerodynamics__propulsion___integration__m_w_d_/1248356"
+  },
+  {
+   "at": "2026-12-15T07:39:28+00:00",
+   "kind": "possible",
+   "site": "Mercedes-Benz – Stuttgart area",
+   "star": true,
+   "title": "Internship (233)",
+   "url": "https://jobs.mercedes-benz.com/enUS?enUS=&PositionLocation.Distance=%2250%22&PositionLocation=%221107850%22"
   }
  ],
  "last_missing_parts": [],
- "last_run": "2026-12-15T07:26:26+00:00",
+ "last_run": "2026-12-15T07:43:00+00:00",
  "last_skipped": 0,
  "last_summary_for": "2026-12-14",
- "runs": 35,
+ "runs": 36,
  "tg_offset": 297408924
 }
