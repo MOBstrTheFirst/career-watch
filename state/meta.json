@@ -1,5 +1,5 @@
 {
- "alerts": 92,
+ "alerts": 93,
  "commands_set": true,
  "events": [
   {
@@ -1025,12 +1025,20 @@
    "star": false,
    "title": "Sr Manager or Principal Engineer for Firmware Development - 19315",
    "url": "https://careers.synopsys.com/location/bavaria-jobs/44408/2921044-2951839/3"
+  },
+  {
+   "at": "2026-12-15T17:09:50+00:00",
+   "kind": "new",
+   "site": "Volkswagen Group – Audi",
+   "star": true,
+   "title": "Internship – Observability Engineering for Cloud-Based Data Analytics (w/m/d)",
+   "url": "https://careers.audi.com/index.html?jobId=CE6634AF2C021FE1BE94B802E4F398EA"
   }
  ],
  "last_missing_parts": [],
- "last_run": "2026-12-15T17:01:38+00:00",
+ "last_run": "2026-12-15T17:18:24+00:00",
  "last_skipped": 0,
  "last_summary_for": "2026-12-14",
- "runs": 75,
+ "runs": 76,
  "tg_offset": 297408924
 }
