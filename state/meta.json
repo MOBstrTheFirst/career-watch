@@ -1,5 +1,5 @@
 {
- "alerts": 93,
+ "alerts": 94,
  "commands_set": true,
  "events": [
   {
@@ -1033,12 +1033,20 @@
    "star": true,
    "title": "Internship – Observability Engineering for Cloud-Based Data Analytics (w/m/d)",
    "url": "https://careers.audi.com/index.html?jobId=CE6634AF2C021FE1BE94B802E4F398EA"
+  },
+  {
+   "at": "2026-12-15T17:24:49+00:00",
+   "kind": "new",
+   "site": "Bosch – Reutlingen - Kusterdingen",
+   "star": true,
+   "title": "Lead Engineer Analog ASIC Design (f/m/div.)",
+   "url": "https://jobs.bosch.com/en/job/REF293742O-lead-engineer-analog-asic-design-f-m-div"
   }
  ],
  "last_missing_parts": [],
- "last_run": "2026-12-15T17:18:24+00:00",
+ "last_run": "2026-12-15T17:29:56+00:00",
  "last_skipped": 0,
  "last_summary_for": "2026-12-14",
- "runs": 76,
+ "runs": 77,
  "tg_offset": 297408924
 }
