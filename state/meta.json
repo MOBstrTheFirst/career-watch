@@ -987,10 +987,12 @@
    "url": "https://www.rheinmetall.com/de/job/service_performance_engineer__m_f_d__space_based_isr_system/1248422"
   }
  ],
- "last_missing_parts": [],
- "last_run": "2026-12-15T16:02:00+00:00",
+ "last_missing_parts": [
+  2
+ ],
+ "last_run": "2026-12-15T16:11:54+00:00",
  "last_skipped": 0,
  "last_summary_for": "2026-12-14",
- "runs": 70,
+ "runs": 71,
  "tg_offset": 297408924
 }
