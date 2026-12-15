@@ -1,5 +1,5 @@
 {
- "alerts": 32,
+ "alerts": 34,
  "commands_set": true,
  "events": [
   {
@@ -313,12 +313,44 @@
    "star": true,
    "title": "Praktikant*in Digitalisierung Produktion Mercedes-Benz Plant Sindelfingen, Sindelfingen Start from: 01.02.2027",
    "url": "https://jobs.mercedes-benz.com/enUS/praktikantin-digitalisierung-produktion-251632-mer0004bo8"
+  },
+  {
+   "at": "2026-12-15T10:10:53+00:00",
+   "kind": "new",
+   "site": "Rohde & Schwarz",
+   "star": true,
+   "title": "(Junior) System Engineer Customer Projects COMINT-Systeme (m/w/d)",
+   "url": "https://www.rohde-schwarz.com/de/karriere/stellenangebote/junior-system-engineer-customer-projects-comint-systeme-m-w-d_251563-1734915.html"
+  },
+  {
+   "at": "2026-12-15T10:10:53+00:00",
+   "kind": "new",
+   "site": "Rohde & Schwarz",
+   "star": true,
+   "title": "Werkstudent Operations Digitalization (m/w/d)",
+   "url": "https://www.rohde-schwarz.com/de/karriere/stellenangebote/werkstudent-operations-digitalization-m-w-d_251563-1734913.html"
+  },
+  {
+   "at": "2026-12-15T10:10:53+00:00",
+   "kind": "new",
+   "site": "Rohde & Schwarz",
+   "star": false,
+   "title": "Configuration Manager (m/w/d) für Geräte und Systeme",
+   "url": "https://www.rohde-schwarz.com/de/karriere/stellenangebote/configuration-manager-m-w-d-fuer-geraete-und-systeme_251563-1734912.html"
+  },
+  {
+   "at": "2026-12-15T10:10:59+00:00",
+   "kind": "new",
+   "site": "Aumovio (ex-Continental automotive)",
+   "star": false,
+   "title": "EMEA Customs Manager - Import, Export, Special Procedures (m/f/d) Job ID: REF81727W",
+   "url": "https://jobs.aumovio.com/en/detail-page/job-detail/REF81727W-p-c0cac80f20123d6903cbcaecb92c0e48/emea-customs-manager-import-export-special-procedures-m-f-d-?tx_conjobs_filter%5Bfilter%5D%5Blocation%5D=%7B%22title%22%3A%22Germany%22%2C%22type%22%3A%22country%22%2C%22countryCode%22%3A%22de%22%7D&tx_conjobs_filter%5BitemsPerPage%5D=100"
   }
  ],
  "last_missing_parts": [],
- "last_run": "2026-12-15T09:57:33+00:00",
+ "last_run": "2026-12-15T10:11:14+00:00",
  "last_skipped": 0,
  "last_summary_for": "2026-12-14",
- "runs": 45,
+ "runs": 46,
  "tg_offset": 297408924
 }
