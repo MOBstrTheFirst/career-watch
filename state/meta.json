@@ -1,5 +1,5 @@
 {
- "alerts": 12,
+ "alerts": 15,
  "commands_set": true,
  "events": [
   {
@@ -81,12 +81,60 @@
    "star": false,
    "title": "Senior Engineer Software (f/m/div) München HRC1922569 Onsite",
    "url": "https://jobs.infineon.com/careers/job/563808972532131?domain=infineon.com"
+  },
+  {
+   "at": "2026-12-15T08:14:42+00:00",
+   "kind": "new",
+   "site": "Rohde & Schwarz",
+   "star": true,
+   "title": "Ingenieur Antennenmesstechnik / HF-Messtechnik (m/w/d) 1",
+   "url": "https://www.rohde-schwarz.com/de/karriere/stellenangebote/ingenieur-antennenmesstechnik-hf-messtechnik-m-w-d-1_251563-1734658.html"
+  },
+  {
+   "at": "2026-12-15T08:09:10+00:00",
+   "kind": "new",
+   "site": "Mercedes-Benz – Stuttgart area",
+   "star": true,
+   "title": "Praktikant*in Software Base Layer & Digital Content Sindelfingen, Tübinger Allee, Tor 80, Geb. 551/0 Start from: 01.03.2027",
+   "url": "https://jobs.mercedes-benz.com/enUS/praktikantin-software-base-layer-and-digital-content-251556-mer0004b5l"
+  },
+  {
+   "at": "2026-12-15T08:10:03+00:00",
+   "kind": "possible",
+   "site": "Synopsys – Bavaria",
+   "star": false,
+   "title": "HBM Design/Verification Engineer, Sr Staff",
+   "url": "https://careers.synopsys.com/location/bavaria-jobs/44408/2921044-2951839/3"
+  },
+  {
+   "at": "2026-12-15T08:10:03+00:00",
+   "kind": "possible",
+   "site": "Synopsys – Bavaria",
+   "star": false,
+   "title": "Principal Engineer - Subsystem Interoperability & AI-Driven Verification",
+   "url": "https://careers.synopsys.com/location/bavaria-jobs/44408/2921044-2951839/3"
+  },
+  {
+   "at": "2026-12-15T08:10:03+00:00",
+   "kind": "possible",
+   "site": "Synopsys – Bavaria",
+   "star": false,
+   "title": "Project Engineering Management, Sr Staff Engineer",
+   "url": "https://careers.synopsys.com/location/bavaria-jobs/44408/2921044-2951839/3"
+  },
+  {
+   "at": "2026-12-15T08:10:03+00:00",
+   "kind": "possible",
+   "site": "Synopsys – Bavaria",
+   "star": false,
+   "title": "Digital Verification - Senior Engineer",
+   "url": "https://careers.synopsys.com/location/bavaria-jobs/44408/2921044-2951839/3"
   }
  ],
  "last_missing_parts": [],
- "last_run": "2026-12-15T07:57:48+00:00",
+ "last_run": "2026-12-15T08:15:08+00:00",
  "last_skipped": 0,
  "last_summary_for": "2026-12-14",
- "runs": 37,
+ "runs": 38,
  "tg_offset": 297408924
 }
