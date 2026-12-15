@@ -1,5 +1,5 @@
 {
- "alerts": 50,
+ "alerts": 52,
  "commands_set": true,
  "events": [
   {
@@ -585,12 +585,28 @@
    "star": true,
    "title": "Field Applications Engineering Intern m/f/d Locations Garching b. Muenchen, Bayern, Germany Posting Date 12/15/2026",
    "url": "https://careers.ti.com/en/sites/CX/job/25014077?location=Germany&mode=location&sortBy=POSTING_DATES_DESC"
+  },
+  {
+   "at": "2026-12-15T12:11:52+00:00",
+   "kind": "new",
+   "site": "Rohde & Schwarz",
+   "star": true,
+   "title": "Werkstudent Personalbetreuung (m/w/d)",
+   "url": "https://www.rohde-schwarz.com/de/karriere/stellenangebote/werkstudent-personalbetreuung-m-w-d_251563-1735232.html"
+  },
+  {
+   "at": "2026-12-15T12:11:52+00:00",
+   "kind": "possible",
+   "site": "MTU Aero Engines",
+   "star": false,
+   "title": "Test Operator Industriegasturbine (all genders)",
+   "url": "https://www.mtu.de/careers/online-job-market/s/all/all/all/all/"
   }
  ],
  "last_missing_parts": [],
- "last_run": "2026-12-15T11:56:23+00:00",
+ "last_run": "2026-12-15T12:12:43+00:00",
  "last_skipped": 0,
  "last_summary_for": "2026-12-14",
- "runs": 53,
+ "runs": 54,
  "tg_offset": 297408924
 }
