@@ -1,5 +1,5 @@
 {
- "alerts": 88,
+ "alerts": 91,
  "commands_set": true,
  "events": [
   {
@@ -1001,12 +1001,36 @@
    "star": false,
    "title": "Technical Staff Engineer -Applications",
    "url": "https://wd5.myworkdaysite.com/de-DE/recruiting/microchiphr/External/job/Germany---Heilbronn-MCHP/Technical-Staff-Engineer--Applications_R5345-26?locations=df8f2155125a013c9ccd35851001a729&locations=cbdaac00f38f01cf6bcc01b18535ba37&locations=cbdaac00f38f0153faa86cb185350a38&locations=cbdaac00f38f0179aafd07b18535bf37&locations=cbdaac00f38f0150518656b18535fb37&locations=be502edcef7701b90abc7ead966ecf1d"
+  },
+  {
+   "at": "2026-12-15T16:40:49+00:00",
+   "kind": "new",
+   "site": "Siemens Energy",
+   "star": false,
+   "title": "Inbetriebsetzungsingenieur (w/m/d) für HGÜ – DC Protection (DCP)",
+   "url": "https://jobs.omterra.com/en_US/jobs/FolderDetail/Inbetriebsetzungsingenieur-w-m-d-f-r-HG-DC-Protection-DCP/308867"
+  },
+  {
+   "at": "2026-12-15T16:40:06+00:00",
+   "kind": "possible",
+   "site": "Synopsys – Bavaria",
+   "star": true,
+   "title": "Analog Design, Staff Engineer",
+   "url": "https://careers.synopsys.com/location/bavaria-jobs/44408/2921044-2951839/3"
+  },
+  {
+   "at": "2026-12-15T16:40:06+00:00",
+   "kind": "possible",
+   "site": "Synopsys – Bavaria",
+   "star": false,
+   "title": "Sr Manager or Principal Engineer for Firmware Development - 19315",
+   "url": "https://careers.synopsys.com/location/bavaria-jobs/44408/2921044-2951839/3"
   }
  ],
  "last_missing_parts": [],
- "last_run": "2026-12-15T16:29:36+00:00",
+ "last_run": "2026-12-15T16:41:12+00:00",
  "last_skipped": 0,
  "last_summary_for": "2026-12-14",
- "runs": 72,
+ "runs": 73,
  "tg_offset": 297408924
 }
