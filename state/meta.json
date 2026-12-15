@@ -1,5 +1,5 @@
 {
- "alerts": 1,
+ "alerts": 2,
  "commands_set": true,
  "events": [
   {
@@ -9,12 +9,20 @@
    "star": true,
    "title": "Werkstudent Entwicklung elektromechanischer Bremssysteme (m/w/d)",
    "url": "https://careers.knorr-bremse.com/job/M%C3%BCnchen-Werkstudent-Entwicklung-elektromechanischer-Bremssysteme-%28mwd%29-80809/1466536233"
+  },
+  {
+   "at": "2026-12-15T23:25:17+00:00",
+   "kind": "new",
+   "site": "Hensoldt",
+   "star": true,
+   "title": "Werkstudent Production Quality (w/m/d)",
+   "url": "https://jobs.hensoldt.net/job/Ulm-Werkstudent-Production-Quality-%28wmd%29-89077/1380121955"
   }
  ],
  "last_missing_parts": [],
- "last_run": "2026-12-15T23:11:06+00:00",
+ "last_run": "2026-12-15T23:26:39+00:00",
  "last_skipped": 0,
  "last_summary_for": "2026-12-15",
- "runs": 1,
+ "runs": 2,
  "tg_offset": 297408924
 }
