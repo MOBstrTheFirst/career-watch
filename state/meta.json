@@ -1,5 +1,5 @@
 {
- "alerts": 65,
+ "alerts": 66,
  "commands_set": true,
  "events": [
   {
@@ -641,12 +641,20 @@
    "star": true,
    "title": "Praktikum - Strategieinformationsmanagement (m/w/d)",
    "url": "https://careers.audi.com/index.html?jobId=CE6634AF2C021FE1BEA96F958EFAD8EB"
+  },
+  {
+   "at": "2026-12-16T12:55:32+00:00",
+   "kind": "new",
+   "site": "Diehl – region sites",
+   "star": false,
+   "title": "Diehl Defence Network-Security Administrator (m/w/d) 16.12.2026 Informationstechnologie Röthenbach a.d. Pegnitz, Überlingen am Bodensee",
+   "url": "https://new.diehl.com/career/de/jobs-bewerbung/stellenboerse/vacancies/network-security-administrator-m-w-d"
   }
  ],
  "last_missing_parts": [],
- "last_run": "2026-12-16T12:41:12+00:00",
+ "last_run": "2026-12-16T13:00:23+00:00",
  "last_skipped": 0,
  "last_summary_for": "2026-12-15",
- "runs": 57,
+ "runs": 58,
  "tg_offset": 297408924
 }
