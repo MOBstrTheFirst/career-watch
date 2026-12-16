@@ -1,5 +1,5 @@
 {
- "alerts": 42,
+ "alerts": 46,
  "commands_set": true,
  "events": [
   {
@@ -385,12 +385,68 @@
    "star": true,
    "title": "Internship (248)",
    "url": "https://jobs.mercedes-benz.com/enUS?enUS=&PositionLocation.Distance=%2250%22&PositionLocation=%221107850%22"
+  },
+  {
+   "at": "2026-12-16T10:40:22+00:00",
+   "kind": "new",
+   "site": "BMW Group",
+   "star": true,
+   "title": "Praktikant Absatzmanagement und Volumenplanung BMW und MINI (w/m/x)",
+   "url": "https://www.bmwgroup.jobs/de/de/jobfinder/job-description.202933.html"
+  },
+  {
+   "at": "2026-12-16T10:40:22+00:00",
+   "kind": "new",
+   "site": "BMW Group",
+   "star": true,
+   "title": "Praktikant Künstliche Intelligenz und Future of Work (w/m/x)",
+   "url": "https://www.bmwgroup.jobs/de/de/jobfinder/job-description.202628.html"
+  },
+  {
+   "at": "2026-12-16T10:40:12+00:00",
+   "kind": "new",
+   "site": "Fraunhofer (central portal) – Stuttgart",
+   "star": true,
+   "title": "Masterarbeit (m/w/d) - Elektrische und thermische Kontaktierungsstrukturen in Batteriezellen",
+   "url": "https://jobs.fraunhofer.de/job/Stuttgart-Masterarbeit-%28mwd%29-Elektrische-und-thermische-Kontaktierungsstrukturen-in-Batteriezellen-70569/1466722533"
+  },
+  {
+   "at": "2026-12-16T10:40:12+00:00",
+   "kind": "possible",
+   "site": "Infineon Technologies – Munich/Neubiberg (+Augsburg, 80 km radius)",
+   "star": true,
+   "title": "1. Working Student Data Analysis and Visualization",
+   "url": "https://jobs.infineon.com/careers?domain=infineon.com&location=Neubiberg%2C%20Germany&sort_by=timestamp"
+  },
+  {
+   "at": "2026-12-16T10:40:12+00:00",
+   "kind": "possible",
+   "site": "Infineon Technologies – Munich/Neubiberg (+Augsburg, 80 km radius)",
+   "star": true,
+   "title": "2. Internship",
+   "url": "https://jobs.infineon.com/careers?domain=infineon.com&location=Neubiberg%2C%20Germany&sort_by=timestamp"
+  },
+  {
+   "at": "2026-12-16T10:40:12+00:00",
+   "kind": "possible",
+   "site": "Siemens Healthineers – Bavaria",
+   "star": false,
+   "title": "Prüfer/Montierer für Linearbeschleuniger (w/m/d)",
+   "url": "https://careers.siemens-healthineers.com/global/en/search-results?qstate=Bavaria"
+  },
+  {
+   "at": "2026-12-16T10:40:12+00:00",
+   "kind": "possible",
+   "site": "Siemens Healthineers – Bavaria",
+   "star": false,
+   "title": "Save Prüfer/Montierer für Linearbeschleuniger (w/m/d)",
+   "url": "https://careers.siemens-healthineers.com/global/en/search-results?qstate=Bavaria"
   }
  ],
  "last_missing_parts": [],
- "last_run": "2026-12-16T10:26:43+00:00",
+ "last_run": "2026-12-16T10:42:15+00:00",
  "last_skipped": 0,
  "last_summary_for": "2026-12-15",
- "runs": 48,
+ "runs": 49,
  "tg_offset": 297408924
 }
