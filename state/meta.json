@@ -1,5 +1,5 @@
 {
- "alerts": 84,
+ "alerts": 85,
  "commands_set": true,
  "events": [
   {
@@ -817,12 +817,20 @@
    "star": true,
    "title": "Working Student - Software Testing Engineering (f/m/div) München HRC1933711 Onsite",
    "url": "https://jobs.infineon.com/careers/job/563808972548553?domain=infineon.com"
+  },
+  {
+   "at": "2026-12-16T15:29:41+00:00",
+   "kind": "new",
+   "site": "Siemens Energy",
+   "star": false,
+   "title": "Head of System Innovation (f/m/d)",
+   "url": "https://jobs.omterra.com/en_US/jobs/FolderDetail/Head-of-System-Innovation-f-m-d/308780"
   }
  ],
  "last_missing_parts": [],
- "last_run": "2026-12-16T15:14:34+00:00",
+ "last_run": "2026-12-16T15:30:05+00:00",
  "last_skipped": 0,
  "last_summary_for": "2026-12-15",
- "runs": 67,
+ "runs": 68,
  "tg_offset": 297408924
 }
