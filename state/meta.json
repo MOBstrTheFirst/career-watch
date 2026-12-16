@@ -1,5 +1,5 @@
 {
- "alerts": 31,
+ "alerts": 33,
  "commands_set": true,
  "events": [
   {
@@ -281,12 +281,28 @@
    "star": true,
    "title": "Software Engineering Softwareentwicklung im Bereich z/OS Workload Management (m/w/x) Entry Level Ehningen, DE",
    "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=148546"
+  },
+  {
+   "at": "2026-12-16T09:10:43+00:00",
+   "kind": "new",
+   "site": "Diehl – region sites",
+   "star": true,
+   "title": "Diehl Defence Werkstudent (m/w/d) Fachbereich Qualitäts- und Geschäftsprozessmanagement 16.12.2026 Qualitätsmanagement Heilbronn",
+   "url": "https://new.diehl.com/career/de/jobs-bewerbung/stellenboerse/vacancies/werkstudent-m-w-d-fachbereich-qualitaets-und-geschaeftsprozessmanagement"
+  },
+  {
+   "at": "2026-12-16T09:10:43+00:00",
+   "kind": "new",
+   "site": "Aumovio (ex-Continental automotive)",
+   "star": true,
+   "title": "Internship - Digital Business Transformation (AI & Analytics) Job ID: REF83044W",
+   "url": "https://jobs.aumovio.com/en/detail-page/job-detail/REF83044W-p-60458dfff6da809f15eec3bea278f46f/internship-digital-business-transformation-ai-analytics-?tx_conjobs_filter%5Bfilter%5D%5Blocation%5D=%7B%22title%22%3A%22Germany%22%2C%22type%22%3A%22country%22%2C%22countryCode%22%3A%22de%22%7D&tx_conjobs_filter%5BitemsPerPage%5D=100"
   }
  ],
  "last_missing_parts": [],
- "last_run": "2026-12-16T08:58:13+00:00",
+ "last_run": "2026-12-16T09:13:51+00:00",
  "last_skipped": 0,
  "last_summary_for": "2026-12-15",
- "runs": 41,
+ "runs": 42,
  "tg_offset": 297408924
 }
