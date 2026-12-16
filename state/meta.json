@@ -1,5 +1,5 @@
 {
- "alerts": 12,
+ "alerts": 13,
  "commands_set": true,
  "events": [
   {
@@ -121,12 +121,20 @@
    "star": true,
    "title": "Werkstudent - AI Applications for Engineering Project Management (w/m/div)",
    "url": "https://jobs.infineon.com/careers?domain=infineon.com&location=Regensburg%2C%20Germany&sort_by=timestamp"
+  },
+  {
+   "at": "2026-12-16T07:25:26+00:00",
+   "kind": "new",
+   "site": "Mercedes-Benz – Stuttgart area",
+   "star": false,
+   "title": "Student*in für Bachelorarbeit im Bereich globale Fahrzeugentwicklung Mercedes-Benz Plant Sindelfingen, Sindelfingen Start from: 01.02.2027",
+   "url": "https://jobs.mercedes-benz.com/enUS/studentin-fur-bachelorarbeit-im-bereich-globale-fahrzeugentwicklung-251836-mer0004bq3"
   }
  ],
  "last_missing_parts": [],
- "last_run": "2026-12-16T07:12:49+00:00",
+ "last_run": "2026-12-16T07:26:56+00:00",
  "last_skipped": 0,
  "last_summary_for": "2026-12-15",
- "runs": 33,
+ "runs": 34,
  "tg_offset": 297408924
 }
