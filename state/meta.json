@@ -1,5 +1,5 @@
 {
- "alerts": 41,
+ "alerts": 42,
  "commands_set": true,
  "events": [
   {
@@ -377,12 +377,20 @@
    "star": false,
    "title": "Service Engineer (f/m/d) Operational Support for Gas Turbine Combustion",
    "url": "https://jobs.omterra.com/en_US/jobs/FolderDetail/Service-Engineer-f-m-d-Operational-Support-for-Gas-Turbine-Combustion/308833"
+  },
+  {
+   "at": "2026-12-16T10:24:51+00:00",
+   "kind": "possible",
+   "site": "Mercedes-Benz – Stuttgart area",
+   "star": true,
+   "title": "Internship (248)",
+   "url": "https://jobs.mercedes-benz.com/enUS?enUS=&PositionLocation.Distance=%2250%22&PositionLocation=%221107850%22"
   }
  ],
  "last_missing_parts": [],
- "last_run": "2026-12-16T10:11:42+00:00",
+ "last_run": "2026-12-16T10:26:43+00:00",
  "last_skipped": 0,
  "last_summary_for": "2026-12-15",
- "runs": 47,
+ "runs": 48,
  "tg_offset": 297408924
 }
