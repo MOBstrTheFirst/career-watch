@@ -1,5 +1,5 @@
 {
- "alerts": 57,
+ "alerts": 60,
  "commands_set": true,
  "events": [
   {
@@ -545,12 +545,52 @@
    "star": true,
    "title": "Praktikum – Agentic Workflows in der Softwareentwicklung Fahrsystem (w/m/d)",
    "url": "https://careers.audi.com/index.html?jobId=CE6634AF2C021FE1BEA8A2C4509598EB"
+  },
+  {
+   "at": "2026-12-16T12:29:05+00:00",
+   "kind": "new",
+   "site": "Rohde & Schwarz",
+   "star": false,
+   "title": "Spezialist Obsoleszenzmanagement (m/w/d)",
+   "url": "https://www.rohde-schwarz.com/de/karriere/stellenangebote/technischer-koordinator-bauteilmanagement-und-obsoleszenz-m-w-d_251563-1631680.html"
+  },
+  {
+   "at": "2026-12-16T12:24:11+00:00",
+   "kind": "new",
+   "site": "Volkswagen Group – CARIAD",
+   "star": true,
+   "title": "Internship - Advanced Clustering of Road Condition Data (f/m/d)",
+   "url": "https://jobs.volkswagen-group.com/cariad/job/Ingolstadt-Internship-Advanced-Clustering-of-Road-Condition-Data-%28fmd%29-85053/1466786633"
+  },
+  {
+   "at": "2026-12-16T12:27:29+00:00",
+   "kind": "possible",
+   "site": "Synopsys – Bavaria",
+   "star": false,
+   "title": "Senior Staff SIEM Infrastructure Engineer",
+   "url": "https://careers.synopsys.com/location/bavaria-jobs/44408/2921044-2951839/3"
+  },
+  {
+   "at": "2026-12-16T12:27:29+00:00",
+   "kind": "possible",
+   "site": "Synopsys – Bavaria",
+   "star": false,
+   "title": "Senior Engineer - DFT",
+   "url": "https://careers.synopsys.com/location/bavaria-jobs/44408/2921044-2951839/3"
+  },
+  {
+   "at": "2026-12-16T12:27:29+00:00",
+   "kind": "possible",
+   "site": "Synopsys – Bavaria",
+   "star": false,
+   "title": "R&D Engineering, Distinguished Architect",
+   "url": "https://careers.synopsys.com/location/bavaria-jobs/44408/2921044-2951839/3"
   }
  ],
  "last_missing_parts": [],
- "last_run": "2026-12-16T12:12:43+00:00",
+ "last_run": "2026-12-16T12:29:23+00:00",
  "last_skipped": 0,
  "last_summary_for": "2026-12-15",
- "runs": 55,
+ "runs": 56,
  "tg_offset": 297408924
 }
