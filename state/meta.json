@@ -1,5 +1,5 @@
 {
- "alerts": 13,
+ "alerts": 18,
  "commands_set": true,
  "events": [
   {
@@ -129,12 +129,60 @@
    "star": false,
    "title": "Student*in für Bachelorarbeit im Bereich globale Fahrzeugentwicklung Mercedes-Benz Plant Sindelfingen, Sindelfingen Start from: 01.02.2027",
    "url": "https://jobs.mercedes-benz.com/enUS/studentin-fur-bachelorarbeit-im-bereich-globale-fahrzeugentwicklung-251836-mer0004bq3"
+  },
+  {
+   "at": "2026-12-16T07:41:54+00:00",
+   "kind": "new",
+   "site": "Siemens Energy",
+   "star": true,
+   "title": "Pflichtpraktikant (w/m/d) Forschung und Entwicklung im Bereich Hochspannungstechnik / Messtechnik",
+   "url": "https://jobs.omterra.com/en_US/jobs/FolderDetail/Pflichtpraktikant-w-m-d-Forschung-und-Entwicklung-im-Bereich-Hochspannungstechnik-Messtechnik/309529"
+  },
+  {
+   "at": "2026-12-16T07:41:54+00:00",
+   "kind": "new",
+   "site": "Siemens Energy",
+   "star": false,
+   "title": "Head of Stack Development Electrolyzer (f/m/d)",
+   "url": "https://jobs.omterra.com/en_US/jobs/FolderDetail/Head-of-Stack-Development-Electrolyzer-f-m-d/309324"
+  },
+  {
+   "at": "2026-12-16T07:39:31+00:00",
+   "kind": "new",
+   "site": "Mercedes-Benz – Stuttgart area",
+   "star": true,
+   "title": "Praktikant*in Foto-, Video- & Social-Media-Produktionen (Pflicht-Praktikum) Mercedes-Benz AG, Stuttgart Start from: 29.03.2027",
+   "url": "https://jobs.mercedes-benz.com/enUS/praktikantin-foto-video-and-social-media-produktionen-pflicht-praktikum-251837-mer0004bxs"
+  },
+  {
+   "at": "2026-12-16T07:40:54+00:00",
+   "kind": "new",
+   "site": "Fraunhofer (central portal) – Sulzbach-Rosenberg",
+   "star": true,
+   "title": "Abschlussarbeit (M): BTEX-Gewinnung aus Schredderleichtfraktionen durch Pyrolyse und Katalyse",
+   "url": "https://jobs.fraunhofer.de/job/Sulzbach-Rosenberg-Abschlussarbeit-%28M%29-BTEX-Gewinnung-aus-Schredderleichtfraktionen-durch-Pyrolyse-und-Katalyse-92237/1466612433"
+  },
+  {
+   "at": "2026-12-16T07:40:54+00:00",
+   "kind": "new",
+   "site": "Fraunhofer (central portal) – Sulzbach-Rosenberg",
+   "star": true,
+   "title": "Thesis (M): BTEX Extraction from Light Fractions of Shredded Waste via Pyrolysis and Catalysis",
+   "url": "https://jobs.fraunhofer.de/job/Sulzbach-Rosenberg-Thesis-%28M%29-BTEX-Extraction-from-Light-Fractions-of-Shredded-Waste-via-Pyrolysis-and-Catalysis-92237/1466612533"
+  },
+  {
+   "at": "2026-12-16T07:40:54+00:00",
+   "kind": "new",
+   "site": "Fraunhofer (central portal) – Karlsruhe",
+   "star": true,
+   "title": "Abschlussarbeit: Charakterisierung von 3D-gedruckten Elektroden für die Elektrosynthese",
+   "url": "https://jobs.fraunhofer.de/job/Karlsruhe-Abschlussarbeit-Charakterisierung-von-3D-gedruckten-Elektroden-f%C3%BCr-die-Elektrosynthese-76131/1466612833"
   }
  ],
  "last_missing_parts": [],
- "last_run": "2026-12-16T07:26:56+00:00",
+ "last_run": "2026-12-16T07:42:17+00:00",
  "last_skipped": 0,
  "last_summary_for": "2026-12-15",
- "runs": 34,
+ "runs": 35,
  "tg_offset": 297408924
 }
