@@ -1,5 +1,5 @@
 {
- "alerts": 96,
+ "alerts": 98,
  "commands_set": true,
  "events": [
   {
@@ -1033,12 +1033,28 @@
    "star": false,
    "title": "Configuration and Change Manager (f/m/d) (Nuclear New Build)",
    "url": "https://jobs.omterra.com/en_US/jobs/FolderDetail/Configuration-and-Change-Manager-f-m-d-Nuclear-New-Build/309091"
+  },
+  {
+   "at": "2026-12-16T17:25:02+00:00",
+   "kind": "possible",
+   "site": "Bosch – Reutlingen - Kusterdingen",
+   "star": false,
+   "title": "Architekt für SiC Leistungshalbleiterkomponenten (w/m/div.)",
+   "url": "https://jobs.bosch.com/en/?country=de&location=Reutlingen%20-%20Kusterdingen"
+  },
+  {
+   "at": "2026-12-16T17:25:25+00:00",
+   "kind": "new",
+   "site": "Bosch – Elchingen bei Ulm",
+   "star": true,
+   "title": "Graduate Specialist Program (Trainee) - Research & Development mit Schwerpunkt Entwicklung mobiler Arbeitsmaschinen",
+   "url": "https://jobs.bosch.com/en/job/REF303512P-graduate-specialist-program-trainee-research-development-mit-schwerpunkt-entwicklung-mobiler-arbeitsmaschinen"
   }
  ],
  "last_missing_parts": [],
- "last_run": "2026-12-16T17:14:17+00:00",
+ "last_run": "2026-12-16T17:27:09+00:00",
  "last_skipped": 0,
  "last_summary_for": "2026-12-15",
- "runs": 75,
+ "runs": 76,
  "tg_offset": 297408924
 }
