@@ -1,5 +1,5 @@
 {
- "alerts": 5,
+ "alerts": 6,
  "commands_set": true,
  "events": [
   {
@@ -41,12 +41,52 @@
    "star": false,
    "title": "System Level Test Eng, Staff Engineer- 18758",
    "url": "https://careers.synopsys.com/location/bavaria-jobs/44408/2921044-2951839/3"
+  },
+  {
+   "at": "2026-12-16T02:41:15+00:00",
+   "kind": "new",
+   "site": "Rohde & Schwarz",
+   "star": true,
+   "title": "Rohde & Schwarz Graduate Program (m/w/d)",
+   "url": "https://www.rohde-schwarz.com/de/karriere/stellenangebote/rohde-schwarz-graduate-program-m-w-d_251563-1735361.html"
+  },
+  {
+   "at": "2026-12-16T02:41:15+00:00",
+   "kind": "new",
+   "site": "Rohde & Schwarz",
+   "star": true,
+   "title": "Werkstudent Quality Management Service Operations (m/w/d)",
+   "url": "https://www.rohde-schwarz.com/de/karriere/stellenangebote/werkstudent-quality-management-service-operations-m-w-d_251563-1735352.html"
+  },
+  {
+   "at": "2026-12-16T02:41:15+00:00",
+   "kind": "new",
+   "site": "Rohde & Schwarz",
+   "star": true,
+   "title": "Werkstudent Software Development Microwave Imaging Products (m/w/d)",
+   "url": "https://www.rohde-schwarz.com/de/karriere/stellenangebote/werkstudent-software-development-microwave-imaging-products-m-w-d_251563-1735351.html"
+  },
+  {
+   "at": "2026-12-16T02:41:15+00:00",
+   "kind": "new",
+   "site": "Rohde & Schwarz",
+   "star": true,
+   "title": "Praktikant Implementation und Support für R&S Project Management Tools (m/w/d)",
+   "url": "https://www.rohde-schwarz.com/de/karriere/stellenangebote/praktikant-implementation-und-support-fuer-rs-project-management-tools-m-w-d_251563-1735350.html"
+  },
+  {
+   "at": "2026-12-16T02:41:15+00:00",
+   "kind": "new",
+   "site": "Rohde & Schwarz",
+   "star": true,
+   "title": "Senior Fertigungstechnologe (m/w/d) für den Bereich Produktionstechnologie Leiterplatte",
+   "url": "https://www.rohde-schwarz.com/de/karriere/stellenangebote/senior-fertigungstechnologe-m-w-d-fuer-den-bereich-produktionstechnologie-leiterplatte_251563-1735296.html"
   }
  ],
  "last_missing_parts": [],
- "last_run": "2026-12-16T02:27:04+00:00",
+ "last_run": "2026-12-16T02:41:37+00:00",
  "last_skipped": 0,
  "last_summary_for": "2026-12-15",
- "runs": 14,
+ "runs": 15,
  "tg_offset": 297408924
 }
