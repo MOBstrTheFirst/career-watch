@@ -1,5 +1,5 @@
 {
- "alerts": 39,
+ "alerts": 41,
  "commands_set": true,
  "events": [
   {
@@ -361,12 +361,28 @@
    "star": true,
    "title": "Masterarbeit (m/w/d) - Modellierung und experimentelle Untersuchung von Elektrodenfaltprozessen",
    "url": "https://jobs.fraunhofer.de/job/Stuttgart-Masterarbeit-%28mwd%29-Modellierung-und-experimentelle-Untersuchung-von-Elektrodenfaltprozessen-70569/1466692433"
+  },
+  {
+   "at": "2026-12-16T10:11:21+00:00",
+   "kind": "new",
+   "site": "Volkswagen Group – MAN Truck & Bus",
+   "star": true,
+   "title": "Werkstudent Versorgungstechnik & Prüfstands-Infrastruktur (m/w/d) Werkstudium Forschung und Entwicklung Nürnberg TRATON R&D Germany GmbH",
+   "url": "https://jobs.man.eu/job/Werkstudent-Versorgungstechnik-&amp;-Pr%C3%BCfstands-Infrastruktur-%28mwd%29/6662-de_DE"
+  },
+  {
+   "at": "2026-12-16T10:11:21+00:00",
+   "kind": "new",
+   "site": "Siemens Energy",
+   "star": false,
+   "title": "Service Engineer (f/m/d) Operational Support for Gas Turbine Combustion",
+   "url": "https://jobs.omterra.com/en_US/jobs/FolderDetail/Service-Engineer-f-m-d-Operational-Support-for-Gas-Turbine-Combustion/308833"
   }
  ],
  "last_missing_parts": [],
- "last_run": "2026-12-16T09:57:38+00:00",
+ "last_run": "2026-12-16T10:11:42+00:00",
  "last_skipped": 0,
  "last_summary_for": "2026-12-15",
- "runs": 46,
+ "runs": 47,
  "tg_offset": 297408924
 }
