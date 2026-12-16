@@ -1,5 +1,5 @@
 {
- "alerts": 60,
+ "alerts": 65,
  "commands_set": true,
  "events": [
   {
@@ -585,12 +585,68 @@
    "star": false,
    "title": "R&D Engineering, Distinguished Architect",
    "url": "https://careers.synopsys.com/location/bavaria-jobs/44408/2921044-2951839/3"
+  },
+  {
+   "at": "2026-12-16T12:40:57+00:00",
+   "kind": "new",
+   "site": "Siemens Energy",
+   "star": false,
+   "title": "Nuclear Safety Lead (f/m/d) in Project",
+   "url": "https://jobs.omterra.com/en_US/jobs/FolderDetail/Nuclear-Safety-Lead-f-m-d-in-Project/309094"
+  },
+  {
+   "at": "2026-12-16T12:40:06+00:00",
+   "kind": "new",
+   "site": "BMW Group",
+   "star": true,
+   "title": "Praktikum im Bereich Risikomanagement",
+   "url": "https://www.bmwgroup.jobs/de/de/jobfinder/job-description.203344.html"
+  },
+  {
+   "at": "2026-12-16T12:40:06+00:00",
+   "kind": "new",
+   "site": "BMW Group",
+   "star": true,
+   "title": "Intern Embodied AI and Robot Learning (f/m/x)",
+   "url": "https://www.bmwgroup.jobs/de/de/jobfinder/job-description.201673.html"
+  },
+  {
+   "at": "2026-12-16T12:40:06+00:00",
+   "kind": "new",
+   "site": "BMW Group",
+   "star": true,
+   "title": "Praktikant Internationale Mitarbeitereinsätze, Global Assignments und Provider Management (w/m/x)",
+   "url": "https://www.bmwgroup.jobs/de/de/jobfinder/job-description.200787.html"
+  },
+  {
+   "at": "2026-12-16T12:40:06+00:00",
+   "kind": "new",
+   "site": "BMW Group",
+   "star": true,
+   "title": "Praktikant Bremsenentwicklung und Fahrzeugerprobung (w/m/x)",
+   "url": "https://www.bmwgroup.jobs/de/de/jobfinder/job-description.199951.html"
+  },
+  {
+   "at": "2026-12-16T12:40:42+00:00",
+   "kind": "new",
+   "site": "Siemens AG – Germany",
+   "star": false,
+   "title": "Automatisierungsingenieur / System-Ingenieur (w/m/d) Fahrzeugsteuerung für Hochgeschwindigkeitszüge Erlangen , Bayern , Germany • Job ID: 530300 • Eng",
+   "url": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/530300"
+  },
+  {
+   "at": "2026-12-16T12:40:42+00:00",
+   "kind": "new",
+   "site": "Volkswagen Group – Audi",
+   "star": true,
+   "title": "Praktikum - Strategieinformationsmanagement (m/w/d)",
+   "url": "https://careers.audi.com/index.html?jobId=CE6634AF2C021FE1BEA96F958EFAD8EB"
   }
  ],
  "last_missing_parts": [],
- "last_run": "2026-12-16T12:29:23+00:00",
+ "last_run": "2026-12-16T12:41:12+00:00",
  "last_skipped": 0,
  "last_summary_for": "2026-12-15",
- "runs": 56,
+ "runs": 57,
  "tg_offset": 297408924
 }
