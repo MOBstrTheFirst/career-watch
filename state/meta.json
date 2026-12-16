@@ -1,5 +1,5 @@
 {
- "alerts": 80,
+ "alerts": 82,
  "commands_set": true,
  "events": [
   {
@@ -785,12 +785,28 @@
    "star": false,
    "title": "Creative & Quality Lead – Home Comfort EMEA (w/m/div.)",
    "url": "https://jobs.bosch.com/en/job/REF302308V-creative-quality-lead-home-comfort-emea-w-m-div"
+  },
+  {
+   "at": "2026-12-16T14:40:35+00:00",
+   "kind": "new",
+   "site": "BMW Group",
+   "star": true,
+   "title": "Praktikant Generative AI und Algorithmenentwicklung für Fahrzeugfunktionen (w/m/x)",
+   "url": "https://www.bmwgroup.jobs/de/de/jobfinder/job-description.203177.html"
+  },
+  {
+   "at": "2026-12-16T14:40:50+00:00",
+   "kind": "text",
+   "site": "Thales – Ulm",
+   "star": false,
+   "title": "21 new text line(s), e.g. 524",
+   "url": "https://careers.thalesgroup.com/global/en/search-results?qcity=Ulm"
   }
  ],
  "last_missing_parts": [],
- "last_run": "2026-12-16T14:30:03+00:00",
+ "last_run": "2026-12-16T14:45:41+00:00",
  "last_skipped": 0,
  "last_summary_for": "2026-12-15",
- "runs": 64,
+ "runs": 65,
  "tg_offset": 297408924
 }
