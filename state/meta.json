@@ -1,5 +1,5 @@
 {
- "alerts": 50,
+ "alerts": 53,
  "commands_set": true,
  "events": [
   {
@@ -465,12 +465,44 @@
    "star": false,
    "title": "25 new text line(s), e.g. 525",
    "url": "https://careers.thalesgroup.com/global/en/search-results?qcity=Ulm"
+  },
+  {
+   "at": "2026-12-16T11:25:09+00:00",
+   "kind": "new",
+   "site": "Bosch – Abstatt bei Stuttgart",
+   "star": false,
+   "title": "PreMaster Programm – Data Engineer im Bereich Business Excellence",
+   "url": "https://jobs.bosch.com/en/job/REF295084E-premaster-programm-data-engineer-im-bereich-business-excellence"
+  },
+  {
+   "at": "2026-12-16T11:25:09+00:00",
+   "kind": "new",
+   "site": "Bosch – Abstatt bei Stuttgart",
+   "star": false,
+   "title": "PreMaster Programm – Full Stack Entwicklung im Bereich Business Excellence",
+   "url": "https://jobs.bosch.com/en/job/REF159415H-premaster-programm-full-stack-entwicklung-im-bereich-business-excellence"
+  },
+  {
+   "at": "2026-12-16T11:25:58+00:00",
+   "kind": "new",
+   "site": "Bosch – Ludwigsburg",
+   "star": false,
+   "title": "Senior Full-Stack Software Engineer (m/f/div.)",
+   "url": "https://jobs.bosch.com/en/job/REF303392F-senior-full-stack-software-engineer-m-f-div"
+  },
+  {
+   "at": "2026-12-16T11:25:58+00:00",
+   "kind": "text",
+   "site": "Thales – Ulm",
+   "star": false,
+   "title": "5 new text line(s), e.g. 491",
+   "url": "https://careers.thalesgroup.com/global/en/search-results?qcity=Ulm"
   }
  ],
  "last_missing_parts": [],
- "last_run": "2026-12-16T11:12:15+00:00",
+ "last_run": "2026-12-16T11:28:41+00:00",
  "last_skipped": 0,
  "last_summary_for": "2026-12-15",
- "runs": 51,
+ "runs": 52,
  "tg_offset": 297408924
 }
