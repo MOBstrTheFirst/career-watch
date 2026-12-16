@@ -1,5 +1,5 @@
 {
- "alerts": 101,
+ "alerts": 102,
  "commands_set": true,
  "events": [
   {
@@ -1073,12 +1073,20 @@
    "star": true,
    "title": "Praktikum – Elektromobilität und Ladeinfrastruktur",
    "url": "https://careers.audi.com/index.html?jobId=CE6634AF2C021FE1BEAB012DFAA61922"
+  },
+  {
+   "at": "2026-12-16T19:41:16+00:00",
+   "kind": "new",
+   "site": "Siemens Energy",
+   "star": false,
+   "title": "Travelling Trainer [F/M/D]",
+   "url": "https://jobs.omterra.com/en_US/jobs/FolderDetail/Travelling-Trainer-F-M-D/303194"
   }
  ],
  "last_missing_parts": [],
- "last_run": "2026-12-16T19:28:21+00:00",
+ "last_run": "2026-12-16T19:41:34+00:00",
  "last_skipped": 0,
  "last_summary_for": "2026-12-15",
- "runs": 85,
+ "runs": 86,
  "tg_offset": 297408924
 }
