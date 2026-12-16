@@ -1,5 +1,5 @@
 {
- "alerts": 48,
+ "alerts": 50,
  "commands_set": true,
  "events": [
   {
@@ -457,12 +457,20 @@
    "star": true,
    "title": "Diehl Defence Werkstudent (m/w/d) im Bereich Pulsmesstechnik 16.12.2026 Forschung/Entwicklung/Engineering Röthenbach a.d. Pegnitz",
    "url": "https://new.diehl.com/career/de/jobs-bewerbung/stellenboerse/vacancies/werkstudent-m-w-d-im-bereich-pulsmesstechnik"
+  },
+  {
+   "at": "2026-12-16T11:11:58+00:00",
+   "kind": "text",
+   "site": "Thales – Ulm",
+   "star": false,
+   "title": "25 new text line(s), e.g. 525",
+   "url": "https://careers.thalesgroup.com/global/en/search-results?qcity=Ulm"
   }
  ],
  "last_missing_parts": [],
- "last_run": "2026-12-16T10:56:45+00:00",
+ "last_run": "2026-12-16T11:12:15+00:00",
  "last_skipped": 0,
  "last_summary_for": "2026-12-15",
- "runs": 50,
+ "runs": 51,
  "tg_offset": 297408924
 }
