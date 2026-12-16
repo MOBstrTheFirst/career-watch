@@ -1,5 +1,5 @@
 {
- "alerts": 2,
+ "alerts": 3,
  "commands_set": true,
  "events": [
   {
@@ -17,12 +17,20 @@
    "star": true,
    "title": "Werkstudent Production Quality (w/m/d)",
    "url": "https://jobs.hensoldt.net/job/Ulm-Werkstudent-Production-Quality-%28wmd%29-89077/1380121955"
+  },
+  {
+   "at": "2026-12-16T00:23:56+00:00",
+   "kind": "new",
+   "site": "Nokia",
+   "star": false,
+   "title": "Senior Manager, Litigation Management Locations Germany (Hybrid) Posting Date 12/16/2026 Responsible for the strategic planning, coordination, and man",
+   "url": "https://jobs.nokia.com/en/sites/CX_1/job/40874?location=Germany&mode=location&sortBy=POSTING_DATES_DESC"
   }
  ],
  "last_missing_parts": [],
- "last_run": "2026-12-16T00:12:00+00:00",
+ "last_run": "2026-12-16T00:26:10+00:00",
  "last_skipped": 0,
  "last_summary_for": "2026-12-15",
- "runs": 5,
+ "runs": 6,
  "tg_offset": 297408924
 }
