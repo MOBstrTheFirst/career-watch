@@ -1,5 +1,5 @@
 {
- "alerts": 98,
+ "alerts": 99,
  "commands_set": true,
  "events": [
   {
@@ -1049,12 +1049,20 @@
    "star": true,
    "title": "Graduate Specialist Program (Trainee) - Research & Development mit Schwerpunkt Entwicklung mobiler Arbeitsmaschinen",
    "url": "https://jobs.bosch.com/en/job/REF303512P-graduate-specialist-program-trainee-research-development-mit-schwerpunkt-entwicklung-mobiler-arbeitsmaschinen"
+  },
+  {
+   "at": "2026-12-16T17:40:28+00:00",
+   "kind": "text",
+   "site": "Thales – Ulm",
+   "star": false,
+   "title": "15 new text line(s), e.g. 521",
+   "url": "https://careers.thalesgroup.com/global/en/search-results?qcity=Ulm"
   }
  ],
  "last_missing_parts": [],
- "last_run": "2026-12-16T17:27:09+00:00",
+ "last_run": "2026-12-16T17:43:34+00:00",
  "last_skipped": 0,
  "last_summary_for": "2026-12-15",
- "runs": 76,
+ "runs": 77,
  "tg_offset": 297408924
 }
