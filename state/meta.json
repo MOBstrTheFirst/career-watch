@@ -1,5 +1,5 @@
 {
- "alerts": 1,
+ "alerts": 4,
  "commands_set": true,
  "events": [
   {
@@ -33,12 +33,36 @@
    "star": true,
    "title": "Werkstudent*in ADAS Releasemanagement Mercedes-Benz Plant Sindelfingen, Sindelfingen Start from: 01.03.2027",
    "url": "https://jobs.mercedes-benz.com/enUS/werkstudentin-adas-releasemanagement-251940-mer0004by5"
+  },
+  {
+   "at": "2026-12-16T23:26:15+00:00",
+   "kind": "new",
+   "site": "Volkswagen Group – MAN Truck & Bus",
+   "star": false,
+   "title": "Business Analyst (w/m/d) Berufserfahrene Forschung und Entwicklung München TRATON R&D Germany GmbH",
+   "url": "https://jobs.man.eu/job/Business-Analyst-%28wmd%29/7075-de_DE"
+  },
+  {
+   "at": "2026-12-16T23:24:10+00:00",
+   "kind": "new",
+   "site": "Bosch – Reutlingen - Kusterdingen",
+   "star": true,
+   "title": "Praktikum Metrology in der Halbleiterfertigung",
+   "url": "https://jobs.bosch.com/en/job/REF303525I-praktikum-metrology-in-der-halbleiterfertigung"
+  },
+  {
+   "at": "2026-12-16T23:25:25+00:00",
+   "kind": "text",
+   "site": "Thales – Ulm",
+   "star": false,
+   "title": "20 new text line(s), e.g. 519",
+   "url": "https://careers.thalesgroup.com/global/en/search-results?qcity=Ulm"
   }
  ],
  "last_missing_parts": [],
- "last_run": "2026-12-16T23:15:48+00:00",
+ "last_run": "2026-12-16T23:26:32+00:00",
  "last_skipped": 0,
  "last_summary_for": "2026-12-16",
- "runs": 1,
+ "runs": 2,
  "tg_offset": 297408924
 }
