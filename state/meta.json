@@ -1,11 +1,44 @@
 {
- "alerts": 0,
+ "alerts": 1,
  "commands_set": true,
- "events": [],
+ "events": [
+  {
+   "at": "2026-12-16T23:09:50+00:00",
+   "kind": "new",
+   "site": "Mercedes-Benz – Stuttgart area",
+   "star": true,
+   "title": "Praktikant*in Otto-Motorenentwicklung Abgasturboaufladung (Pflicht-Praktikum) Mercedes-Benz Plant Untertürkheim, Stuttgart Start from: 01.04.2027",
+   "url": "https://jobs.mercedes-benz.com/enUS/praktikantin-otto-motorenentwicklung-abgasturboaufladung-pflicht-praktikum-251895-mer0004bx8"
+  },
+  {
+   "at": "2026-12-16T23:09:50+00:00",
+   "kind": "new",
+   "site": "Mercedes-Benz – Stuttgart area",
+   "star": true,
+   "title": "Praktikant*in Gesamtfahrzeugversuch Mercedes-Benz Plant Sindelfingen, Sindelfingen Start from: 01.03.2027",
+   "url": "https://jobs.mercedes-benz.com/enUS/praktikantin-gesamtfahrzeugversuch-251906-mer0004bxu"
+  },
+  {
+   "at": "2026-12-16T23:09:50+00:00",
+   "kind": "new",
+   "site": "Mercedes-Benz – Stuttgart area",
+   "star": true,
+   "title": "Student*in für Abschlussarbeit KI in agilen Entwicklungsteams Mercedes-Benz Plant Sindelfingen, Sindelfingen Start from: 01.03.2027",
+   "url": "https://jobs.mercedes-benz.com/enUS/studentin-fur-abschlussarbeit-ki-in-agilen-entwicklungsteams-251874-mer0004bwi"
+  },
+  {
+   "at": "2026-12-16T23:09:50+00:00",
+   "kind": "new",
+   "site": "Mercedes-Benz – Stuttgart area",
+   "star": true,
+   "title": "Werkstudent*in ADAS Releasemanagement Mercedes-Benz Plant Sindelfingen, Sindelfingen Start from: 01.03.2027",
+   "url": "https://jobs.mercedes-benz.com/enUS/werkstudentin-adas-releasemanagement-251940-mer0004by5"
+  }
+ ],
  "last_missing_parts": [],
- "last_run": "2026-12-16T22:58:10+00:00",
+ "last_run": "2026-12-16T23:15:48+00:00",
  "last_skipped": 0,
  "last_summary_for": "2026-12-16",
- "runs": 0,
+ "runs": 1,
  "tg_offset": 297408924
 }
