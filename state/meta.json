@@ -1,5 +1,5 @@
 {
- "alerts": 66,
+ "alerts": 67,
  "commands_set": true,
  "events": [
   {
@@ -649,12 +649,20 @@
    "star": false,
    "title": "Diehl Defence Network-Security Administrator (m/w/d) 16.12.2026 Informationstechnologie Röthenbach a.d. Pegnitz, Überlingen am Bodensee",
    "url": "https://new.diehl.com/career/de/jobs-bewerbung/stellenboerse/vacancies/network-security-administrator-m-w-d"
+  },
+  {
+   "at": "2026-12-16T13:10:55+00:00",
+   "kind": "new",
+   "site": "AGCO (Fendt) – Marktoberdorf",
+   "star": true,
+   "title": "Praktikant (m/w/d) für den Bereich Lean Production im Getriebewerk Marktoberdorf (SoSe 2027)",
+   "url": "https://careers.agcocorp.com/job/Marktoberdorf-Praktikant-%28mwd%29-f%C3%BCr-den-Bereich-Lean-Production-im-Getriebewerk-Marktoberdorf-%28SoSe-2027%29/1459103400"
   }
  ],
  "last_missing_parts": [],
- "last_run": "2026-12-16T13:00:23+00:00",
+ "last_run": "2026-12-16T13:11:10+00:00",
  "last_skipped": 0,
  "last_summary_for": "2026-12-15",
- "runs": 58,
+ "runs": 59,
  "tg_offset": 297408924
 }
