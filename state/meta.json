@@ -1,5 +1,5 @@
 {
- "alerts": 46,
+ "alerts": 48,
  "commands_set": true,
  "events": [
   {
@@ -441,12 +441,28 @@
    "star": false,
    "title": "Save Prüfer/Montierer für Linearbeschleuniger (w/m/d)",
    "url": "https://careers.siemens-healthineers.com/global/en/search-results?qstate=Bavaria"
+  },
+  {
+   "at": "2026-12-16T10:56:25+00:00",
+   "kind": "new",
+   "site": "Siemens Energy",
+   "star": false,
+   "title": "Continuous Improvement (CIP) Verantwortlicher (w/m/d)",
+   "url": "https://jobs.omterra.com/en_US/jobs/FolderDetail/Continuous-Improvement-CIP-Verantwortlicher-w-m-d/309319"
+  },
+  {
+   "at": "2026-12-16T10:56:07+00:00",
+   "kind": "new",
+   "site": "Diehl – region sites",
+   "star": true,
+   "title": "Diehl Defence Werkstudent (m/w/d) im Bereich Pulsmesstechnik 16.12.2026 Forschung/Entwicklung/Engineering Röthenbach a.d. Pegnitz",
+   "url": "https://new.diehl.com/career/de/jobs-bewerbung/stellenboerse/vacancies/werkstudent-m-w-d-im-bereich-pulsmesstechnik"
   }
  ],
  "last_missing_parts": [],
- "last_run": "2026-12-16T10:42:15+00:00",
+ "last_run": "2026-12-16T10:56:45+00:00",
  "last_skipped": 0,
  "last_summary_for": "2026-12-15",
- "runs": 49,
+ "runs": 50,
  "tg_offset": 297408924
 }
