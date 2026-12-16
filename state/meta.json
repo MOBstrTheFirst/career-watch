@@ -1,5 +1,5 @@
 {
- "alerts": 37,
+ "alerts": 39,
  "commands_set": true,
  "events": [
   {
@@ -345,12 +345,28 @@
    "star": true,
    "title": "Praktikum – Virtuelle Entwicklung und Simulation elektrischer Antriebe (w/m/d)",
    "url": "https://careers.audi.com/index.html?jobId=8EE9983996021FE1BDF7B5AE67F89577"
+  },
+  {
+   "at": "2026-12-16T09:57:16+00:00",
+   "kind": "new",
+   "site": "Siemens Energy",
+   "star": false,
+   "title": "Repair Engineer (f/m/d)",
+   "url": "https://jobs.omterra.com/en_US/jobs/FolderDetail/Repair-Engineer-f-m-d/308832"
+  },
+  {
+   "at": "2026-12-16T09:55:45+00:00",
+   "kind": "new",
+   "site": "Fraunhofer (central portal) – Stuttgart",
+   "star": true,
+   "title": "Masterarbeit (m/w/d) - Modellierung und experimentelle Untersuchung von Elektrodenfaltprozessen",
+   "url": "https://jobs.fraunhofer.de/job/Stuttgart-Masterarbeit-%28mwd%29-Modellierung-und-experimentelle-Untersuchung-von-Elektrodenfaltprozessen-70569/1466692433"
   }
  ],
  "last_missing_parts": [],
- "last_run": "2026-12-16T09:49:02+00:00",
+ "last_run": "2026-12-16T09:57:38+00:00",
  "last_skipped": 0,
  "last_summary_for": "2026-12-15",
- "runs": 45,
+ "runs": 46,
  "tg_offset": 297408924
 }
