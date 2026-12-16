@@ -1,5 +1,5 @@
 {
- "alerts": 34,
+ "alerts": 37,
  "commands_set": true,
  "events": [
   {
@@ -313,12 +313,44 @@
    "star": false,
    "title": "Kundenberater*in Mercedes-Benz BKK Mercedes-Benz Group AG, Sindelfingen Start from: 01.02.2027",
    "url": "https://jobs.mercedes-benz.com/enUS/kundenberaterin-mercedes-benz-bkk-251916-mer00047q9"
+  },
+  {
+   "at": "2026-12-16T09:39:44+00:00",
+   "kind": "possible",
+   "site": "Mercedes-Benz – Stuttgart area",
+   "star": true,
+   "title": "Thesis (14)",
+   "url": "https://jobs.mercedes-benz.com/enUS?enUS=&PositionLocation.Distance=%2250%22&PositionLocation=%221107850%22"
+  },
+  {
+   "at": "2026-12-16T09:40:15+00:00",
+   "kind": "new",
+   "site": "Fraunhofer (central portal) – Stuttgart",
+   "star": true,
+   "title": "Praktikum (m/w/d) - Datengetriebene Modellierung und Regelung von robotergestütztem Dosieren",
+   "url": "https://jobs.fraunhofer.de/job/Stuttgart-Praktikum-%28mwd%29-Datengetriebene-Modellierung-und-Regelung-von-robotergest%C3%BCtztem-Dosieren-70569/1466675733"
+  },
+  {
+   "at": "2026-12-16T09:40:15+00:00",
+   "kind": "new",
+   "site": "Fraunhofer (central portal) – Stuttgart",
+   "star": true,
+   "title": "Studien-/Abschlussarbeit - Robotergestütztes Textilrecycling: Automatische Synthese von Szenen",
+   "url": "https://jobs.fraunhofer.de/job/Stuttgart-Studien-Abschlussarbeit-Robotergest%C3%BCtztes-Textilrecycling-Automatische-Synthese-von-Szenen-70569/1466680833"
+  },
+  {
+   "at": "2026-12-16T09:40:15+00:00",
+   "kind": "new",
+   "site": "Volkswagen Group – Audi",
+   "star": true,
+   "title": "Praktikum – Virtuelle Entwicklung und Simulation elektrischer Antriebe (w/m/d)",
+   "url": "https://careers.audi.com/index.html?jobId=8EE9983996021FE1BDF7B5AE67F89577"
   }
  ],
  "last_missing_parts": [],
- "last_run": "2026-12-16T09:27:18+00:00",
+ "last_run": "2026-12-16T09:42:07+00:00",
  "last_skipped": 0,
  "last_summary_for": "2026-12-15",
- "runs": 43,
+ "runs": 44,
  "tg_offset": 297408924
 }
