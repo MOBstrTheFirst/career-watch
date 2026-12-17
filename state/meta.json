@@ -1,5 +1,5 @@
 {
- "alerts": 10,
+ "alerts": 11,
  "commands_set": true,
  "events": [
   {
@@ -89,12 +89,20 @@
    "star": false,
    "title": "Industrial Engineering Specialist im Bereich Arbeits- und Zeitwirtschaft / REFA (w/m/d)",
    "url": "https://careers.siemens-healthineers.com/global/en/job/P-101162/Industrial-Engineering-Specialist-im-Bereich-Arbeits-und-Zeitwirtschaft-REFA-w-m-d"
+  },
+  {
+   "at": "2026-12-17T02:42:48+00:00",
+   "kind": "new",
+   "site": "Rohde & Schwarz",
+   "star": true,
+   "title": "EMV- und TEMPEST-Entwicklungsingenieur (m/w/d) für den Bereich Systemdienstleistung",
+   "url": "https://www.rohde-schwarz.com/de/karriere/stellenangebote/emv-und-tempest-entwicklungsingenieur-m-w-d-fuer-den-bereich-systemdienstleistung_251563-1735682.html"
   }
  ],
  "last_missing_parts": [],
- "last_run": "2026-12-17T02:28:23+00:00",
+ "last_run": "2026-12-17T02:43:05+00:00",
  "last_skipped": 0,
  "last_summary_for": "2026-12-16",
- "runs": 16,
+ "runs": 17,
  "tg_offset": 297408924
 }
