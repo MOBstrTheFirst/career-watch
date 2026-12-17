@@ -1,5 +1,5 @@
 {
- "alerts": 48,
+ "alerts": 52,
  "commands_set": true,
  "events": [
   {
@@ -489,12 +489,76 @@
    "star": true,
    "title": "Masterarbeit Simulationsgestützte Optimierung einer Fahrersimulation zur Abbildung menschlichen Fahrverhaltens auf dem Rollenprüfstand",
    "url": "https://jobs.porsche.com/index.php?ac=jobad&id=22422"
+  },
+  {
+   "at": "2026-12-17T10:40:52+00:00",
+   "kind": "new",
+   "site": "Analog Devices",
+   "star": false,
+   "title": "Staff Engineer, Customer Quality Engineering",
+   "url": "https://analogdevices.wd1.myworkdayjobs.com/en-US/External/job/Germany-Munich-Otl-Aicher-Strasse/Staff-Engineer--Customer-Quality-Engineering_R269758?locations=633b03df4f5d1000e7e5c5dff3800000&locations=c057160fc3ff10010d4a00c83f920000&locations=d2ea4eaa412f1001551c71e338ea0000"
+  },
+  {
+   "at": "2026-12-17T10:40:52+00:00",
+   "kind": "possible",
+   "site": "MTU Aero Engines",
+   "star": true,
+   "title": "Werkstudent IT-Projektmanagement und -koordination (all genders) 1",
+   "url": "https://www.mtu.de/careers/online-job-market/s/all/all/all/all/"
+  },
+  {
+   "at": "2026-12-17T10:40:52+00:00",
+   "kind": "possible",
+   "site": "MTU Aero Engines",
+   "star": true,
+   "title": "Werkstudent, Projektmanagement, Gebäude- und Baumanagement",
+   "url": "https://www.mtu.de/careers/online-job-market/s/all/all/all/all/"
+  },
+  {
+   "at": "2026-12-17T10:40:52+00:00",
+   "kind": "new",
+   "site": "Siemens Energy",
+   "star": false,
+   "title": "Head of EHS Team Germany (f/m/d)",
+   "url": "https://jobs.omterra.com/en_US/jobs/FolderDetail/Head-of-EHS-Team-Germany-f-m-d/309191"
+  },
+  {
+   "at": "2026-12-17T10:40:52+00:00",
+   "kind": "new",
+   "site": "Siemens Energy",
+   "star": false,
+   "title": "Senior Strategic Project Manager (f/m/d) / Transformation Consultant (f/m/d) Switchgear Factories",
+   "url": "https://jobs.omterra.com/en_US/jobs/FolderDetail/Senior-Strategic-Project-Manager-f-m-d-Transformation-Consultant-f-m-d-Switchgear-Factories/306610"
+  },
+  {
+   "at": "2026-12-17T10:38:50+00:00",
+   "kind": "new",
+   "site": "BMW Group",
+   "star": true,
+   "title": "Werkstudent Cyber Security Produktion (w/m/x)",
+   "url": "https://www.bmwgroup.jobs/de/de/jobfinder/job-description.199488.html"
+  },
+  {
+   "at": "2026-12-17T10:38:50+00:00",
+   "kind": "new",
+   "site": "BMW Group",
+   "star": true,
+   "title": "PhD Acoustic Virtual Reality and Audio Signal Processing with ML and AI (f/m/x)",
+   "url": "https://www.bmwgroup.jobs/de/de/jobfinder/job-description.193891.html"
+  },
+  {
+   "at": "2026-12-17T10:38:50+00:00",
+   "kind": "new",
+   "site": "BMW Group",
+   "star": false,
+   "title": "Bachelorand KI-gestützte Trace-Analyse und Testautomatisierung für Fahrzeugdaten (w/m/x)",
+   "url": "https://www.bmwgroup.jobs/de/de/jobfinder/job-description.202620.html"
   }
  ],
  "last_missing_parts": [],
- "last_run": "2026-12-17T10:26:43+00:00",
+ "last_run": "2026-12-17T10:41:07+00:00",
  "last_skipped": 0,
  "last_summary_for": "2026-12-16",
- "runs": 49,
+ "runs": 50,
  "tg_offset": 297408924
 }
