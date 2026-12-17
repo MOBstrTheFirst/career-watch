@@ -1,5 +1,5 @@
 {
- "alerts": 5,
+ "alerts": 7,
  "commands_set": true,
  "events": [
   {
@@ -65,12 +65,28 @@
    "star": false,
    "title": "4 new text line(s), e.g. 344",
    "url": "https://careers.thalesgroup.com/global/en/search-results?qcity=Ulm"
+  },
+  {
+   "at": "2026-12-17T00:40:00+00:00",
+   "kind": "new",
+   "site": "Apple – Munich",
+   "star": false,
+   "title": "AIML Resident - Translation & Multilingual Intelligence",
+   "url": "https://jobs.apple.com/en-us/details/200700576-5487/aiml-resident-translation-multilingual-intelligence?team=MLAI"
+  },
+  {
+   "at": "2026-12-17T00:41:04+00:00",
+   "kind": "text",
+   "site": "Thales – Ulm",
+   "star": false,
+   "title": "1 new text line(s), e.g. 3433",
+   "url": "https://careers.thalesgroup.com/global/en/search-results?qcity=Ulm"
   }
  ],
  "last_missing_parts": [],
- "last_run": "2026-12-17T00:26:29+00:00",
+ "last_run": "2026-12-17T00:45:47+00:00",
  "last_skipped": 0,
  "last_summary_for": "2026-12-16",
- "runs": 6,
+ "runs": 7,
  "tg_offset": 297408924
 }
