@@ -1,5 +1,5 @@
 {
- "alerts": 58,
+ "alerts": 59,
  "commands_set": true,
  "events": [
   {
@@ -593,12 +593,68 @@
    "star": false,
    "title": "Job Fertigungsdisponent (m/w/d) Rheinmetall Waffe Munition GmbH | Oberndorf",
    "url": "https://www.rheinmetall.com/de/job/fertigungsdisponent__m_w_d_/1248404"
+  },
+  {
+   "at": "2026-12-17T11:24:04+00:00",
+   "kind": "new",
+   "site": "Volkswagen Group – CARIAD",
+   "star": false,
+   "title": "Head of AI Enablement Hub (f/m/d)",
+   "url": "https://jobs.volkswagen-group.com/cariad/job/Berlin-Head-of-AI-Enablement-Hub-%28fmd%29-10587/1467232733"
+  },
+  {
+   "at": "2026-12-17T11:24:04+00:00",
+   "kind": "new",
+   "site": "Volkswagen Group – CARIAD",
+   "star": false,
+   "title": "AI Governance & Lifecycle Manager (f/m/d)",
+   "url": "https://jobs.volkswagen-group.com/cariad/job/M%C3%BCnchen-AI-Governance-&-Lifecycle-Manager-%28fmd%29-80807/1467235033"
+  },
+  {
+   "at": "2026-12-17T11:24:04+00:00",
+   "kind": "new",
+   "site": "Volkswagen Group – CARIAD",
+   "star": false,
+   "title": "AI Platform Engineer (f/m/d)",
+   "url": "https://jobs.volkswagen-group.com/cariad/job/Ingolstadt-AI-Platform-Engineer-%28fmd%29-85053/1467235333"
+  },
+  {
+   "at": "2026-12-17T11:24:04+00:00",
+   "kind": "new",
+   "site": "Volkswagen Group – CARIAD",
+   "star": false,
+   "title": "Data Governance Manager (f/m/d)",
+   "url": "https://jobs.volkswagen-group.com/cariad/job/Ingolstadt-Data-Governance-Manager-%28fmd%29-85053/1467236433"
+  },
+  {
+   "at": "2026-12-17T11:24:04+00:00",
+   "kind": "new",
+   "site": "Volkswagen Group – CARIAD",
+   "star": false,
+   "title": "Data Architect (f/m/d)",
+   "url": "https://jobs.volkswagen-group.com/cariad/job/Wolfsburg-Data-Architect-%28fmd%29-38442/1467234033"
+  },
+  {
+   "at": "2026-12-17T11:24:04+00:00",
+   "kind": "new",
+   "site": "Volkswagen Group – CARIAD",
+   "star": false,
+   "title": "AI Tool Enablement Manager (f/m/d)",
+   "url": "https://jobs.volkswagen-group.com/cariad/job/Ingolstadt-AI-Tool-Enablement-Manager-%28fmd%29-85053/1467235733"
+  },
+  {
+   "at": "2026-12-17T11:24:04+00:00",
+   "kind": "new",
+   "site": "Volkswagen Group – CARIAD",
+   "star": false,
+   "title": "AI FinOps Manager (f/m/d)",
+   "url": "https://jobs.volkswagen-group.com/cariad/job/M%C3%BCnchen-AI-FinOps-Manager-%28fmd%29-80807/1467234533"
   }
  ],
  "last_missing_parts": [],
- "last_run": "2026-12-17T11:11:15+00:00",
+ "last_run": "2026-12-17T11:26:52+00:00",
  "last_skipped": 0,
  "last_summary_for": "2026-12-16",
- "runs": 52,
+ "runs": 53,
  "tg_offset": 297408924
 }
