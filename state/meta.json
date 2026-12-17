@@ -1,5 +1,5 @@
 {
- "alerts": 81,
+ "alerts": 85,
  "commands_set": true,
  "events": [
   {
@@ -897,12 +897,52 @@
    "star": true,
    "title": "Praktikum – Softwareentwicklung im Bereich Generative KI, Kotlin und Android (w/m/d)",
    "url": "https://careers.audi.com/index.html?jobId=CE6634AF2C021FE1BEC4320963AE19B1"
+  },
+  {
+   "at": "2026-12-17T14:23:55+00:00",
+   "kind": "new",
+   "site": "Bosch – Blaichach",
+   "star": true,
+   "title": "Praktikum CAD-Konstruktion und Artikelmanagement",
+   "url": "https://jobs.bosch.com/en/job/REF303614E-praktikum-cad-konstruktion-und-artikelmanagement"
+  },
+  {
+   "at": "2026-12-17T14:25:46+00:00",
+   "kind": "new",
+   "site": "Bosch – Bühl/Bühlertal",
+   "star": true,
+   "title": "Pflichtpraktikum in der Fertigungsplanung - ECA",
+   "url": "https://jobs.bosch.com/en/job/REF303611X-pflichtpraktikum-in-der-fertigungsplanung-eca"
+  },
+  {
+   "at": "2026-12-17T14:25:46+00:00",
+   "kind": "new",
+   "site": "Bosch – Elchingen bei Ulm",
+   "star": true,
+   "title": "Praktikum in der Technologieentwicklung",
+   "url": "https://jobs.bosch.com/en/job/REF303589L-praktikum-in-der-technologieentwicklung"
+  },
+  {
+   "at": "2026-12-17T14:25:46+00:00",
+   "kind": "new",
+   "site": "Bosch – Wernau",
+   "star": true,
+   "title": "Praktikum im Bereich Feldversuche Wärmepumpe",
+   "url": "https://jobs.bosch.com/en/job/REF303598G-praktikum-im-bereich-feldversuche-waermepumpe"
+  },
+  {
+   "at": "2026-12-17T14:25:46+00:00",
+   "kind": "new",
+   "site": "Bosch – Wernau",
+   "star": true,
+   "title": "Praktikum in der Wärmepumpenentwicklung",
+   "url": "https://jobs.bosch.com/en/job/REF303596N-praktikum-in-der-waermepumpenentwicklung"
   }
  ],
  "last_missing_parts": [],
- "last_run": "2026-12-17T14:11:58+00:00",
+ "last_run": "2026-12-17T14:28:15+00:00",
  "last_skipped": 0,
  "last_summary_for": "2026-12-16",
- "runs": 65,
+ "runs": 66,
  "tg_offset": 297408924
 }
