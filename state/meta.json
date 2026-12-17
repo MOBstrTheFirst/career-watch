@@ -1,5 +1,5 @@
 {
- "alerts": 114,
+ "alerts": 115,
  "commands_set": true,
  "events": [
   {
@@ -1193,12 +1193,20 @@
    "star": false,
    "title": "1 new text line(s), e.g. US-VA",
    "url": "https://careers.thalesgroup.com/global/en/search-results?qcity=Ulm"
+  },
+  {
+   "at": "2026-12-17T21:24:40+00:00",
+   "kind": "new",
+   "site": "Mercedes-Benz – Stuttgart area",
+   "star": true,
+   "title": "Werkstudent*in Digitalisierung & Softwareentwicklung der Supply-Chain Planung Mercedes-Benz Plant Sindelfingen, Sindelfingen Start from: 01.03.2027",
+   "url": "https://jobs.mercedes-benz.com/enUS/werkstudentin-digitalisierung-and-softwareentwicklung-der-supply-chain-planung-252211-mer0004c04"
   }
  ],
  "last_missing_parts": [],
- "last_run": "2026-12-17T21:11:53+00:00",
+ "last_run": "2026-12-17T21:26:19+00:00",
  "last_skipped": 0,
  "last_summary_for": "2026-12-16",
- "runs": 94,
+ "runs": 95,
  "tg_offset": 297408924
 }
