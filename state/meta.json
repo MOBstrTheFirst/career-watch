@@ -1,5 +1,5 @@
 {
- "alerts": 112,
+ "alerts": 114,
  "commands_set": true,
  "events": [
   {
@@ -1177,12 +1177,28 @@
    "star": false,
    "title": "15 new text line(s), e.g. 514",
    "url": "https://careers.thalesgroup.com/global/en/search-results?qcity=Ulm"
+  },
+  {
+   "at": "2026-12-17T20:55:31+00:00",
+   "kind": "possible",
+   "site": "Synopsys – Bavaria",
+   "star": true,
+   "title": "Simulation & Analysis R&D Engineering Summer 2027 Internship",
+   "url": "https://careers.synopsys.com/location/bavaria-jobs/44408/2921044-2951839/3"
+  },
+  {
+   "at": "2026-12-17T20:55:51+00:00",
+   "kind": "text",
+   "site": "Thales – Ulm",
+   "star": false,
+   "title": "1 new text line(s), e.g. US-VA",
+   "url": "https://careers.thalesgroup.com/global/en/search-results?qcity=Ulm"
   }
  ],
  "last_missing_parts": [],
- "last_run": "2026-12-17T20:41:55+00:00",
+ "last_run": "2026-12-17T20:56:20+00:00",
  "last_skipped": 0,
  "last_summary_for": "2026-12-16",
- "runs": 92,
+ "runs": 93,
  "tg_offset": 297408924
 }
