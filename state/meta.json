@@ -1,5 +1,5 @@
 {
- "alerts": 2,
+ "alerts": 4,
  "commands_set": true,
  "events": [
   {
@@ -17,12 +17,28 @@
    "star": true,
    "title": "Praktikum Produktionstechnik & Digitalisierung Werk Zuffenhausen",
    "url": "https://jobs.porsche.com/index.php?ac=jobad&id=18049"
+  },
+  {
+   "at": "2026-12-17T23:55:15+00:00",
+   "kind": "new",
+   "site": "Nokia",
+   "star": true,
+   "title": "Senior High-Speed Analog IC Design RD Engineer Locations Germany (Onsite) Posting Date 12/17/2026 Nokia is seeking a Senior High-Speed Analog IC Desig",
+   "url": "https://jobs.nokia.com/en/sites/CX_1/job/42292?location=Germany&mode=location&sortBy=POSTING_DATES_DESC"
+  },
+  {
+   "at": "2026-12-17T23:56:24+00:00",
+   "kind": "text",
+   "site": "Thales – Ulm",
+   "star": false,
+   "title": "8 new text line(s), e.g. 513",
+   "url": "https://careers.thalesgroup.com/global/en/search-results?qcity=Ulm"
   }
  ],
  "last_missing_parts": [],
- "last_run": "2026-12-17T23:41:45+00:00",
+ "last_run": "2026-12-17T23:57:47+00:00",
  "last_skipped": 0,
  "last_summary_for": "2026-12-17",
- "runs": 3,
+ "runs": 4,
  "tg_offset": 297408924
 }
