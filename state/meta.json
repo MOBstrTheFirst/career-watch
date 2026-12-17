@@ -1,5 +1,5 @@
 {
- "alerts": 61,
+ "alerts": 63,
  "commands_set": true,
  "events": [
   {
@@ -665,12 +665,36 @@
    "star": true,
    "title": "Techniker (m/w/d) Elektronik & Messtechnik – High-Speed Digital / NPI Req ID: 61164 Location Boeblingen, Baden-Württemberg DE Categories Manufacturing",
    "url": "https://jobs.keysight.com/external/jobs/61164?lang=en-us"
+  },
+  {
+   "at": "2026-12-17T11:56:10+00:00",
+   "kind": "new",
+   "site": "Siemens Energy",
+   "star": true,
+   "title": "Werkstudent (w/m/d) - Planung mit Schwerpunkt Digitalisierung",
+   "url": "https://jobs.omterra.com/en_US/jobs/FolderDetail/Werkstudent-w-m-d-Planung-mit-Schwerpunkt-Digitalisierung/309540"
+  },
+  {
+   "at": "2026-12-17T11:56:10+00:00",
+   "kind": "new",
+   "site": "Siemens Energy",
+   "star": false,
+   "title": "Projektleiter Digitalisierung & Business Transformation (w/m/d)",
+   "url": "https://jobs.omterra.com/en_US/jobs/FolderDetail/Projektleiter-Digitalisierung-Business-Transformation-w-m-d/309178"
+  },
+  {
+   "at": "2026-12-17T11:55:44+00:00",
+   "kind": "text",
+   "site": "Thales – Ulm",
+   "star": false,
+   "title": "2 new text line(s), e.g. 278",
+   "url": "https://careers.thalesgroup.com/global/en/search-results?qcity=Ulm"
   }
  ],
  "last_missing_parts": [],
- "last_run": "2026-12-17T11:41:49+00:00",
+ "last_run": "2026-12-17T11:56:32+00:00",
  "last_skipped": 0,
  "last_summary_for": "2026-12-16",
- "runs": 54,
+ "runs": 55,
  "tg_offset": 297408924
 }
