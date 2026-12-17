@@ -1,5 +1,5 @@
 {
- "alerts": 16,
+ "alerts": 17,
  "commands_set": true,
  "events": [
   {
@@ -145,12 +145,28 @@
    "star": true,
    "title": "Flexible studentische Beschäftigung im Bereich Gastronomie des Werkes Sindelfingen Sommer 2027 Sindelfingen, Benz Str Tor 7 Start from: 01.04.2027",
    "url": "https://jobs.mercedes-benz.com/enUS/flexible-studentische-beschaftigung-im-bereich-gastronomie-des-werkes-sindelfingen-sommer-2027-252074-mer0004bw7"
+  },
+  {
+   "at": "2026-12-17T07:41:17+00:00",
+   "kind": "possible",
+   "site": "Siemens Healthineers – Baden-Württemberg",
+   "star": false,
+   "title": "Medizinischer Technologe für Radiologie (MTR) und Nuklearmedizin in der Region West (w/m/d)",
+   "url": "https://careers.siemens-healthineers.com/global/en/search-results?qstate=Baden-W%C3%BCrttemberg"
+  },
+  {
+   "at": "2026-12-17T07:41:17+00:00",
+   "kind": "possible",
+   "site": "Siemens Healthineers – Baden-Württemberg",
+   "star": false,
+   "title": "Save Medizinischer Technologe für Radiologie (MTR) und Nuklearmedizin in der Region West (w/m/d)",
+   "url": "https://careers.siemens-healthineers.com/global/en/search-results?qstate=Baden-W%C3%BCrttemberg"
   }
  ],
  "last_missing_parts": [],
- "last_run": "2026-12-17T07:27:32+00:00",
+ "last_run": "2026-12-17T07:41:31+00:00",
  "last_skipped": 0,
  "last_summary_for": "2026-12-16",
- "runs": 37,
+ "runs": 38,
  "tg_offset": 297408924
 }
