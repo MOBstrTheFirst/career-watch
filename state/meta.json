@@ -1,5 +1,5 @@
 {
- "alerts": 63,
+ "alerts": 65,
  "commands_set": true,
  "events": [
   {
@@ -689,12 +689,28 @@
    "star": false,
    "title": "2 new text line(s), e.g. 278",
    "url": "https://careers.thalesgroup.com/global/en/search-results?qcity=Ulm"
+  },
+  {
+   "at": "2026-12-17T12:26:39+00:00",
+   "kind": "new",
+   "site": "Siemens Energy",
+   "star": true,
+   "title": "Working Student (f/m/d) Robot Programming",
+   "url": "https://jobs.omterra.com/en_US/jobs/FolderDetail/Working-Student-f-m-d-Robot-Programming/309030"
+  },
+  {
+   "at": "2026-12-17T12:25:17+00:00",
+   "kind": "possible",
+   "site": "Synopsys – Bavaria",
+   "star": false,
+   "title": "Principal Solution Engineer (Physical AI)",
+   "url": "https://careers.synopsys.com/location/bavaria-jobs/44408/2921044-2951839/3"
   }
  ],
  "last_missing_parts": [],
- "last_run": "2026-12-17T12:11:26+00:00",
+ "last_run": "2026-12-17T12:26:54+00:00",
  "last_skipped": 0,
  "last_summary_for": "2026-12-16",
- "runs": 56,
+ "runs": 57,
  "tg_offset": 297408924
 }
