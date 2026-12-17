@@ -1,5 +1,5 @@
 {
- "alerts": 77,
+ "alerts": 79,
  "commands_set": true,
  "events": [
   {
@@ -857,12 +857,36 @@
    "star": false,
    "title": "System / Packaging Engineer m/w/d Locations Freising, Bayern, Germany Posting Date 12/17/2026",
    "url": "https://careers.ti.com/en/sites/CX/job/25020206?location=Germany&mode=location&sortBy=POSTING_DATES_DESC"
+  },
+  {
+   "at": "2026-12-17T13:57:00+00:00",
+   "kind": "new",
+   "site": "Volkswagen Group – Porsche AG",
+   "star": false,
+   "title": "Experte Integration Basissoftware AUTOSAR (m/w/d)",
+   "url": "https://jobs.porsche.com/index.php?ac=jobad&id=22428"
+  },
+  {
+   "at": "2026-12-17T13:57:00+00:00",
+   "kind": "new",
+   "site": "Volkswagen Group – Porsche AG",
+   "star": false,
+   "title": "Gesamtprojektleiter Batteriesteuergeräte mit Schwerpunkt Software (m/w/d)",
+   "url": "https://jobs.porsche.com/index.php?ac=jobad&id=22431"
+  },
+  {
+   "at": "2026-12-17T13:59:24+00:00",
+   "kind": "new",
+   "site": "Texas Instruments",
+   "star": true,
+   "title": "Analog Design Engineer - Biosensor Team Lead m/w/d Locations Freising, Bayern, Germany Posting Date 12/17/2026",
+   "url": "https://careers.ti.com/en/sites/CX/job/25020205?location=Germany&mode=location&sortBy=POSTING_DATES_DESC"
   }
  ],
  "last_missing_parts": [],
- "last_run": "2026-12-17T13:54:56+00:00",
+ "last_run": "2026-12-17T13:59:40+00:00",
  "last_skipped": 0,
  "last_summary_for": "2026-12-16",
- "runs": 63,
+ "runs": 64,
  "tg_offset": 297408924
 }
