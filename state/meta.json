@@ -1,5 +1,5 @@
 {
- "alerts": 13,
+ "alerts": 14,
  "commands_set": true,
  "events": [
   {
@@ -113,12 +113,20 @@
    "star": false,
    "title": "5 new text line(s), e.g. Ingénieur solution avionique - F/H",
    "url": "https://careers.thalesgroup.com/global/en/search-results?qcity=Ulm"
+  },
+  {
+   "at": "2026-12-17T04:25:59+00:00",
+   "kind": "text",
+   "site": "Thales – Ulm",
+   "star": false,
+   "title": "1 new text line(s), e.g. 3436",
+   "url": "https://careers.thalesgroup.com/global/en/search-results?qcity=Ulm"
   }
  ],
  "last_missing_parts": [],
- "last_run": "2026-12-17T04:12:10+00:00",
+ "last_run": "2026-12-17T04:27:47+00:00",
  "last_skipped": 0,
  "last_summary_for": "2026-12-16",
- "runs": 23,
+ "runs": 24,
  "tg_offset": 297408924
 }
