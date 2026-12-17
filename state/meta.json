@@ -1,5 +1,5 @@
 {
- "alerts": 74,
+ "alerts": 77,
  "commands_set": true,
  "events": [
   {
@@ -825,12 +825,44 @@
    "star": false,
    "title": "Diehl Aviation Mitarbeiter (m/w/d) für den Bereich Montage/Reparatur 17.12.2026 Produktion Gilching",
    "url": "https://new.diehl.com/career/de/jobs-bewerbung/stellenboerse/vacancies/mitarbeiter-m-w-d-fuer-den-bereich-montage-reparatur"
+  },
+  {
+   "at": "2026-12-17T13:54:38+00:00",
+   "kind": "new",
+   "site": "Fraunhofer IIS",
+   "star": true,
+   "title": "Working Student / Intern / Bachelor or Master Thesis - in the field of Audio Codecs (all genders)",
+   "url": "https://iisfraunhofer.softgarden.io/job/69476113/Working-Student-Intern-Bachelor-or-Master-Thesis-in-the-field-of-Audio-Codecs-all-genders-?jobDbPVId=293830343&l=de"
+  },
+  {
+   "at": "2026-12-17T13:54:38+00:00",
+   "kind": "new",
+   "site": "Fraunhofer IIS",
+   "star": true,
+   "title": "Werkstudent*in/Praktikant*in/Bachelor- oder Masterarbeit - im Bereich Audio-Codecs (all genders)",
+   "url": "https://iisfraunhofer.softgarden.io/job/69476768/Werkstudent-in-Praktikant-in-Bachelor-oder-Masterarbeit-im-Bereich-Audio-Codecs-all-genders-?jobDbPVId=293830168&l=de"
+  },
+  {
+   "at": "2026-12-17T13:54:38+00:00",
+   "kind": "new",
+   "site": "Siemens Energy",
+   "star": false,
+   "title": "Inbetriebsetzungsingenieur (w/m/d) für Mittelspannungsantriebssysteme",
+   "url": "https://jobs.omterra.com/en_US/jobs/FolderDetail/Inbetriebsetzungsingenieur-w-m-d-f-r-Mittelspannungsantriebssysteme/309539"
+  },
+  {
+   "at": "2026-12-17T13:53:46+00:00",
+   "kind": "new",
+   "site": "Texas Instruments",
+   "star": false,
+   "title": "System / Packaging Engineer m/w/d Locations Freising, Bayern, Germany Posting Date 12/17/2026",
+   "url": "https://careers.ti.com/en/sites/CX/job/25020206?location=Germany&mode=location&sortBy=POSTING_DATES_DESC"
   }
  ],
  "last_missing_parts": [],
- "last_run": "2026-12-17T13:41:37+00:00",
+ "last_run": "2026-12-17T13:54:56+00:00",
  "last_skipped": 0,
  "last_summary_for": "2026-12-16",
- "runs": 62,
+ "runs": 63,
  "tg_offset": 297408924
 }
