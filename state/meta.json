@@ -1,5 +1,5 @@
 {
- "alerts": 52,
+ "alerts": 55,
  "commands_set": true,
  "events": [
   {
@@ -553,12 +553,28 @@
    "star": false,
    "title": "Bachelorand KI-gestützte Trace-Analyse und Testautomatisierung für Fahrzeugdaten (w/m/x)",
    "url": "https://www.bmwgroup.jobs/de/de/jobfinder/job-description.202620.html"
+  },
+  {
+   "at": "2026-12-17T10:59:33+00:00",
+   "kind": "new",
+   "site": "Analog Devices",
+   "star": false,
+   "title": "Senior Customer Quality Engineering (CQE)",
+   "url": "https://analogdevices.wd1.myworkdayjobs.com/en-US/External/job/Germany-Munich-Otl-Aicher-Strasse/Senior-Customer-Quality-Engineering--CQE-_R269830?locations=633b03df4f5d1000e7e5c5dff3800000&locations=c057160fc3ff10010d4a00c83f920000&locations=d2ea4eaa412f1001551c71e338ea0000"
+  },
+  {
+   "at": "2026-12-17T10:55:10+00:00",
+   "kind": "new",
+   "site": "Denso",
+   "star": true,
+   "title": "Automotive Electronics Hardware Engineer (m/f/d)",
+   "url": "https://jobs.smartrecruiters.com/DENSOINTERNATIONALEUROPE/744000167640614-automotive-electronics-hardware-engineer-m-f-d-"
   }
  ],
  "last_missing_parts": [],
- "last_run": "2026-12-17T10:41:07+00:00",
+ "last_run": "2026-12-17T10:59:50+00:00",
  "last_skipped": 0,
  "last_summary_for": "2026-12-16",
- "runs": 50,
+ "runs": 51,
  "tg_offset": 297408924
 }
