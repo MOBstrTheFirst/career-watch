@@ -1,5 +1,5 @@
 {
- "alerts": 111,
+ "alerts": 112,
  "commands_set": true,
  "events": [
   {
@@ -1169,12 +1169,20 @@
    "star": true,
    "title": "Werkstudent (w/m/d) Konfigurationsmanagement Turbinenschaufeln für Gasturbinen",
    "url": "https://jobs.omterra.com/en_US/jobs/FolderDetail/Werkstudent-w-m-d-Konfigurationsmanagement-Turbinenschaufeln-f-r-Gasturbinen/309568"
+  },
+  {
+   "at": "2026-12-17T20:41:15+00:00",
+   "kind": "text",
+   "site": "Thales – Ulm",
+   "star": false,
+   "title": "15 new text line(s), e.g. 514",
+   "url": "https://careers.thalesgroup.com/global/en/search-results?qcity=Ulm"
   }
  ],
  "last_missing_parts": [],
- "last_run": "2026-12-17T20:26:40+00:00",
+ "last_run": "2026-12-17T20:41:55+00:00",
  "last_skipped": 0,
  "last_summary_for": "2026-12-16",
- "runs": 91,
+ "runs": 92,
  "tg_offset": 297408924
 }
