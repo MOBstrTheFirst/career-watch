@@ -1,5 +1,5 @@
 {
- "alerts": 24,
+ "alerts": 29,
  "commands_set": true,
  "events": [
   {
@@ -233,12 +233,52 @@
    "star": false,
    "title": "Job Specialist Archive Solutions (m/w/d) Rheinmetall IT Solutions GmbH | Düsseldorf, Neckarsulm, Bremen, Unterlüß, Kassel, Kiel",
    "url": "https://www.rheinmetall.com/de/job/specialist_archive_solutions__m_w_d_/1250036"
+  },
+  {
+   "at": "2026-12-17T08:26:14+00:00",
+   "kind": "new",
+   "site": "Bosch – Stuttgart - Feuerbach",
+   "star": true,
+   "title": "Graduate Specialist Program (GSP) im Bereich dimensionelle Messtechnik (w/m/div.)",
+   "url": "https://jobs.bosch.com/en/job/REF235351V-graduate-specialist-program-gsp-im-bereich-dimensionelle-messtechnik-w-m-div"
+  },
+  {
+   "at": "2026-12-17T08:24:49+00:00",
+   "kind": "new",
+   "site": "Bosch – Stuttgart - Weilimdorf",
+   "star": false,
+   "title": "Projekteinkäufer (w/m/div.)",
+   "url": "https://jobs.bosch.com/en/job/REF303259O-projekteinkaeufer-w-m-div"
+  },
+  {
+   "at": "2026-12-17T08:25:17+00:00",
+   "kind": "possible",
+   "site": "Bosch – Gunzenhausen",
+   "star": false,
+   "title": "Konstrukteur Mechanik (w/m/div.) - befristet für 1 Jahr",
+   "url": "https://jobs.bosch.com/en/?country=de&location=Gunzenhausen"
+  },
+  {
+   "at": "2026-12-17T08:25:17+00:00",
+   "kind": "new",
+   "site": "Bosch – München - Mitte",
+   "star": false,
+   "title": "Technischer Berater Heizungstechnik SHK für die Buderus Niederlassung München (w/m/div.)",
+   "url": "https://jobs.bosch.com/en/job/REF303353X-technischer-berater-heizungstechnik-shk-fuer-die-buderus-niederlassung-muenchen-w-m-div"
+  },
+  {
+   "at": "2026-12-17T08:25:17+00:00",
+   "kind": "new",
+   "site": "Keysight – Böblingen (Baden-Württemberg)",
+   "star": false,
+   "title": "Service Tech Coordinator Req ID: 55231 Location Boeblingen, Baden-Württemberg DE Categories Services & Support Job Type Regular Refer to a friend",
+   "url": "https://jobs.keysight.com/external/jobs/55231?lang=en-us"
   }
  ],
  "last_missing_parts": [],
- "last_run": "2026-12-17T08:12:37+00:00",
+ "last_run": "2026-12-17T08:26:26+00:00",
  "last_skipped": 0,
  "last_summary_for": "2026-12-16",
- "runs": 40,
+ "runs": 41,
  "tg_offset": 297408924
 }
