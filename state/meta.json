@@ -1,11 +1,20 @@
 {
- "alerts": 0,
+ "alerts": 1,
  "commands_set": true,
- "events": [],
+ "events": [
+  {
+   "at": "2026-12-18T23:25:35+00:00",
+   "kind": "new",
+   "site": "Hensoldt",
+   "star": true,
+   "title": "Werkstudent P-8A Systems Engineering (w/m/d)",
+   "url": "https://jobs.hensoldt.net/job/F%C3%BCrstenfeldbruck-Werkstudent-P-8A-Systems-Engineering-%28wmd%29-82256/1380626355"
+  }
+ ],
  "last_missing_parts": [],
- "last_run": "2026-12-18T23:11:15+00:00",
+ "last_run": "2026-12-18T23:26:55+00:00",
  "last_skipped": 0,
  "last_summary_for": "2026-12-18",
- "runs": 1,
+ "runs": 2,
  "tg_offset": 297408924
 }
