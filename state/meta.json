@@ -1,5 +1,5 @@
 {
- "alerts": 19,
+ "alerts": 22,
  "commands_set": true,
  "events": [
   {
@@ -153,12 +153,20 @@
    "star": false,
    "title": "1 new text line(s), e.g. 3417",
    "url": "https://careers.thalesgroup.com/global/en/search-results?qcity=Ulm"
+  },
+  {
+   "at": "2026-12-18T07:23:39+00:00",
+   "kind": "new",
+   "site": "Diehl – region sites",
+   "star": true,
+   "title": "Diehl Aviation Abschlussarbeit/Masterarbeit/Studienarbeit (m/d/w) zum Thema: \"Definition eines Auslegungskriteriums für nicht rotationssymmetrische Dr",
+   "url": "https://new.diehl.com/career/de/jobs-bewerbung/stellenboerse/vacancies/abschlussarbeit-masterarbeit-studienarbeit-m-d-w-zum-thema-definition-eines-auslegungskriteriums-fuer-nicht-rotationssymmetrische-druckbehaelter"
   }
  ],
  "last_missing_parts": [],
- "last_run": "2026-12-18T07:12:30+00:00",
+ "last_run": "2026-12-18T07:24:03+00:00",
  "last_skipped": 0,
  "last_summary_for": "2026-12-17",
- "runs": 35,
+ "runs": 36,
  "tg_offset": 297408924
 }
