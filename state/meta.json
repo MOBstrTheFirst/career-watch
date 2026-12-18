@@ -1,5 +1,5 @@
 {
- "alerts": 106,
+ "alerts": 107,
  "commands_set": true,
  "events": [
   {
@@ -1081,12 +1081,20 @@
    "star": false,
    "title": "9 new text line(s), e.g. 2246",
    "url": "https://careers.thalesgroup.com/global/en/search-results?qcity=Ulm"
+  },
+  {
+   "at": "2026-12-18T18:09:40+00:00",
+   "kind": "new",
+   "site": "Applied Materials",
+   "star": false,
+   "title": "Senior Engineer Cleanliness & Contamination Control (m/f/d)",
+   "url": "https://amat.wd1.myworkdayjobs.com/en-US/External/job/HeimstettenDEU/Senior-Engineer-Cleanliness---Contamination-Control--m-f-d-_R2633783?State_Region_Province=bd89fff5ffa6440a9abeaf2c5c1dc37c"
   }
  ],
  "last_missing_parts": [],
- "last_run": "2026-12-18T17:56:46+00:00",
+ "last_run": "2026-12-18T18:11:56+00:00",
  "last_skipped": 0,
  "last_summary_for": "2026-12-17",
- "runs": 80,
+ "runs": 81,
  "tg_offset": 297408924
 }
