@@ -1,5 +1,5 @@
 {
- "alerts": 112,
+ "alerts": 113,
  "commands_set": true,
  "events": [
   {
@@ -1137,12 +1137,20 @@
    "star": false,
    "title": "17 new text line(s), e.g. 510",
    "url": "https://careers.thalesgroup.com/global/en/search-results?qcity=Ulm"
+  },
+  {
+   "at": "2026-12-18T22:32:35+00:00",
+   "kind": "new",
+   "site": "Rheinmetall",
+   "star": false,
+   "title": "Job Specialist Project Portfolio Management (m/w/d) Rheinmetall MAN Military Vehicles GmbH | München",
+   "url": "https://www.rheinmetall.com/de/job/specialist_project_portfolio_management__m_w_d_/1252475"
   }
  ],
  "last_missing_parts": [],
- "last_run": "2026-12-18T22:26:55+00:00",
+ "last_run": "2026-12-18T22:34:44+00:00",
  "last_skipped": 0,
  "last_summary_for": "2026-12-17",
- "runs": 99,
+ "runs": 100,
  "tg_offset": 297408924
 }
