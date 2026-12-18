@@ -1,5 +1,5 @@
 {
- "alerts": 5,
+ "alerts": 6,
  "commands_set": true,
  "events": [
   {
@@ -41,12 +41,52 @@
    "star": false,
    "title": "3 new text line(s), e.g. 512",
    "url": "https://careers.thalesgroup.com/global/en/search-results?qcity=Ulm"
+  },
+  {
+   "at": "2026-12-18T01:08:16+00:00",
+   "kind": "new",
+   "site": "Mercedes-Benz – Stuttgart area",
+   "star": true,
+   "title": "Werkstudent*in Projektmanagement Fahrzeug-Content und Konfiguration Mercedes-Benz Plant Sindelfingen, Sindelfingen Start from: 01.03.2027",
+   "url": "https://jobs.mercedes-benz.com/enUS/werkstudentin-projektmanagement-fahrzeug-content-und-konfiguration-252115-mer0004bzd"
+  },
+  {
+   "at": "2026-12-18T01:08:16+00:00",
+   "kind": "new",
+   "site": "Mercedes-Benz – Stuttgart area",
+   "star": true,
+   "title": "Werkstudent*in Strategische Projektleitung Antriebe Compact Cars Mercedes-Benz Plant Sindelfingen, Sindelfingen Start from: 01.02.2027",
+   "url": "https://jobs.mercedes-benz.com/enUS/werkstudentin-strategische-projektleitung-antriebe-compact-cars-252184-mer0004bzw"
+  },
+  {
+   "at": "2026-12-18T01:08:16+00:00",
+   "kind": "new",
+   "site": "Mercedes-Benz – Stuttgart area",
+   "star": true,
+   "title": "Praktikant*in Tech Communication & Executive Assistance (Pflicht-Praktikum) Mercedes-Benz AG, Stuttgart Start from: 01.03.2027",
+   "url": "https://jobs.mercedes-benz.com/enUS/praktikantin-tech-communication-and-executive-assistance-pflicht-praktikum-252245-mer0004byf"
+  },
+  {
+   "at": "2026-12-18T01:08:16+00:00",
+   "kind": "new",
+   "site": "Mercedes-Benz – Stuttgart area",
+   "star": true,
+   "title": "Werkstudent*in Betreuung Testinfrastruktur und Testing Mercedes-Benz Plant Sindelfingen, Sindelfingen Start from: 28.01.2027",
+   "url": "https://jobs.mercedes-benz.com/enUS/werkstudentin-betreuung-testinfrastruktur-und-testing-252164-mer0004bue"
+  },
+  {
+   "at": "2026-12-18T01:08:16+00:00",
+   "kind": "new",
+   "site": "Mercedes-Benz – Stuttgart area",
+   "star": false,
+   "title": "Doktorand*in für Promotion External Affairs, Market Intelligence, Trade & Geoeconomics Mercedes-Benz Group AG Headquarters, Stuttgart Start from: 01.0",
+   "url": "https://jobs.mercedes-benz.com/enUS/doktorandin-fur-promotion-external-affairs-market-intelligence-trade-and-geoeconomics-252232-mer0004bp1"
   }
  ],
  "last_missing_parts": [],
- "last_run": "2026-12-18T00:57:00+00:00",
+ "last_run": "2026-12-18T01:11:18+00:00",
  "last_skipped": 0,
  "last_summary_for": "2026-12-17",
- "runs": 8,
+ "runs": 9,
  "tg_offset": 297408924
 }
