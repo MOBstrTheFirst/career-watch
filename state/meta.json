@@ -1,5 +1,5 @@
 {
- "alerts": 12,
+ "alerts": 13,
  "commands_set": true,
  "events": [
   {
@@ -105,12 +105,20 @@
    "star": false,
    "title": "5 new text line(s), e.g. 2255",
    "url": "https://careers.thalesgroup.com/global/en/search-results?qcity=Ulm"
+  },
+  {
+   "at": "2026-12-18T06:10:17+00:00",
+   "kind": "new",
+   "site": "Mercedes-Benz – Stuttgart area",
+   "star": true,
+   "title": "Praktikant*in People Business Partner (Pflicht-Praktikum) Mercedes-Benz Plant Untertürkheim, Stuttgart Start from: 22.02.2027",
+   "url": "https://jobs.mercedes-benz.com/enUS/praktikantin-people-business-partner-pflicht-praktikum-252330-mer0004c25"
   }
  ],
  "last_missing_parts": [],
- "last_run": "2026-12-18T06:01:15+00:00",
+ "last_run": "2026-12-18T06:12:02+00:00",
  "last_skipped": 0,
  "last_summary_for": "2026-12-17",
- "runs": 30,
+ "runs": 31,
  "tg_offset": 297408924
 }
