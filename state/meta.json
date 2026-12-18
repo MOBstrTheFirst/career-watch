@@ -1,5 +1,5 @@
 {
- "alerts": 30,
+ "alerts": 32,
  "commands_set": true,
  "events": [
   {
@@ -233,12 +233,52 @@
    "star": false,
    "title": "Suche Seite 13 von 121 Ergebnissen Filter (8) Filter close Zurücksetzen Arbeitszeitmodell: Loading... Einstiegslevel: Loading... Gesellschaften: Loadi",
    "url": "https://www.rheinmetall.com/de/job/mitarbeiter_werkfeuerwehr__m_w_d_/1252391"
+  },
+  {
+   "at": "2026-12-18T08:26:37+00:00",
+   "kind": "new",
+   "site": "Siemens Energy",
+   "star": false,
+   "title": "Materials Engineer & Process Expert (f/m/d) for Additive Manufacturing (PBF-LB/M)",
+   "url": "https://jobs.omterra.com/en_US/jobs/FolderDetail/Materials-Engineer-Process-Expert-f-m-d-for-Additive-Manufacturing-PBF-LB-M/308943"
+  },
+  {
+   "at": "2026-12-18T08:26:49+00:00",
+   "kind": "possible",
+   "site": "Synopsys – Bavaria",
+   "star": true,
+   "title": "R&D Software Engineering Intern",
+   "url": "https://careers.synopsys.com/location/bavaria-jobs/44408/2921044-2951839/3"
+  },
+  {
+   "at": "2026-12-18T08:26:49+00:00",
+   "kind": "possible",
+   "site": "Synopsys – Bavaria",
+   "star": true,
+   "title": "Technical Engineering Intern - Design Verification Internship",
+   "url": "https://careers.synopsys.com/location/bavaria-jobs/44408/2921044-2951839/3"
+  },
+  {
+   "at": "2026-12-18T08:26:49+00:00",
+   "kind": "possible",
+   "site": "Synopsys – Bavaria",
+   "star": false,
+   "title": "Staff Interface IP Verification Engineer (Pre-Silicon)",
+   "url": "https://careers.synopsys.com/location/bavaria-jobs/44408/2921044-2951839/3"
+  },
+  {
+   "at": "2026-12-18T08:26:49+00:00",
+   "kind": "possible",
+   "site": "Synopsys – Bavaria",
+   "star": false,
+   "title": "Lead Cloud FinOps Engineer",
+   "url": "https://careers.synopsys.com/location/bavaria-jobs/44408/2921044-2951839/3"
   }
  ],
  "last_missing_parts": [],
- "last_run": "2026-12-18T08:11:13+00:00",
+ "last_run": "2026-12-18T08:27:06+00:00",
  "last_skipped": 0,
  "last_summary_for": "2026-12-17",
- "runs": 40,
+ "runs": 41,
  "tg_offset": 297408924
 }
