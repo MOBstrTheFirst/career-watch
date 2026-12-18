@@ -1,5 +1,5 @@
 {
- "alerts": 108,
+ "alerts": 110,
  "commands_set": true,
  "events": [
   {
@@ -1097,12 +1097,36 @@
    "star": false,
    "title": "Senior Manager Global Business Services Implementation (all genders) - EFK Fach",
    "url": "https://www.mtu.de/careers/online-job-market/s/all/all/all/all/"
+  },
+  {
+   "at": "2026-12-18T20:25:13+00:00",
+   "kind": "possible",
+   "site": "Siemens Healthineers – Bavaria",
+   "star": false,
+   "title": "Sr Software Engineer -Imaging",
+   "url": "https://careers.siemens-healthineers.com/global/en/search-results?qstate=Bavaria"
+  },
+  {
+   "at": "2026-12-18T20:25:13+00:00",
+   "kind": "possible",
+   "site": "Siemens Healthineers – Bavaria",
+   "star": false,
+   "title": "Save Sr Software Engineer -Imaging",
+   "url": "https://careers.siemens-healthineers.com/global/en/search-results?qstate=Bavaria"
+  },
+  {
+   "at": "2026-12-18T20:25:31+00:00",
+   "kind": "new",
+   "site": "Diehl – region sites",
+   "star": false,
+   "title": "Diehl Defence Fachteamleiter (m/w/d) Cyber Security Engineering 18.12.2026 Forschung/Entwicklung/Engineering Röthenbach a.d. Pegnitz",
+   "url": "https://new.diehl.com/career/de/jobs-bewerbung/stellenboerse/vacancies/fachteamleiter-m-w-d-cyber-security-engineering3"
   }
  ],
  "last_missing_parts": [],
- "last_run": "2026-12-18T20:14:13+00:00",
+ "last_run": "2026-12-18T20:29:05+00:00",
  "last_skipped": 0,
  "last_summary_for": "2026-12-17",
- "runs": 90,
+ "runs": 91,
  "tg_offset": 297408924
 }
