@@ -1,5 +1,5 @@
 {
- "alerts": 99,
+ "alerts": 100,
  "commands_set": true,
  "events": [
   {
@@ -929,12 +929,20 @@
    "star": false,
    "title": "Product Planning Manager",
    "url": "https://sec.wd3.myworkdayjobs.com/de-DE/Samsung_Careers/job/Bavaria-Towers-Munich-Germany/Product-Planning-Manager_R123130?locations=39065a4e567f0126a5c0e8b862498003"
+  },
+  {
+   "at": "2026-12-18T16:12:59+00:00",
+   "kind": "new",
+   "site": "Siemens Energy",
+   "star": false,
+   "title": "Process & Digitalization Specialist (f/m/d) - Focus: Process Excellence & Lean",
+   "url": "https://jobs.omterra.com/en_US/jobs/FolderDetail/Process-Digitalization-Specialist-f-m-d-Focus-Process-Excellence-Lean/309231"
   }
  ],
  "last_missing_parts": [],
- "last_run": "2026-12-18T15:57:17+00:00",
+ "last_run": "2026-12-18T16:13:23+00:00",
  "last_skipped": 0,
  "last_summary_for": "2026-12-17",
- "runs": 72,
+ "runs": 73,
  "tg_offset": 297408924
 }
