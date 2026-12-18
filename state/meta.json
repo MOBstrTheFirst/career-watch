@@ -1,5 +1,5 @@
 {
- "alerts": 6,
+ "alerts": 8,
  "commands_set": true,
  "events": [
   {
@@ -81,12 +81,28 @@
    "star": false,
    "title": "Doktorand*in für Promotion External Affairs, Market Intelligence, Trade & Geoeconomics Mercedes-Benz Group AG Headquarters, Stuttgart Start from: 01.0",
    "url": "https://jobs.mercedes-benz.com/enUS/doktorandin-fur-promotion-external-affairs-market-intelligence-trade-and-geoeconomics-252232-mer0004bp1"
+  },
+  {
+   "at": "2026-12-18T01:15:56+00:00",
+   "kind": "possible",
+   "site": "Siemens Healthineers – 'Bayern' label",
+   "star": false,
+   "title": "Zone Planning & Cross-Country Project Management Specialist (m/f/d)",
+   "url": "https://careers.siemens-healthineers.com/global/en/search-results?qstate=Bayern"
+  },
+  {
+   "at": "2026-12-18T01:15:56+00:00",
+   "kind": "possible",
+   "site": "Siemens Healthineers – 'Bayern' label",
+   "star": false,
+   "title": "Save Zone Planning & Cross-Country Project Management Specialist (m/f/d)",
+   "url": "https://careers.siemens-healthineers.com/global/en/search-results?qstate=Bayern"
   }
  ],
  "last_missing_parts": [],
- "last_run": "2026-12-18T01:11:18+00:00",
+ "last_run": "2026-12-18T01:17:34+00:00",
  "last_skipped": 0,
  "last_summary_for": "2026-12-17",
- "runs": 9,
+ "runs": 10,
  "tg_offset": 297408924
 }
