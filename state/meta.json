@@ -1,5 +1,5 @@
 {
- "alerts": 59,
+ "alerts": 63,
  "commands_set": true,
  "events": [
   {
@@ -505,12 +505,52 @@
    "star": true,
    "title": "Abschlussarbeit – AVAS Soundsignaturmessung und -analyse (w/m/d)",
    "url": "https://careers.audi.com/index.html?jobId=CE6634AF2C021FE1BED9FC88426ED9A1"
+  },
+  {
+   "at": "2026-12-18T11:26:37+00:00",
+   "kind": "new",
+   "site": "Bosch – Stuttgart - Feuerbach",
+   "star": false,
+   "title": "Gesundheits- und Krankenpflege (w/m/div.)",
+   "url": "https://jobs.bosch.com/en/job/REF302038V-gesundheits-und-krankenpflege-w-m-div"
+  },
+  {
+   "at": "2026-12-18T11:24:04+00:00",
+   "kind": "new",
+   "site": "Bosch – Reutlingen - Kusterdingen",
+   "star": false,
+   "title": "Anlagenbediener (m/w/div.) (befristet, REF303590V)",
+   "url": "https://jobs.bosch.com/en/job/REF303590V-anlagenbediener-m-w-div-befristet-ref303590v"
+  },
+  {
+   "at": "2026-12-18T11:24:04+00:00",
+   "kind": "new",
+   "site": "Bosch – Reutlingen - Kusterdingen",
+   "star": false,
+   "title": "Entwicklungsingenieur Siliziumkarbid-Leistungshalbleiter (w/m/div.)",
+   "url": "https://jobs.bosch.com/en/job/REF303470H-entwicklungsingenieur-siliziumkarbid-leistungshalbleiter-w-m-div"
+  },
+  {
+   "at": "2026-12-18T11:24:04+00:00",
+   "kind": "new",
+   "site": "Volkswagen Group – Porsche AG",
+   "star": true,
+   "title": "Praktikum Leichtbau Gesamtfahrzeugentwicklung",
+   "url": "https://jobs.porsche.com/index.php?ac=jobad&id=18072"
+  },
+  {
+   "at": "2026-12-18T11:25:56+00:00",
+   "kind": "new",
+   "site": "Bosch – Elchingen bei Ulm",
+   "star": true,
+   "title": "Abschlussarbeit Geometrieoptimierung an einem Triebwerksbauteil von Axialkolbeneinheiten",
+   "url": "https://jobs.bosch.com/en/job/REF303697I-abschlussarbeit-geometrieoptimierung-an-einem-triebwerksbauteil-von-axialkolbeneinheiten"
   }
  ],
  "last_missing_parts": [],
- "last_run": "2026-12-18T11:11:33+00:00",
+ "last_run": "2026-12-18T11:26:53+00:00",
  "last_skipped": 0,
  "last_summary_for": "2026-12-17",
- "runs": 52,
+ "runs": 53,
  "tg_offset": 297408924
 }
