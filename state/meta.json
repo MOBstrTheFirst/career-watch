@@ -1,5 +1,5 @@
 {
- "alerts": 13,
+ "alerts": 14,
  "commands_set": true,
  "events": [
   {
@@ -113,12 +113,28 @@
    "star": true,
    "title": "Praktikant*in People Business Partner (Pflicht-Praktikum) Mercedes-Benz Plant Untertürkheim, Stuttgart Start from: 22.02.2027",
    "url": "https://jobs.mercedes-benz.com/enUS/praktikantin-people-business-partner-pflicht-praktikum-252330-mer0004c25"
+  },
+  {
+   "at": "2026-12-18T06:38:53+00:00",
+   "kind": "new",
+   "site": "Mercedes-Benz – Stuttgart area",
+   "star": true,
+   "title": "Praktikant*in Motormechanik 4-Zylinder VAN, Luftführung & ND-Ölkreislauf (Pflicht-Praktikum) Mercedes-Benz Plant Untertürkheim, Stuttgart Start from:",
+   "url": "https://jobs.mercedes-benz.com/enUS/praktikantin-motormechanik-4-zylinder-van-luftfuhrung-and-nd-olkreislauf-pflicht-praktikum-252351-mer0004c10"
+  },
+  {
+   "at": "2026-12-18T06:38:53+00:00",
+   "kind": "new",
+   "site": "Mercedes-Benz – Stuttgart area",
+   "star": false,
+   "title": "IT Workday Extend & Orchestration Expert (d/m/w/x) Mercedes-Benz Office Campus Vaihingen, Stuttgart Start from: immediately",
+   "url": "https://jobs.mercedes-benz.com/enUS/it-workday-extend-and-orchestration-expert-dmwx-252342-mer0004axl"
   }
  ],
  "last_missing_parts": [],
- "last_run": "2026-12-18T06:27:12+00:00",
+ "last_run": "2026-12-18T06:42:09+00:00",
  "last_skipped": 0,
  "last_summary_for": "2026-12-17",
- "runs": 32,
+ "runs": 33,
  "tg_offset": 297408924
 }
