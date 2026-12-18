@@ -1,5 +1,5 @@
 {
- "alerts": 81,
+ "alerts": 83,
  "commands_set": true,
  "events": [
   {
@@ -737,12 +737,28 @@
    "star": false,
    "title": "Diehl Metering Vice President (f/m/d) Quality Management 18.12.2026 Qualitätsmanagement Ansbach, Bazanowice, Saint-Louis Cedex",
    "url": "https://new.diehl.com/career/de/jobs-bewerbung/stellenboerse/vacancies/vice-president-f-m-d-quality-management2"
+  },
+  {
+   "at": "2026-12-18T13:10:07+00:00",
+   "kind": "possible",
+   "site": "Schaeffler – Germany (newest first)",
+   "star": true,
+   "title": "Intern-Advanced Innovation Portfolio and Strategy (d/f/m) - Focus Market- and Technology Analysis",
+   "url": "https://jobs.schaeffler.com/search/?q=&optionsFacetsDD_country=DE&sortColumn=referencedate&sortDirection=desc&locale=en_US"
+  },
+  {
+   "at": "2026-12-18T13:10:54+00:00",
+   "kind": "new",
+   "site": "Aumovio (ex-Continental automotive)",
+   "star": false,
+   "title": "SiP System and Design Architect (m/f/d) Job ID: REF81747N",
+   "url": "https://jobs.aumovio.com/en/detail-page/job-detail/REF81747N-p-c0cac80f20123d6903cbcaecb92c0e48/sip-system-and-design-architect-m-f-d-?tx_conjobs_filter%5Bfilter%5D%5Blocation%5D=%7B%22title%22%3A%22Germany%22%2C%22type%22%3A%22country%22%2C%22countryCode%22%3A%22de%22%7D&tx_conjobs_filter%5BitemsPerPage%5D=100"
   }
  ],
  "last_missing_parts": [],
- "last_run": "2026-12-18T12:57:42+00:00",
+ "last_run": "2026-12-18T13:12:41+00:00",
  "last_skipped": 0,
  "last_summary_for": "2026-12-17",
- "runs": 59,
+ "runs": 60,
  "tg_offset": 297408924
 }
