@@ -1,5 +1,5 @@
 {
- "alerts": 55,
+ "alerts": 56,
  "commands_set": true,
  "events": [
   {
@@ -41,12 +41,28 @@
    "star": false,
    "title": "3 new text line(s), e.g. 2236",
    "url": "https://careers.thalesgroup.com/global/en/search-results?qcity=Ulm"
+  },
+  {
+   "at": "2026-12-19T08:24:57+00:00",
+   "kind": "possible",
+   "site": "Synopsys – Bavaria",
+   "star": true,
+   "title": "Summer 2027: R&D Intern - AI-Driven FPGA",
+   "url": "https://careers.synopsys.com/location/bavaria-jobs/44408/2921044-2951839/3"
+  },
+  {
+   "at": "2026-12-19T08:24:57+00:00",
+   "kind": "possible",
+   "site": "Synopsys – Bavaria",
+   "star": false,
+   "title": "R&D Engineering Architect",
+   "url": "https://careers.synopsys.com/location/bavaria-jobs/44408/2921044-2951839/3"
   }
  ],
  "last_missing_parts": [],
- "last_run": "2026-12-19T08:11:43+00:00",
+ "last_run": "2026-12-19T08:26:27+00:00",
  "last_skipped": 0,
  "last_summary_for": "2026-12-18",
- "runs": 40,
+ "runs": 41,
  "tg_offset": 297408924
 }
