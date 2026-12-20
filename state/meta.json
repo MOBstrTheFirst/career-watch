@@ -1,11 +1,20 @@
 {
- "alerts": 0,
+ "alerts": 1,
  "commands_set": true,
- "events": [],
+ "events": [
+  {
+   "at": "2026-12-20T23:23:57+00:00",
+   "kind": "new",
+   "site": "ZF Friedrichshafen – Germany (newest first)",
+   "star": false,
+   "title": "Projektleiter Entwicklung Inverter - Lieferantensteuerung (m/w/d)",
+   "url": "https://jobs.zf.com/job/Friedrichshafen-Projektleiter-Entwicklung-Inverter-Lieferantensteuerung-%28mwd%29-BW-88046/1467010933"
+  }
+ ],
  "last_missing_parts": [],
- "last_run": "2026-12-20T23:11:18+00:00",
+ "last_run": "2026-12-20T23:28:18+00:00",
  "last_skipped": 0,
  "last_summary_for": "2026-12-20",
- "runs": 1,
+ "runs": 2,
  "tg_offset": 297408924
 }
