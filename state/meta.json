@@ -1,5 +1,5 @@
 {
- "alerts": 86,
+ "alerts": 87,
  "commands_set": true,
  "events": [
   {
@@ -985,12 +985,20 @@
    "star": false,
    "title": "Senior SAP Consultant für die Einzelfertigung - S/4HANA (w/m/div.)",
    "url": "https://jobs.bosch.com/en/?country=de&location=Gunzenhausen"
+  },
+  {
+   "at": "2026-12-21T17:38:55+00:00",
+   "kind": "new",
+   "site": "Knorr-Bremse – Germany (newest first)",
+   "star": false,
+   "title": "RAIL | GROWTH BEYOND - AI Transformation & Delivery Project Manager",
+   "url": "https://careers.knorr-bremse.com/job/M%C3%BCnchen-RAIL-GROWTH-BEYOND-AI-Transformation-&-Delivery-Project-Manager-80809/1468382533"
   }
  ],
  "last_missing_parts": [],
- "last_run": "2026-12-21T17:28:00+00:00",
+ "last_run": "2026-12-21T17:42:01+00:00",
  "last_skipped": 0,
  "last_summary_for": "2026-12-20",
- "runs": 79,
+ "runs": 80,
  "tg_offset": 297408924
 }
