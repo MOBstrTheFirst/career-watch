@@ -1,5 +1,5 @@
 {
- "alerts": 9,
+ "alerts": 10,
  "commands_set": true,
  "events": [
   {
@@ -73,12 +73,20 @@
    "star": true,
    "title": "Werkstudent*in Energieversorgung Bordnetz Integration und Test Mercedes-Benz Plant Sindelfingen, Sindelfingen Start from: 01.02.2027",
    "url": "https://jobs.mercedes-benz.com/enUS/werkstudentin-energieversorgung-bordnetz-integration-und-test-252632-mer0004bf8"
+  },
+  {
+   "at": "2026-12-21T07:24:18+00:00",
+   "kind": "new",
+   "site": "Mercedes-Benz – Stuttgart area",
+   "star": true,
+   "title": "Praktikant*in Leitung Center Motoren (Pflicht-Praktikum) Mercedes-Benz Plant Untertürkheim, Stuttgart Start from: 03.05.2027",
+   "url": "https://jobs.mercedes-benz.com/enUS/praktikantin-leitung-center-motoren-pflicht-praktikum-252647-mer0004c0f"
   }
  ],
  "last_missing_parts": [],
- "last_run": "2026-12-21T07:10:57+00:00",
+ "last_run": "2026-12-21T07:29:14+00:00",
  "last_skipped": 0,
  "last_summary_for": "2026-12-20",
- "runs": 36,
+ "runs": 37,
  "tg_offset": 297408924
 }
