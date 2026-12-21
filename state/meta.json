@@ -1,5 +1,5 @@
 {
- "alerts": 54,
+ "alerts": 55,
  "commands_set": true,
  "events": [
   {
@@ -633,12 +633,36 @@
    "star": false,
    "title": "Systemadministrator (w/m/d) OMNIVISE T3000",
    "url": "https://jobs.omterra.com/en_US/jobs/FolderDetail/Systemadministrator-w-m-d-OMNIVISE-T3000/308994"
+  },
+  {
+   "at": "2026-12-21T12:25:29+00:00",
+   "kind": "possible",
+   "site": "Synopsys – Bavaria",
+   "star": true,
+   "title": "Software Engineering Internship – CI/CD & Build Automation (End of studies internship)",
+   "url": "https://careers.synopsys.com/location/bavaria-jobs/44408/2921044-2951839/3"
+  },
+  {
+   "at": "2026-12-21T12:25:29+00:00",
+   "kind": "possible",
+   "site": "Synopsys – Bavaria",
+   "star": true,
+   "title": "Summer Intern Technical-Engineering | 2027",
+   "url": "https://careers.synopsys.com/location/bavaria-jobs/44408/2921044-2951839/3"
+  },
+  {
+   "at": "2026-12-21T12:25:29+00:00",
+   "kind": "possible",
+   "site": "Synopsys – Bavaria",
+   "star": false,
+   "title": "ASIC Verification, Principal Engineer",
+   "url": "https://careers.synopsys.com/location/bavaria-jobs/44408/2921044-2951839/3"
   }
  ],
  "last_missing_parts": [],
- "last_run": "2026-12-21T12:12:36+00:00",
+ "last_run": "2026-12-21T12:26:22+00:00",
  "last_skipped": 0,
  "last_summary_for": "2026-12-20",
- "runs": 57,
+ "runs": 58,
  "tg_offset": 297408924
 }
