@@ -1,5 +1,5 @@
 {
- "alerts": 88,
+ "alerts": 89,
  "commands_set": true,
  "events": [
   {
@@ -1001,12 +1001,44 @@
    "star": false,
    "title": "9 new text line(s), e.g. 339",
    "url": "https://careers.thalesgroup.com/global/en/search-results?qcity=Ulm"
+  },
+  {
+   "at": "2026-12-21T19:11:28+00:00",
+   "kind": "possible",
+   "site": "Infineon Technologies – Stuttgart/Ditzingen + Ettlingen",
+   "star": false,
+   "title": "2. Principal Software Test Engineer",
+   "url": "https://jobs.infineon.com/careers?domain=infineon.com&location=Stuttgart%2C%20Germany&sort_by=timestamp"
+  },
+  {
+   "at": "2026-12-21T19:11:28+00:00",
+   "kind": "possible",
+   "site": "Infineon Technologies – Stuttgart/Ditzingen + Ettlingen",
+   "star": false,
+   "title": "3. Firmware Engineer",
+   "url": "https://jobs.infineon.com/careers?domain=infineon.com&location=Stuttgart%2C%20Germany&sort_by=timestamp"
+  },
+  {
+   "at": "2026-12-21T19:11:28+00:00",
+   "kind": "possible",
+   "site": "Infineon Technologies – Stuttgart/Ditzingen + Ettlingen",
+   "star": false,
+   "title": "4. Ethernet Engineer",
+   "url": "https://jobs.infineon.com/careers?domain=infineon.com&location=Stuttgart%2C%20Germany&sort_by=timestamp"
+  },
+  {
+   "at": "2026-12-21T19:11:28+00:00",
+   "kind": "possible",
+   "site": "Infineon Technologies – Stuttgart/Ditzingen + Ettlingen",
+   "star": false,
+   "title": "5. Senior Software Test Engineer",
+   "url": "https://jobs.infineon.com/careers?domain=infineon.com&location=Stuttgart%2C%20Germany&sort_by=timestamp"
   }
  ],
  "last_missing_parts": [],
- "last_run": "2026-12-21T18:57:49+00:00",
+ "last_run": "2026-12-21T19:11:55+00:00",
  "last_skipped": 0,
  "last_summary_for": "2026-12-20",
- "runs": 85,
+ "runs": 86,
  "tg_offset": 297408924
 }
