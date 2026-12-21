@@ -1,5 +1,5 @@
 {
- "alerts": 6,
+ "alerts": 7,
  "commands_set": true,
  "events": [
   {
@@ -49,12 +49,20 @@
    "star": true,
    "title": "Praktikum Lieferantenqualität Fahr- & Antriebssysteme",
    "url": "https://jobs.porsche.com/index.php?ac=jobad&id=22492"
+  },
+  {
+   "at": "2026-12-21T06:38:42+00:00",
+   "kind": "new",
+   "site": "Mercedes-Benz – Stuttgart area",
+   "star": true,
+   "title": "Intern Robotics Mercedes-Benz Plant Sindelfingen, Sindelfingen Start from: 15.03.2027",
+   "url": "https://jobs.mercedes-benz.com/enUS/intern-robotics-252612-mer0004c34"
   }
  ],
  "last_missing_parts": [],
- "last_run": "2026-12-21T06:26:23+00:00",
+ "last_run": "2026-12-21T06:43:45+00:00",
  "last_skipped": 0,
  "last_summary_for": "2026-12-20",
- "runs": 33,
+ "runs": 34,
  "tg_offset": 297408924
 }
