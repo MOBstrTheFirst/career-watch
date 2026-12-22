@@ -1,5 +1,5 @@
 {
- "alerts": 135,
+ "alerts": 151,
  "commands_set": true,
  "events": [
   {
@@ -801,12 +801,36 @@
    "star": false,
    "title": "1 new text line(s), e.g. Recommendations loading",
    "url": "https://careers.thalesgroup.com/global/en/search-results?qcity=Ulm"
+  },
+  {
+   "at": "2026-12-22T14:58:59+00:00",
+   "kind": "text",
+   "site": "Siemens Healthineers – Baden-Württemberg",
+   "star": true,
+   "title": "4 new text line(s), e.g. Pflichtpraktikum - Strategy ServiceLine Support",
+   "url": "https://careers.siemens-healthineers.com/global/en/search-results?qstate=Baden-W%C3%BCrttemberg"
+  },
+  {
+   "at": "2026-12-22T14:55:59+00:00",
+   "kind": "new",
+   "site": "Diehl – region sites",
+   "star": false,
+   "title": "Diehl Defence AI Platform Engineer (m/w/d) 22.12.2026 Informationstechnologie Nonnweiler, Röthenbach a.d. Pegnitz, Überlingen am Bodensee, Markdorf",
+   "url": "https://new.diehl.com/career/de/jobs-bewerbung/stellenboerse/vacancies/ai-platform-engineer-m-w-d"
+  },
+  {
+   "at": "2026-12-22T14:55:59+00:00",
+   "kind": "text",
+   "site": "Thales – Ulm",
+   "star": true,
+   "title": "22 new text line(s), e.g. A Joint Venture between Thales (67%) and Leonardo (33%), Thales Alenia Space is a global space manuf",
+   "url": "https://careers.thalesgroup.com/global/en/search-results?qcity=Ulm"
   }
  ],
  "last_missing_parts": [],
- "last_run": "2026-12-22T14:43:41+00:00",
+ "last_run": "2026-12-22T14:59:15+00:00",
  "last_skipped": 0,
  "last_summary_for": "2026-12-21",
- "runs": 67,
+ "runs": 68,
  "tg_offset": 297408924
 }
