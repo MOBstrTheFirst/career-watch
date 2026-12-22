@@ -1,5 +1,5 @@
 {
- "alerts": 30,
+ "alerts": 31,
  "commands_set": true,
  "events": [
   {
@@ -33,12 +33,36 @@
    "star": false,
    "title": "1 new text line(s), e.g. 3392",
    "url": "https://careers.thalesgroup.com/global/en/search-results?qcity=Ulm"
+  },
+  {
+   "at": "2026-12-22T02:24:42+00:00",
+   "kind": "possible",
+   "site": "Fraunhofer (central portal) – Stuttgart",
+   "star": true,
+   "title": "Studentische Hilfskraft (m/w/d) - Robotik Team sucht Verstärkung für die Konstruktion",
+   "url": "https://jobs.fraunhofer.de/search/?q=&locationsearch=Stuttgart&sortColumn=referencedate&sortDirection=desc"
+  },
+  {
+   "at": "2026-12-22T02:24:42+00:00",
+   "kind": "possible",
+   "site": "Fraunhofer (central portal) – Stuttgart",
+   "star": true,
+   "title": "Studentische Hilfskraft (m/w/d) - Konstruktion, Aufbau und Erprobung von Outdoor-Robotern",
+   "url": "https://jobs.fraunhofer.de/search/?q=&locationsearch=Stuttgart&sortColumn=referencedate&sortDirection=desc"
+  },
+  {
+   "at": "2026-12-22T02:24:42+00:00",
+   "kind": "possible",
+   "site": "Fraunhofer (central portal) – Stuttgart",
+   "star": true,
+   "title": "Abschlussarbeit - Dynamische Pfadplanung für die Flächenabdeckung mit mobilen Outdoor-Robotern",
+   "url": "https://jobs.fraunhofer.de/search/?q=&locationsearch=Stuttgart&sortColumn=referencedate&sortDirection=desc"
   }
  ],
  "last_missing_parts": [],
- "last_run": "2026-12-22T02:11:50+00:00",
+ "last_run": "2026-12-22T02:28:59+00:00",
  "last_skipped": 0,
  "last_summary_for": "2026-12-21",
- "runs": 14,
+ "runs": 15,
  "tg_offset": 297408924
 }
