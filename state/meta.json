@@ -1,5 +1,5 @@
 {
- "alerts": 171,
+ "alerts": 172,
  "commands_set": true,
  "events": [
   {
@@ -897,12 +897,20 @@
    "star": false,
    "title": "Diehl Defence IAM Architect / Identity & Access Management Architect (m/w/d) 22.12.2026 Informationstechnologie Laupheim, Nonnweiler, Röthenbach a.d.",
    "url": "https://new.diehl.com/career/de/jobs-bewerbung/stellenboerse/vacancies/iam-architect-identity-access-management-architect-m-w-d2"
+  },
+  {
+   "at": "2026-12-22T16:13:16+00:00",
+   "kind": "new",
+   "site": "Rohde & Schwarz",
+   "star": false,
+   "title": "Head of Material & Supplier Quality - Production Material (m/w/d)",
+   "url": "https://www.rohde-schwarz.com/de/karriere/stellenangebote/head-of-material-supplier-quality-production-material-m-w-d_251563-1707521.html"
   }
  ],
  "last_missing_parts": [],
- "last_run": "2026-12-22T15:59:12+00:00",
+ "last_run": "2026-12-22T16:13:30+00:00",
  "last_skipped": 0,
  "last_summary_for": "2026-12-21",
- "runs": 72,
+ "runs": 73,
  "tg_offset": 297408924
 }
