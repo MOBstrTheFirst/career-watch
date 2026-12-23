@@ -1,5 +1,5 @@
 {
- "alerts": 51,
+ "alerts": 52,
  "commands_set": true,
  "events": [
   {
@@ -593,12 +593,28 @@
    "star": false,
    "title": "Software Architect Scale AI (f/m/d)",
    "url": "https://jobs.omterra.com/en_US/jobs/FolderDetail/Software-Architect-Scale-AI-f-m-d/304640"
+  },
+  {
+   "at": "2026-12-23T18:10:51+00:00",
+   "kind": "new",
+   "site": "Rohde & Schwarz",
+   "star": true,
+   "title": "Praktikant/Werkstudent Founder's Associate (m/w/d)",
+   "url": "https://www.rohde-schwarz.com/de/karriere/stellenangebote/praktikant-werkstudent-founder-s-associate-m-w-d_251563-1739139.html"
+  },
+  {
+   "at": "2026-12-23T18:10:51+00:00",
+   "kind": "new",
+   "site": "Rohde & Schwarz",
+   "star": true,
+   "title": "Werkstudent im Bereich Open Source Intelligence (m/w/d)",
+   "url": "https://www.rohde-schwarz.com/de/karriere/stellenangebote/werkstudent-im-bereich-open-source-intelligence-m-w-d_251563-1739137.html"
   }
  ],
  "last_missing_parts": [],
- "last_run": "2026-12-23T18:03:22+00:00",
+ "last_run": "2026-12-23T18:11:04+00:00",
  "last_skipped": 0,
  "last_summary_for": "2026-12-22",
- "runs": 81,
+ "runs": 82,
  "tg_offset": 297408924
 }
