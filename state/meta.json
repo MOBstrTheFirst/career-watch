@@ -1,11 +1,36 @@
 {
- "alerts": 0,
+ "alerts": 2,
  "commands_set": true,
- "events": [],
+ "events": [
+  {
+   "at": "2026-12-23T23:23:42+00:00",
+   "kind": "possible",
+   "site": "Mercedes-Benz – Stuttgart area",
+   "star": true,
+   "title": "Internship (207)",
+   "url": "https://jobs.mercedes-benz.com/enUS?enUS=&PositionLocation.Distance=%2250%22&PositionLocation=%221107850%22"
+  },
+  {
+   "at": "2026-12-23T23:25:54+00:00",
+   "kind": "new",
+   "site": "Hensoldt",
+   "star": true,
+   "title": "Werkstudent im Bereich Qualitätsmanagement (w/m/d)",
+   "url": "https://jobs.hensoldt.net/job/Oberkochen-Werkstudent-im-Bereich-Qualit%C3%A4tsmanagement-%28wmd%29-73447/1381179655"
+  },
+  {
+   "at": "2026-12-23T23:25:54+00:00",
+   "kind": "new",
+   "site": "Hensoldt",
+   "star": true,
+   "title": "Werkstudent - Informatik / Web-Entwicklung I T-Services P-8A (w/m/d)",
+   "url": "https://jobs.hensoldt.net/job/Wurster-Nordseek%C3%BCste-Werkstudent-Informatik-Web-Entwicklung-I-T-Services-P-8A-%28wmd%29-27639/1381248255"
+  }
+ ],
  "last_missing_parts": [],
- "last_run": "2026-12-23T23:12:20+00:00",
+ "last_run": "2026-12-23T23:26:48+00:00",
  "last_skipped": 0,
  "last_summary_for": "2026-12-23",
- "runs": 1,
+ "runs": 2,
  "tg_offset": 297408924
 }
