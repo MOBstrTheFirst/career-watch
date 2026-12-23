@@ -1,5 +1,5 @@
 {
- "alerts": 41,
+ "alerts": 42,
  "commands_set": true,
  "events": [
   {
@@ -457,12 +457,36 @@
    "star": false,
    "title": "2 new text line(s), e.g. 608",
    "url": "https://careers.thalesgroup.com/global/en/search-results?qcity=Ulm"
+  },
+  {
+   "at": "2026-12-23T12:40:27+00:00",
+   "kind": "possible",
+   "site": "Synopsys – Bavaria",
+   "star": false,
+   "title": "Applications Engineering, Staff Engineer STA PrimeTime",
+   "url": "https://careers.synopsys.com/location/bavaria-jobs/44408/2921044-2951839/3"
+  },
+  {
+   "at": "2026-12-23T12:40:27+00:00",
+   "kind": "possible",
+   "site": "Synopsys – Bavaria",
+   "star": false,
+   "title": "Sr Software Engineer, EDA R&D",
+   "url": "https://careers.synopsys.com/location/bavaria-jobs/44408/2921044-2951839/3"
+  },
+  {
+   "at": "2026-12-23T12:40:27+00:00",
+   "kind": "possible",
+   "site": "Synopsys – Bavaria",
+   "star": false,
+   "title": "Staff Applications Engineer, Emulation & Prototyping",
+   "url": "https://careers.synopsys.com/location/bavaria-jobs/44408/2921044-2951839/3"
   }
  ],
  "last_missing_parts": [],
- "last_run": "2026-12-23T12:26:48+00:00",
+ "last_run": "2026-12-23T12:41:56+00:00",
  "last_skipped": 0,
  "last_summary_for": "2026-12-22",
- "runs": 58,
+ "runs": 59,
  "tg_offset": 297408924
 }
