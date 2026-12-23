@@ -1,5 +1,5 @@
 {
- "alerts": 17,
+ "alerts": 19,
  "commands_set": true,
  "events": [
   {
@@ -161,12 +161,36 @@
    "star": false,
    "title": "2 new text line(s), e.g. SG-05",
    "url": "https://careers.thalesgroup.com/global/en/search-results?qcity=Ulm"
+  },
+  {
+   "at": "2026-12-23T08:39:20+00:00",
+   "kind": "new",
+   "site": "Volkswagen Group – Porsche AG",
+   "star": true,
+   "title": "Praktikant (m/w/d) AI-Engineering im Bereich Connected Car und Infotainment Testing",
+   "url": "https://jobs.porsche.com/index.php?ac=jobad&id=19529"
+  },
+  {
+   "at": "2026-12-23T08:39:20+00:00",
+   "kind": "new",
+   "site": "Mercedes-Benz – Stuttgart area",
+   "star": true,
+   "title": "Praktikant*in Operating Model (Pflicht-Praktikum) Mercedes-Benz Office Campus Vaihingen, Stuttgart Start from: 01.03.2027",
+   "url": "https://jobs.mercedes-benz.com/enUS/praktikantin-operating-model-pflicht-praktikum-253265-mer0004c7n"
+  },
+  {
+   "at": "2026-12-23T08:39:20+00:00",
+   "kind": "new",
+   "site": "Mercedes-Benz – Stuttgart area",
+   "star": true,
+   "title": "Werkstudent*in Leergutmanagement Mercedes-Benz Plant Sindelfingen, Sindelfingen Start from: 03.02.2027",
+   "url": "https://jobs.mercedes-benz.com/enUS/werkstudentin-leergutmanagement-253294-mer0004c66"
   }
  ],
  "last_missing_parts": [],
- "last_run": "2026-12-23T08:26:58+00:00",
+ "last_run": "2026-12-23T08:42:15+00:00",
  "last_skipped": 0,
  "last_summary_for": "2026-12-22",
- "runs": 41,
+ "runs": 42,
  "tg_offset": 297408924
 }
