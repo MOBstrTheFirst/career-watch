@@ -1,5 +1,5 @@
 {
- "alerts": 56,
+ "alerts": 57,
  "commands_set": true,
  "events": [
   {
@@ -641,12 +641,20 @@
    "star": false,
    "title": "5 new text line(s), e.g. 307",
    "url": "https://careers.thalesgroup.com/global/en/search-results?qcity=Ulm"
+  },
+  {
+   "at": "2026-12-23T20:55:13+00:00",
+   "kind": "possible",
+   "site": "Synopsys – Bavaria",
+   "star": false,
+   "title": "R&D Engineering , Sr Architect",
+   "url": "https://careers.synopsys.com/location/bavaria-jobs/44408/2921044-2951839/3"
   }
  ],
  "last_missing_parts": [],
- "last_run": "2026-12-23T20:41:12+00:00",
+ "last_run": "2026-12-23T20:57:09+00:00",
  "last_skipped": 0,
  "last_summary_for": "2026-12-22",
- "runs": 92,
+ "runs": 93,
  "tg_offset": 297408924
 }
