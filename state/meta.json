@@ -1,5 +1,5 @@
 {
- "alerts": 10,
+ "alerts": 11,
  "commands_set": true,
  "events": [
   {
@@ -97,12 +97,28 @@
    "star": false,
    "title": "1 new text line(s), e.g. 2216",
    "url": "https://careers.thalesgroup.com/global/en/search-results?qcity=Ulm"
+  },
+  {
+   "at": "2026-12-24T08:25:06+00:00",
+   "kind": "possible",
+   "site": "Synopsys – Bavaria",
+   "star": true,
+   "title": "AI Agent & EDA Support Automation Intern",
+   "url": "https://careers.synopsys.com/location/bavaria-jobs/44408/2921044-2951839/3"
+  },
+  {
+   "at": "2026-12-24T08:25:06+00:00",
+   "kind": "possible",
+   "site": "Synopsys – Bavaria",
+   "star": false,
+   "title": "Engineering Manager, Embedded Memory Design",
+   "url": "https://careers.synopsys.com/location/bavaria-jobs/44408/2921044-2951839/3"
   }
  ],
  "last_missing_parts": [],
- "last_run": "2026-12-24T08:11:22+00:00",
+ "last_run": "2026-12-24T08:26:44+00:00",
  "last_skipped": 0,
  "last_summary_for": "2026-12-23",
- "runs": 39,
+ "runs": 40,
  "tg_offset": 297408924
 }
