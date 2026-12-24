@@ -1,5 +1,5 @@
 {
- "alerts": 17,
+ "alerts": 18,
  "commands_set": true,
  "events": [
   {
@@ -169,12 +169,28 @@
    "star": true,
    "title": "Werkstudent*in/Praktikant*in - zur Unterstützung unserer „Smart Connectivity“ Projekte in der Abteilung Wireless Systems & Standardization (all gender",
    "url": "https://iisfraunhofer.softgarden.io/job/68910206/Werkstudent-in-Praktikant-in-zur-Unterst%C3%BCtzung-unserer-%E2%80%9ESmart-Connectivity%E2%80%9C-Projekte-in-der-Abteilung-Wireless-Systems-Standardization-all-genders-?jobDbPVId=294501623&l=de"
+  },
+  {
+   "at": "2026-12-24T16:39:54+00:00",
+   "kind": "possible",
+   "site": "Synopsys – Bavaria",
+   "star": true,
+   "title": "Application Engineering Internship",
+   "url": "https://careers.synopsys.com/location/bavaria-jobs/44408/2921044-2951839/3"
+  },
+  {
+   "at": "2026-12-24T16:39:54+00:00",
+   "kind": "possible",
+   "site": "Synopsys – Bavaria",
+   "star": false,
+   "title": "Senior to Principal SerDes System Engineer",
+   "url": "https://careers.synopsys.com/location/bavaria-jobs/44408/2921044-2951839/3"
   }
  ],
  "last_missing_parts": [],
- "last_run": "2026-12-24T16:26:21+00:00",
+ "last_run": "2026-12-24T16:41:21+00:00",
  "last_skipped": 0,
  "last_summary_for": "2026-12-23",
- "runs": 73,
+ "runs": 74,
  "tg_offset": 297408924
 }
