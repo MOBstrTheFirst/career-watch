@@ -1,5 +1,5 @@
 {
- "alerts": 11,
+ "alerts": 12,
  "commands_set": true,
  "events": [
   {
@@ -193,12 +193,36 @@
    "star": true,
    "title": "Praktikant (m/w/d) im Bereich AI / Data Mining / Big Data / Datenanalyse (SoSe 2027)",
    "url": "https://careers.agcocorp.com/job/Marktoberdorf-Praktikant-%28mwd%29-im-Bereich-AI-Data-Mining-Big-Data-Datenanalyse-%28SoSe-2027%29/1424804200"
+  },
+  {
+   "at": "2026-12-25T08:24:43+00:00",
+   "kind": "possible",
+   "site": "Synopsys – Bavaria",
+   "star": true,
+   "title": "Summer 2027: Engineering Documentation and AI Automation Internship (16-Month Co-op)",
+   "url": "https://careers.synopsys.com/location/bavaria-jobs/44408/2921044-2951839/3"
+  },
+  {
+   "at": "2026-12-25T08:24:43+00:00",
+   "kind": "possible",
+   "site": "Synopsys – Bavaria",
+   "star": false,
+   "title": "FPGA Design and Test Engineer, Sr Staff",
+   "url": "https://careers.synopsys.com/location/bavaria-jobs/44408/2921044-2951839/3"
+  },
+  {
+   "at": "2026-12-25T08:24:43+00:00",
+   "kind": "possible",
+   "site": "Synopsys – Bavaria",
+   "star": false,
+   "title": "ASIC Physical Design, Staff Engineer",
+   "url": "https://careers.synopsys.com/location/bavaria-jobs/44408/2921044-2951839/3"
   }
  ],
  "last_missing_parts": [],
- "last_run": "2026-12-25T08:11:35+00:00",
+ "last_run": "2026-12-25T08:26:23+00:00",
  "last_skipped": 0,
  "last_summary_for": "2026-12-24",
- "runs": 39,
+ "runs": 40,
  "tg_offset": 297408924
 }
