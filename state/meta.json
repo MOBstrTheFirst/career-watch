@@ -1,5 +1,5 @@
 {
- "alerts": 24,
+ "alerts": 25,
  "commands_set": true,
  "events": [
   {
@@ -17,12 +17,36 @@
    "star": false,
    "title": "Teamleiter (w/m/d)",
    "url": "https://jobs.omterra.com/en_US/jobs/FolderDetail/Teamleiter-w-m-d/308735"
+  },
+  {
+   "at": "2026-12-26T19:26:08+00:00",
+   "kind": "possible",
+   "site": "Infineon Technologies – Stuttgart/Ditzingen + Ettlingen",
+   "star": false,
+   "title": "2. Senior Staff Engineer",
+   "url": "https://jobs.infineon.com/careers?domain=infineon.com&location=Stuttgart%2C%20Germany&sort_by=timestamp"
+  },
+  {
+   "at": "2026-12-26T19:26:08+00:00",
+   "kind": "possible",
+   "site": "Infineon Technologies – Stuttgart/Ditzingen + Ettlingen",
+   "star": false,
+   "title": "4. Principal Software Test Engineer",
+   "url": "https://jobs.infineon.com/careers?domain=infineon.com&location=Stuttgart%2C%20Germany&sort_by=timestamp"
+  },
+  {
+   "at": "2026-12-26T19:26:08+00:00",
+   "kind": "possible",
+   "site": "Infineon Technologies – Stuttgart/Ditzingen + Ettlingen",
+   "star": false,
+   "title": "5. Firmware Engineer",
+   "url": "https://jobs.infineon.com/careers?domain=infineon.com&location=Stuttgart%2C%20Germany&sort_by=timestamp"
   }
  ],
  "last_missing_parts": [],
- "last_run": "2026-12-26T19:11:38+00:00",
+ "last_run": "2026-12-26T19:26:24+00:00",
  "last_skipped": 0,
  "last_summary_for": "2026-12-25",
- "runs": 85,
+ "runs": 86,
  "tg_offset": 297408924
 }
