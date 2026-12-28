@@ -1,5 +1,5 @@
 {
- "alerts": 6,
+ "alerts": 7,
  "commands_set": true,
  "events": [
   {
@@ -57,14 +57,52 @@
    "star": false,
    "title": "1 new text line(s), e.g. 2658",
    "url": "https://careers.thalesgroup.com/global/en/search-results?qcity=Ulm"
+  },
+  {
+   "at": "2026-12-28T13:59:34+00:00",
+   "kind": "possible",
+   "site": "Infineon Technologies – Munich/Neubiberg (+Augsburg, 80 km radius)",
+   "star": false,
+   "title": "1. Data Scientist",
+   "url": "https://jobs.infineon.com/careers?domain=infineon.com&location=Neubiberg%2C%20Germany&sort_by=timestamp"
+  },
+  {
+   "at": "2026-12-28T13:59:34+00:00",
+   "kind": "possible",
+   "site": "Infineon Technologies – Munich/Neubiberg (+Augsburg, 80 km radius)",
+   "star": false,
+   "title": "2. Software Engineer",
+   "url": "https://jobs.infineon.com/careers?domain=infineon.com&location=Neubiberg%2C%20Germany&sort_by=timestamp"
+  },
+  {
+   "at": "2026-12-28T13:59:34+00:00",
+   "kind": "possible",
+   "site": "Infineon Technologies – Munich/Neubiberg (+Augsburg, 80 km radius)",
+   "star": false,
+   "title": "3. Machine Learning Engineer",
+   "url": "https://jobs.infineon.com/careers?domain=infineon.com&location=Neubiberg%2C%20Germany&sort_by=timestamp"
+  },
+  {
+   "at": "2026-12-28T13:59:34+00:00",
+   "kind": "possible",
+   "site": "Infineon Technologies – Munich/Neubiberg (+Augsburg, 80 km radius)",
+   "star": false,
+   "title": "4. Senior Data Scientist",
+   "url": "https://jobs.infineon.com/careers?domain=infineon.com&location=Neubiberg%2C%20Germany&sort_by=timestamp"
+  },
+  {
+   "at": "2026-12-28T13:59:34+00:00",
+   "kind": "possible",
+   "site": "Infineon Technologies – Munich/Neubiberg (+Augsburg, 80 km radius)",
+   "star": false,
+   "title": "5. Engineer AI Solutions",
+   "url": "https://jobs.infineon.com/careers?domain=infineon.com&location=Neubiberg%2C%20Germany&sort_by=timestamp"
   }
  ],
- "last_missing_parts": [
-  1
- ],
- "last_run": "2026-12-28T13:56:25+00:00",
+ "last_missing_parts": [],
+ "last_run": "2026-12-28T14:02:15+00:00",
  "last_skipped": 0,
  "last_summary_for": "2026-12-27",
- "runs": 62,
+ "runs": 63,
  "tg_offset": 297408924
 }
