@@ -1,5 +1,5 @@
 {
- "alerts": 12,
+ "alerts": 13,
  "commands_set": true,
  "events": [
   {
@@ -113,12 +113,20 @@
    "star": false,
    "title": "Software Engineer II, Full Stack, Google Core",
    "url": "https://www.google.com/about/careers/applications/jobs/results/jobs/results/112532942030283462-software-engineer-ii-full-stack-google-core?location=Munich%2C+Germany&sort_by=date"
+  },
+  {
+   "at": "2026-12-29T12:41:39+00:00",
+   "kind": "possible",
+   "site": "MTU Aero Engines",
+   "star": false,
+   "title": "L2 NDT Inspector (all genders)",
+   "url": "https://www.mtu.de/careers/online-job-market/s/all/all/all/all/"
   }
  ],
  "last_missing_parts": [],
- "last_run": "2026-12-29T12:29:45+00:00",
+ "last_run": "2026-12-29T12:41:54+00:00",
  "last_skipped": 0,
  "last_summary_for": "2026-12-28",
- "runs": 57,
+ "runs": 58,
  "tg_offset": 297408924
 }
