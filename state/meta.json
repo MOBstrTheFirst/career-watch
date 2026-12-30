@@ -1,5 +1,5 @@
 {
- "alerts": 12,
+ "alerts": 13,
  "commands_set": true,
  "events": [
   {
@@ -81,12 +81,20 @@
    "star": true,
    "title": "Masterarbeit Smart Temperature Estimation in High Performance Brake Systems",
    "url": "https://jobs.bosch.com/en/?country=de&location=Abstatt%20bei%20Stuttgart"
+  },
+  {
+   "at": "2026-12-30T11:42:18+00:00",
+   "kind": "new",
+   "site": "Fraunhofer (central portal) – Stuttgart",
+   "star": true,
+   "title": "Abschlussarbeit: Automatisierte Montage von Multikoptern für die Serienproduktion",
+   "url": "https://jobs.fraunhofer.de/job/Stuttgart-Abschlussarbeit-Automatisierte-Montage-von-Multikoptern-f%C3%BCr-die-Serienproduktion-70569/1469810633"
   }
  ],
  "last_missing_parts": [],
- "last_run": "2026-12-30T11:25:59+00:00",
+ "last_run": "2026-12-30T11:44:12+00:00",
  "last_skipped": 0,
  "last_summary_for": "2026-12-29",
- "runs": 53,
+ "runs": 54,
  "tg_offset": 297408924
 }
