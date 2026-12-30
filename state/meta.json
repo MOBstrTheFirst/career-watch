@@ -1,5 +1,5 @@
 {
- "alerts": 9,
+ "alerts": 10,
  "commands_set": true,
  "events": [
   {
@@ -57,12 +57,20 @@
    "star": true,
    "title": "Praktikant (m/w/d) für den Zentralbereich Facility & Security FENDT (EME)",
    "url": "https://careers.agcocorp.com/job/Marktoberdorf-Praktikant-%28mwd%29-f%C3%BCr-den-Zentralbereich-Facility-&-Security-FENDT-%28EME%29/1446656600"
+  },
+  {
+   "at": "2026-12-30T10:10:46+00:00",
+   "kind": "possible",
+   "site": "Intel",
+   "star": false,
+   "title": "HPC Customer Workload Optimization Engineer (f/m/d) (Fixed-Term)",
+   "url": "https://intel.wd1.myworkdayjobs.com/External?locations=1e4a4eb3adf101311d06d076bf815ccf"
   }
  ],
  "last_missing_parts": [],
- "last_run": "2026-12-30T10:01:58+00:00",
+ "last_run": "2026-12-30T10:14:06+00:00",
  "last_skipped": 0,
  "last_summary_for": "2026-12-29",
- "runs": 47,
+ "runs": 48,
  "tg_offset": 297408924
 }
