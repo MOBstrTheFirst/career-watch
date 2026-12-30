@@ -1,5 +1,5 @@
 {
- "alerts": 13,
+ "alerts": 14,
  "commands_set": true,
  "events": [
   {
@@ -89,12 +89,52 @@
    "star": true,
    "title": "Abschlussarbeit: Automatisierte Montage von Multikoptern für die Serienproduktion",
    "url": "https://jobs.fraunhofer.de/job/Stuttgart-Abschlussarbeit-Automatisierte-Montage-von-Multikoptern-f%C3%BCr-die-Serienproduktion-70569/1469810633"
+  },
+  {
+   "at": "2026-12-30T12:12:27+00:00",
+   "kind": "new",
+   "site": "Rohde & Schwarz",
+   "star": true,
+   "title": "Lead Signal Processing Hardware Engineer Space (m/w/d)",
+   "url": "https://www.rohde-schwarz.com/de/karriere/stellenangebote/lead-signal-processing-hardware-engineer-space-m-w-d_251563-1740679.html"
+  },
+  {
+   "at": "2026-12-30T12:12:27+00:00",
+   "kind": "new",
+   "site": "Rohde & Schwarz",
+   "star": true,
+   "title": "Lead Signal Processing Architect Space (m/w/d)",
+   "url": "https://www.rohde-schwarz.com/de/karriere/stellenangebote/lead-signal-processing-architect-space-m-w-d_251563-1740678.html"
+  },
+  {
+   "at": "2026-12-30T12:12:27+00:00",
+   "kind": "new",
+   "site": "Rohde & Schwarz",
+   "star": true,
+   "title": "Lead Signal Processing Engineer SIGINT (m/w/d)",
+   "url": "https://www.rohde-schwarz.com/de/karriere/stellenangebote/lead-signal-processing-engineer-sigint-m-w-d_251563-1740677.html"
+  },
+  {
+   "at": "2026-12-30T12:12:27+00:00",
+   "kind": "new",
+   "site": "Rohde & Schwarz",
+   "star": true,
+   "title": "Systems Engineer SATCOM (m/w/d)",
+   "url": "https://www.rohde-schwarz.com/de/karriere/stellenangebote/systems-engineer-satcom-m-w-d_251563-1740676.html"
+  },
+  {
+   "at": "2026-12-30T12:12:27+00:00",
+   "kind": "new",
+   "site": "Rohde & Schwarz",
+   "star": true,
+   "title": "Systems Engineer Verification & Validation SATCOM (m/w/d)",
+   "url": "https://www.rohde-schwarz.com/de/karriere/stellenangebote/systems-engineer-verification-validation-satcom-m-w-d_251563-1740674.html"
   }
  ],
  "last_missing_parts": [],
- "last_run": "2026-12-30T11:56:53+00:00",
+ "last_run": "2026-12-30T12:12:41+00:00",
  "last_skipped": 0,
  "last_summary_for": "2026-12-29",
- "runs": 55,
+ "runs": 56,
  "tg_offset": 297408924
 }
