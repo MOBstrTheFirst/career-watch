@@ -1,5 +1,5 @@
 {
- "alerts": 16,
+ "alerts": 17,
  "commands_set": true,
  "events": [
   {
@@ -153,12 +153,28 @@
    "star": false,
    "title": "Senior DevOps Engineer",
    "url": "https://careers.synopsys.com/location/bavaria-jobs/44408/2921044-2951839/3"
+  },
+  {
+   "at": "2026-12-30T13:54:41+00:00",
+   "kind": "new",
+   "site": "Alphabet (Google) – Munich",
+   "star": true,
+   "title": "Senior Measurement Lead (Fixed-Term Contract)",
+   "url": "https://www.google.com/about/careers/applications/jobs/results/jobs/results/84876707013501638-senior-measurement-lead-fixedterm-contract?location=Munich%2C+Germany&sort_by=date"
+  },
+  {
+   "at": "2026-12-30T13:54:41+00:00",
+   "kind": "new",
+   "site": "Alphabet (Google) – Munich",
+   "star": false,
+   "title": "Principal Account Executive (Fixed-Term Contract) (English, German)",
+   "url": "https://www.google.com/about/careers/applications/jobs/results/jobs/results/109963645349176006-principal-account-executive-fixedterm-contract-english-german?location=Munich%2C+Germany&sort_by=date"
   }
  ],
  "last_missing_parts": [],
- "last_run": "2026-12-30T13:41:56+00:00",
+ "last_run": "2026-12-30T13:56:39+00:00",
  "last_skipped": 0,
  "last_summary_for": "2026-12-29",
- "runs": 62,
+ "runs": 63,
  "tg_offset": 297408924
 }
