@@ -1,5 +1,5 @@
 {
- "alerts": 4,
+ "alerts": 5,
  "commands_set": true,
  "events": [
   {
@@ -41,12 +41,20 @@
    "star": false,
    "title": "ASIC Digital Design / Verification Engineer, Principal ~Architect",
    "url": "https://careers.synopsys.com/location/bavaria-jobs/44408/2921044-2951839/3"
+  },
+  {
+   "at": "2026-12-31T12:39:17+00:00",
+   "kind": "new",
+   "site": "Apple – Munich",
+   "star": true,
+   "title": "ML Data Science Intern - LLM Workflows - Music Creation Apps",
+   "url": "https://jobs.apple.com/en-us/details/200699811-3241/ml-data-science-intern-llm-workflows-music-creation-apps?team=SFTWR"
   }
  ],
  "last_missing_parts": [],
- "last_run": "2026-12-31T12:27:39+00:00",
+ "last_run": "2026-12-31T12:41:51+00:00",
  "last_skipped": 0,
  "last_summary_for": "2026-12-30",
- "runs": 58,
+ "runs": 59,
  "tg_offset": 297408924
 }
