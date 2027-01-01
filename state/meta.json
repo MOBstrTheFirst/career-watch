@@ -1,5 +1,5 @@
 {
- "alerts": 5,
+ "alerts": 7,
  "commands_set": true,
  "events": [
   {
@@ -49,12 +49,28 @@
    "star": true,
    "title": "Abschlussarbeit im Bereich hydroponische Pflanzenkultivierung",
    "url": "https://jobs.fraunhofer.de/search/?q=&locationsearch=Stuttgart&sortColumn=referencedate&sortDirection=desc"
+  },
+  {
+   "at": "2027-01-01T02:30:55+00:00",
+   "kind": "new",
+   "site": "ZF Friedrichshafen – Germany (newest first)",
+   "star": false,
+   "title": "Projektleiter (m/w/d) Automotive High Performance Computing (HPC)",
+   "url": "https://jobs.zf.com/job/Radolfzell-am-Bodensee-Projektleiter-%28mwd%29-Automotive-High-Performance-Computing-%28HPC%29-BW-78315/1461413533"
+  },
+  {
+   "at": "2027-01-01T02:27:29+00:00",
+   "kind": "possible",
+   "site": "Fraunhofer (central portal) – Stuttgart",
+   "star": true,
+   "title": "Praktikum im Bereich der großformatigen, additiven & subtraktiven Fertigung",
+   "url": "https://jobs.fraunhofer.de/search/?q=&locationsearch=Stuttgart&sortColumn=referencedate&sortDirection=desc"
   }
  ],
  "last_missing_parts": [],
- "last_run": "2027-01-01T02:24:34+00:00",
+ "last_run": "2027-01-01T02:33:08+00:00",
  "last_skipped": 0,
  "last_summary_for": "2026-12-31",
- "runs": 15,
+ "runs": 16,
  "tg_offset": 297408924
 }
